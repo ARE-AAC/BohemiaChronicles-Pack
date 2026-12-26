@@ -1,0 +1,2 @@
+blobs/*.bin binary
+pack-manifest.json text eol=lf
