@@ -1,0 +1,12 @@
+{
+  "name": "波西米亚纪年手札",
+  "landing_text": "欢迎踏入$(bold)《波西米亚纪年》$()的土地。$(br2)这里没有泛滥成灾的龙与魔法，真正的主角是活生生的中世纪社会、冷兵器剑术、道路商旅与领地经营。$(br2)愿这卷手札助你从一名身无长物的旅人，一步步成长为令人敬仰的骑士或一方领主。",
+  "subtitle": "旅人、剑术与领地录",
+  "version": "0",
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "model": "patchouli:book_brown",
+  "show_progress": false,
+  "pause_game": true,
+  "use_resource_pack": false
+}

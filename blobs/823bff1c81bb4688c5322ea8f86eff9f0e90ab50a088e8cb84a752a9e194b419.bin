@@ -1,0 +1,18 @@
+{
+  "name": "四向攻防与耐力",
+  "icon": "kingdom_come_combat:iron_longsword",
+  "category": "patchouli:kcc_combat",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "核心格斗要领",
+      "text": "手持长剑、战锤或长柄武器时，采用方向性格斗体系：$(li)按 $(bold)Z 键$()软锁或$(bold)鼠标中键$()硬锁目标，随视角与步法施展$(bold)上、下、左、右四向攻防$()与刺击。$(li)按 $(bold)R 键$()向移动方向闪避，按 $(bold)K 键$()研习剑术连招。$(li)挥击、格挡与闪避皆耗$(bold)耐力$()，切忌贪刀耗空。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "完美格挡、大师反与求饶",
+      "text": "当对手挥刃起手、准星出现绿盾提示时：$(li)及时举剑或举盾可触发$(bold)完美格挡$()，几乎不耗耐力并立刻反击。$(li)算准对手起手瞬间反向迎击可使出$(bold)大师反$()，一招破敌。$(li)若不慎重伤倒地，可右键 6 格内人物$(bold)求饶保命$()或呼救，按住潜行则是放弃挣扎。"
+    }
+  ]
+}

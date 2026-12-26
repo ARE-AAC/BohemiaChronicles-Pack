@@ -1,0 +1,20 @@
+{
+	"canAttack": true,
+	"health": 6.0,
+	"movementSpeed": 0.23,
+	"attackDamage": 3.0,
+	"maxSpawnedInChunk": 4,
+	"spawnBiomes": [
+		{
+			"weight": 7,
+			"minGroupSize": 2,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:bamboo_jungle",
+				"minecraft:jungle",
+				"terralith:tropical_jungle",
+				"terralith:amethyst_rainforest"
+			]
+		}
+	]
+}

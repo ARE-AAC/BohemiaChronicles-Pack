@@ -1,0 +1,95 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797015000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/mkd_bg.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.015
+  parallax_intensity_y = 0.015
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+  instance_identifier = a1b2c3d4-0001-4000-8000-000000000001
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+vanilla_button {
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  label = 单人征程
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = false
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  label = 多人联机
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = false
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  label = 模组一览
+  instance_identifier = forge_titlescreen_mods_button
+  is_hidden = false
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  label = 系统选项
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = false
+  element_type = vanilla_button
+}
+
+vanilla_button {
+  label = 退出游戏
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = false
+  element_type = vanilla_button
+}

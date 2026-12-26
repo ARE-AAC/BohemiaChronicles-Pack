@@ -1,0 +1,25 @@
+#The entities that the minimaps and the maps of the world of the players can show. A server can stop them for a fair game.
+[entities]
+	#Let the maps of the players show the players.
+	players = true
+	#Let the maps of the players show the hostile.
+	hostile = true
+	#Let the maps of the players show the passive.
+	passive = true
+	#Let the maps of the players show the villagers.
+	villagers = true
+	#Let the maps of the players show the objects.
+	objects = true
+	#The maps of a player show only the other players of its team. A player with no team sees no other player.
+	sameTeamOnly = false
+
+#The exploration of the maps.
+[exploration]
+	#A player that looks through a spyglass discovers a cone in the direction of the view. The length of the cone is the normal radius times this factor. Only the chunks that the server has in memory and the chunks with map data count.
+	# Default: 2.0
+	# Range: 1.0 ~ 4.0
+	spyglassRange = 2.0
+	#The full angle of the cone of the spyglass, in degrees.
+	# Default: 30.0
+	# Range: 5.0 ~ 90.0
+	spyglassAngle = 30.0

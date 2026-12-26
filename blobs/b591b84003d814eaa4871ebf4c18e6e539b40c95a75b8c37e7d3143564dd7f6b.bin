@@ -1,0 +1,143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "09_maritime_politics_and_bloodline"
+	group: "1000000000000100"
+	icon: {
+		id: "aquaculture:tackle_box"
+	}
+	id: "2000000000000009"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aquaculture:tackle_box"
+			}
+			id: "3000000000000901"
+			rewards: [{
+				id: "5000000000000901"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					id: "4000000000000901"
+					item: { count: 1, id: "handson_fishing:rod" }
+					type: "item"
+				}
+				{
+					id: "4000000000000902"
+					item: { count: 1, id: "aquaculture:tackle_box" }
+					type: "item"
+				}
+				{
+					id: "4000000000000903"
+					item: { count: 1, id: "crabbersdelight:crab_trap" }
+					type: "item"
+				}
+				{
+					id: "4000000000000904"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000901"]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "3000000000000902"
+			rewards: [{
+				id: "5000000000000902"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4000000000000905"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000902"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "3000000000000903"
+			rewards: [{
+				id: "5000000000000903"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "4000000000000906"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000903"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "3000000000000904"
+			rewards: [{
+				id: "5000000000000904"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "4000000000000907"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000904"]
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "3000000000000905"
+			rewards: [{
+				id: "5000000000000905"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4000000000000908"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000904"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3000000000000906"
+			rewards: [{
+				id: "5000000000000906"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4000000000000909"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

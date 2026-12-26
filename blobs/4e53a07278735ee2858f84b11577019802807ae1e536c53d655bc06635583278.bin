@@ -1,0 +1,253 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "04_hunter"
+	group: "1000000000000100"
+	icon: {
+		id: "antiqueatlas:antique_atlas"
+	}
+	id: "2000000000000004"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "3000000000000401"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000401"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5000000000000402"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4000000000000401"
+					item: { count: 1, id: "farmersdelight:cooking_pot" }
+					type: "item"
+				}
+				{
+					id: "4000000000000402"
+					item: { count: 1, id: "farmersdelight:iron_knife" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000401"]
+			icon: {
+				id: "brewinandchewin:keg"
+			}
+			id: "3000000000000402"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000403"
+					item: {
+						count: 1
+						id: "brewinandchewin:mead"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000000404"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000403"
+					item: { count: 1, id: "brewinandchewin:keg" }
+					type: "item"
+				}
+				{
+					id: "4000000000000404"
+					item: { count: 1, id: "brewinandchewin:tankard" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3000000000000401"]
+			icon: {
+				id: "sereneseasons:calendar"
+			}
+			id: "3000000000000403"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000405"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000406"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000405"
+					item: { count: 1, id: "sereneseasons:calendar" }
+					type: "item"
+				}
+				{
+					id: "4000000000000406"
+					item: { count: 1, id: "legendarysurvivaloverhaul:snow_chestplate" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3000000000000401"]
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "3000000000000404"
+			rewards: [
+				{
+					count: 16
+					id: "5000000000000407"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5000000000000408"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000407"
+					item: { count: 1, id: "minecraft:bow" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "4000000000000408"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3000000000000402"
+				"3000000000000403"
+				"3000000000000404"
+			]
+			icon: {
+				id: "antiqueatlas:empty_antique_atlas"
+			}
+			id: "3000000000000405"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000409"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000410"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [{
+				id: "4000000000000409"
+				item: { count: 1, id: "antiqueatlas:empty_antique_atlas" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000405"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "3000000000000406"
+			rewards: [
+				{
+					count: 3
+					id: "5000000000000411"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000000412"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:bandage"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000413"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4000000000000410"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

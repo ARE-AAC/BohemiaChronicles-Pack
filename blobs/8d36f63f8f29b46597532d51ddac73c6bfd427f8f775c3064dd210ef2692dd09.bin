@@ -1,0 +1,28 @@
+{
+  "name": "从林场到驿站",
+  "category": "patchouli:roads_and_travel",
+  "icon": "countryroads:surveyors_stake",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "斧下留梁",
+      "text": "持斧砍断一节有树冠的树干，整树顺势倒下。工具耐久按原木数量结算，木料集中掉落。$(br2)遇到屋梁、木板、栅栏或人工树叶，改作逐块修整。整树倒伏不伤过路人。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "让路从家门口起步",
+      "text": "驿道会在新地形中寻找村镇，不强行贯通每座山。沿途留意营地、麦田和指路牌。路上步行快百分之八，骑行快百分之十四，仍须防备伏击。$(br2)老地形不补铺。想让自家接上干道，用测路桩从门或栅栏门起步。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "countryroads:surveyors_stake",
+      "text": "续立木桩绕开田地，潜行右击桩可指定终点。测路桩负责铺设，原有道路测绘图负责记录行程。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "灯下备货",
+      "text": "新置的工作台能看见留在上面的材料，离开前记得收回。旧工作台保留原样。$(br2)出门前备些面包。若告示板贴出了缺粮收购，核对交货人、需求与报酬，别把普通赠礼当作交付。"
+    }
+  ]
+}

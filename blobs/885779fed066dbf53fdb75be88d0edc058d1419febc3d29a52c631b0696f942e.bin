@@ -1,0 +1,161 @@
+#Lockpicking skill levels 0, 1, 2 (modeled after Gothic 1 Remake)
+[skill]
+	#Scoreboard objective that holds the player's skill (0, 1 or 2)
+	objective = "stat_lockpicking"
+
+	[skill.level0]
+		#Mistakes (a plate hits the wall or a wrong Enter) before a pick breaks
+		# Default: 1
+		# Range: 1 ~ 50
+		mistakes = 1
+		#How many links between plates are removed from every lock
+		# Default: 0
+		# Range: 0 ~ 8
+		removedLinks = 0
+		#Whether a broken pick resets all plates to their start positions
+		resetOnBreak = true
+
+	[skill.level1]
+		#Mistakes (a plate hits the wall or a wrong Enter) before a pick breaks
+		# Default: 2
+		# Range: 1 ~ 50
+		mistakes = 2
+		#How many links between plates are removed from every lock
+		# Default: 1
+		# Range: 0 ~ 8
+		removedLinks = 1
+		#Whether a broken pick resets all plates to their start positions
+		resetOnBreak = false
+
+	[skill.level2]
+		#Mistakes (a plate hits the wall or a wrong Enter) before a pick breaks
+		# Default: 3
+		# Range: 1 ~ 50
+		mistakes = 3
+		#How many links between plates are removed from every lock
+		# Default: 2
+		# Range: 0 ~ 8
+		removedLinks = 2
+		#Whether a broken pick resets all plates to their start positions
+		resetOnBreak = false
+
+#Replace vanilla structure chests (dungeons, villages, ...) with locked ones
+[dungeon]
+	enabled = true
+	#Chance (0..1) that an untouched structure chest turns out to be locked
+	# Default: 0.66
+	# Range: 0.0 ~ 1.0
+	chance = 0.66
+	#SHARED (default): first to open unlocks a normal chest for everyone; PERSONAL: separate loot for each player
+	#Allowed Values: PERSONAL, SHARED
+	mode = "SHARED"
+	#Comma-separated loot table id prefixes of chests that may become locked
+	lootTablePrefixes = "minecraft:chests/"
+	#XP reward range for generated chests; multiplied by 1/2/3 for easy/medium/hard
+	# Default: 5
+	# Range: 0 ~ 10000
+	xpMin = 5
+	# Default: 15
+	# Range: 0 ~ 10000
+	xpMax = 15
+
+	[dungeon.easy]
+		#Relative chance of this difficulty
+		# Default: 60
+		# Range: 0 ~ 1000
+		weight = 60
+		#Base number of loot table rolls (x1)
+		# Default: 1
+		# Range: 1 ~ 10
+		rolls = 1
+		#Percent chance of one extra roll (x2)
+		# Default: 15
+		# Range: 0 ~ 100
+		roll2Chance = 15
+		#Percent chance of two extra rolls (x3)
+		# Default: 1
+		# Range: 0 ~ 100
+		roll3Chance = 1
+		#Extra luck added to the loot table roll
+		# Default: 0.0
+		# Range: 0.0 ~ 10.0
+		luckBonus = 0.0
+		#Minimum number of moves needed to solve a generated lock (lower bound)
+		# Default: 5
+		# Range: 1 ~ 32
+		minMoves = 5
+
+	[dungeon.medium]
+		#Relative chance of this difficulty
+		# Default: 30
+		# Range: 0 ~ 1000
+		weight = 30
+		#Base number of loot table rolls (x1)
+		# Default: 1
+		# Range: 1 ~ 10
+		rolls = 1
+		#Percent chance of one extra roll (x2)
+		# Default: 20
+		# Range: 0 ~ 100
+		roll2Chance = 20
+		#Percent chance of two extra rolls (x3)
+		# Default: 3
+		# Range: 0 ~ 100
+		roll3Chance = 3
+		#Extra luck added to the loot table roll
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		luckBonus = 1.0
+		#Minimum number of moves needed to solve a generated lock (lower bound)
+		# Default: 8
+		# Range: 1 ~ 32
+		minMoves = 8
+
+	[dungeon.hard]
+		#Relative chance of this difficulty
+		# Default: 10
+		# Range: 0 ~ 1000
+		weight = 10
+		#Base number of loot table rolls (x1)
+		# Default: 1
+		# Range: 1 ~ 10
+		rolls = 1
+		#Percent chance of one extra roll (x2)
+		# Default: 20
+		# Range: 0 ~ 100
+		roll2Chance = 20
+		#Percent chance of two extra rolls (x3)
+		# Default: 3
+		# Range: 0 ~ 100
+		roll3Chance = 3
+		#Extra luck added to the loot table roll
+		# Default: 2.0
+		# Range: 0.0 ~ 10.0
+		luckBonus = 2.0
+		#Minimum number of moves needed to solve a generated lock (lower bound)
+		# Default: 11
+		# Range: 1 ~ 32
+		minMoves = 11
+
+	#Bias difficulty weights by the structure the chest is in instead of forcing a tier
+	[dungeon.location]
+		enabled = true
+		#Structure ids or #tags whose chests use easyWeights (e.g. #minecraft:village)
+		easyStructures = "#minecraft:village"
+		#Structure ids or #tags whose chests use mediumWeights
+		mediumStructures = "minecraft:desert_pyramid,minecraft:jungle_pyramid,minecraft:mineshaft,minecraft:mineshaft_mesa,minecraft:swamp_hut,minecraft:trail_ruins"
+		#Structure ids or #tags whose chests use hardWeights
+		hardStructures = "minecraft:ancient_city,minecraft:stronghold,minecraft:mansion,minecraft:end_city,minecraft:trial_chambers,minecraft:monument,minecraft:fortress,minecraft:bastion_remnant"
+		#Difficulty weights (easy,medium,hard) used in easyStructures
+		easyWeights = "80,15,5"
+		#Difficulty weights (easy,medium,hard) used in mediumStructures
+		mediumWeights = "20,60,20"
+		#Difficulty weights (easy,medium,hard) used in hardStructures
+		hardWeights = "5,15,80"
+
+#Helpers for testing without hunting for structure chests
+[debug]
+	#Enable /lockpick spawn, which places a generated locked chest in front of you
+	testChestCommand = true
+	#Loot table used by /lockpick spawn when no table is given
+	testChestLootTable = "minecraft:chests/simple_dungeon"

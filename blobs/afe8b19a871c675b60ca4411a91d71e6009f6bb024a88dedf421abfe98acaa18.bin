@@ -1,0 +1,16 @@
+{
+  "name": "潮汐与百鸟",
+  "icon": "assortedseacreatures:sea_shell",
+  "category": "patchouli:roads_and_travel",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "渡口看天鹅，温和的河湾留心仰泳的海獭。听见海鸟时，不妨抬头找找信天翁和鹈鹕。$(br2)寒海偶有独角鲸浮出，冰边常是海象和海豹歇脚的地方。海象会护群，远看就好。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "海獭有时会留下海贝壳。两枚贝壳可磨成三份白色染料，也可配砂砾制骨粉。$(br2)禽蛋配糖、甜浆果和小麦烘成果馅饼；熟蛋加棕色蘑菇与木碗，可煮一碗蘑菇煲。"
+    }
+  ]
+}

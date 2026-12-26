@@ -1,0 +1,18 @@
+{
+  "name": "招募、入伙与救援",
+  "icon": "villagerretaliation:payment_box",
+  "category": "patchouli:retinue_fiefdom",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "招募还是入伙",
+      "text": "右击士兵 → 手记与职务 → 身份与职务。可招募者可见招募与指挥。检查归属、条件和工资，先试带一个人走。$(br2)申请入伙是你加入他们，不是把他们招来。离开阵营也不等于断绝亲缘。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "接应伤员",
+      "text": "倒地先靠近，右击看救援。自己重伤后等队友或愿意帮忙的邻居。不要长按潜行，那表示放弃。$(br2)救起后先吃饭、止血再上路；熔岩和虚空等并无这层保障。"
+    }
+  ]
+}

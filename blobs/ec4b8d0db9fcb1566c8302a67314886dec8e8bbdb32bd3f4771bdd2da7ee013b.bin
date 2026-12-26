@@ -1,0 +1,18 @@
+{
+  "name": "部位伤残、流血与洁净",
+  "icon": "kingdom_come_combat:bandage",
+  "category": "patchouli:kcc_combat",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "流血与伤残处理",
+      "text": "激烈交战会导致$(bold)手臂、手部、躯干、腿部或头部$()出现伤残与$(bold)流血$()状态：$(li)流血会持续掉血，务必随身常备$(bold)绷带$()及时止血。$(li)战斗后盔甲与武器会沾染血污，找到盛水的$(bold)炼药锅（洗脸盆）$()右键即可清洗血迹，保持骑士仪容。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kingdom_come_combat:bandage",
+      "text": "出门远行或进村巡逻前，建议至少随身携带 4-8 卷绷带。"
+    }
+  ]
+}

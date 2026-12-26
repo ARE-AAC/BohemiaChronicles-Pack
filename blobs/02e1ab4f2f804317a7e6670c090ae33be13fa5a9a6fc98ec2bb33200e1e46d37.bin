@@ -1,0 +1,73 @@
+#Harbor and voyage mechanics configuration
+[harbor]
+	#Enable the 'Travel' fast-travel ship feature on Anchor Points. Set to false to use Anchor Points purely for cargo & trade logistics (default: true)
+	enableAnchorTravel = false
+	#Maximum distance in blocks allowed for single-stage sea voyages (default: 6400 blocks)
+	# Default: 6400
+	# Range: 100 ~ 100000
+	maxVoyageDistance = 6400
+	#Cooldown period in seconds between harbor departures (default: 60 seconds)
+	# Default: 60
+	# Range: 0 ~ 3600
+	voyageCooldownSeconds = 60
+	#Minimum contiguous open-sky water blocks required for a valid harbor dock (default: 40 blocks)
+	# Default: 40
+	# Range: 5 ~ 500
+	minHarborWaterBlocks = 40
+	#Maximum number of trade offers an Anchor Point harbor can store (default: 12)
+	# Default: 12
+	# Range: 1 ~ 64
+	maxHarborTrades = 12
+
+#Vessel cruising speed settings
+[vessels]
+	#Cruising speed of player fast-travel sloops in blocks per tick (default: 1.8, approx 36 blocks/sec)
+	# Default: 1.8
+	# Range: 0.1 ~ 5.0
+	fastTravelBoatSpeed = 1.8
+	#Cruising speed of autonomous cargo and trade ships in blocks per tick (default: 0.9, approx 18 blocks/sec)
+	# Default: 0.9
+	# Range: 0.1 ~ 5.0
+	cargoBoatSpeed = 0.9
+
+#Spawning and village world generation settings
+[worldgen]
+	#Interval in game ticks between harbor arrival checks for the Wandering Sailor (default: 8400 ticks / 7 minutes)
+	# Default: 8400
+	# Range: 600 ~ 72000
+	wanderingSailorCheckInterval = 8400
+	#Probability (0.0 to 1.0) of a Wandering Sailor docking at a valid harbor per check (default: 0.35)
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	wanderingSailorSpawnChance = 0.35
+	#Structure pool weight for coastal village harbor dock generation (default: 5, yielding ~70-80% spawn chance in coastal villages)
+	# Default: 5
+	# Range: 0 ~ 1000
+	villageDockSpawnWeight = 5
+	#Enable hostile Corsair Raider Sloops spawning in open oceans (disabled automatically on Peaceful difficulty, default: true)
+	enableCorsairRaids = false
+	#Interval in game ticks between open-ocean Corsair Raider checks (default: 14400 ticks / 12 minutes)
+	# Default: 14400
+	# Range: 1200 ~ 72000
+	corsairSpawnInterval = 14400
+	#Enable scheduled automatic trade ship dispatches on Lv.4+ Anchor Points (default: true)
+	enableAutoConvoys = true
+
+#Maritime consumable effects and durations
+[consumables]
+	#Duration in game ticks for Speed II and Haste I granted by the Spice Sack (default: 240 ticks / 12 seconds)
+	# Default: 240
+	# Range: 20 ~ 6000
+	spiceSackDurationTicks = 240
+	#Duration in game ticks for Regeneration II granted by the Amber Vial (default: 300 ticks / 15 seconds)
+	# Default: 300
+	# Range: 20 ~ 6000
+	amberVialRegenDurationTicks = 300
+	#Duration in game ticks for seasickness Nausea caused by the Amber Vial (default: 160 ticks / 8 seconds)
+	# Default: 160
+	# Range: 0 ~ 6000
+	amberVialNauseaDurationTicks = 160
+	#Duration in game ticks for Luck I granted by puffing the Captain's Pipe (default: 1200 ticks / 60 seconds)
+	# Default: 1200
+	# Range: 20 ~ 24000
+	captainsPipeLuckDurationTicks = 1200

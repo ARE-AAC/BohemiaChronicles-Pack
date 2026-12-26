@@ -1,0 +1,22 @@
+#After how many in-game days a villager's pockets are refilled (re-rolled).
+# Default: 1
+# Range: 1 ~ 30
+refillDays = 1
+#After how many in-game days without getting caught the escalation (Hmm -> prices -> kick) starts over. Sleeping through the night counts as a day.
+# Default: 3
+# Range: 1 ~ 100
+strikeResetDays = 3
+#How long (seconds) a villager who caught you can't be pickpocketed again.
+# Default: 120
+# Range: 0 ~ 3600
+suspiciousSeconds = 120
+#Stealing is easier at night and even easier from sleeping villagers.
+nightBonus = true
+#Nitwits and baby villagers that see you steal will snitch.
+witnesses = true
+#Village iron golems that see you steal will attack you.
+ironGolems = true
+#How far (blocks) nitwits and kids can see you stealing.
+# Default: 12
+# Range: 2 ~ 48
+witnessRange = 12

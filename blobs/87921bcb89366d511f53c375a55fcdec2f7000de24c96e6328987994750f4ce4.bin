@@ -1,0 +1,12 @@
+{
+  "isFoodTooltipEnabled": true,
+  "showDiversityChangeInTooltip": true,
+  "showDisabledTooltip": true,
+  "shouldShowInactiveBenefits": true,
+  "shouldShowInactiveDetriments": true,
+  "showButtonInInventory": true,
+  "buttonInventoryX": 178,
+  "buttonInventoryY": 66,
+  "buttonInventoryWidth": 28,
+  "buttonInventoryHeight": 16
+}

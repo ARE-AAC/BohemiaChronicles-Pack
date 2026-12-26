@@ -1,0 +1,3 @@
+[parts]
+	#Set this to false to turn off assortedseacreatures. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedseacreatures = true

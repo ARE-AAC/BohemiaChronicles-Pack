@@ -1,0 +1,1502 @@
+[
+  {
+    "mob": [
+      "hybrid_aquatic:karkinos",
+      "hybrid_aquatic:karcinogen",
+      "hybrid_aquatic:karcinoma",
+      "hybrid_aquatic:shell_beast",
+      "hybrid_aquatic:beakling",
+      "mca:grim_reaper"
+    ],
+    "result": "deny",
+    "when": "position"
+  },
+  {
+    "mob": [
+      "alexsmobs:blobfish",
+      "alexsmobs:blue_jay",
+      "alexsmobs:comb_jelly",
+      "alexsmobs:crow",
+      "alexsmobs:flying_fish",
+      "alexsmobs:frilled_shark",
+      "alexsmobs:giant_squid",
+      "alexsmobs:hammerhead_shark",
+      "alexsmobs:lobster",
+      "alexsmobs:orca",
+      "aquaculture:carp",
+      "aquaculture:catfish",
+      "aquaculture:jellyfish",
+      "aquaculture:piranha",
+      "aquaculture:tuna",
+      "assortedseacreatures:seal",
+      "crittersandcompanions:otter",
+      "hybrid_birds:duck",
+      "hybrid_birds:goose",
+      "hybrid_birds:seagull",
+      "hybrid_birds:turkey",
+      "koopascritters:goblin_shark",
+      "livingthings:crab",
+      "livingthings:elephant",
+      "livingthings:giraffe",
+      "livingthings:lion",
+      "livingthings:ostrich",
+      "livingthings:peacock",
+      "livingthings:penguin",
+      "livingthings:raccoon",
+      "livingthings:seahorse",
+      "livingthings:snail",
+      "naturalist:anglerfish",
+      "naturalist:blobfish",
+      "naturalist:boar",
+      "naturalist:catfish",
+      "naturalist:crab",
+      "naturalist:deer",
+      "naturalist:dragonfly",
+      "naturalist:duck",
+      "naturalist:elephant",
+      "naturalist:giant_isopod",
+      "naturalist:great_white_shark",
+      "naturalist:hedgehog",
+      "naturalist:komodo_dragon",
+      "naturalist:piranha",
+      "naturalist:snail",
+      "naturalist:starfish",
+      "naturalist:tiger",
+      "naturalist:turkey",
+      "wildernature:bison",
+      "wildernature:elephant",
+      "wildernature:giraffe",
+      "wildernature:hippo",
+      "wildernature:lion",
+      "wildernature:raccoon"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:goblin_shark"
+    ],
+    "biome": [
+      "hybrid_aquatic:lukewarm_trench",
+      "hybrid_aquatic:trench",
+      "hybrid_aquatic:warm_trench"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:frilled_shark"
+    ],
+    "biome": [
+      "hybrid_aquatic:lukewarm_trench",
+      "hybrid_aquatic:warm_trench"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "koopascritters:bonnet_head_shark"
+    ],
+    "biome": [
+      "hybrid_aquatic:red_meadow",
+      "hybrid_aquatic:seagrass_bed"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:manta_ray"
+    ],
+    "biome": [
+      "minecraft:deep_ocean",
+      "minecraft:ocean"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:hammerhead_shark"
+    ],
+    "biome": [
+      "minecraft:deep_ocean",
+      "minecraft:ocean",
+      "hybrid_aquatic:seagrass_bed"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:piranha"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_aquatic:african_butterflyfish"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "aquaculture:arapaima"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:roadrunner"
+    ],
+    "biome": [
+      "terralith:bryce_canyon",
+      "terralith:painted_mountains"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:rattlesnake"
+    ],
+    "biome": [
+      "terralith:bryce_canyon",
+      "terralith:painted_mountains"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "minecraft:polar_bear"
+    ],
+    "biome": [
+      "terralith:gravel_desert"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alpinewhispers:reindeer"
+    ],
+    "biome": [
+      "terralith:alpha_islands_winter",
+      "minecraft:grove",
+      "terralith:siberian_grove",
+      "terralith:wintry_forest",
+      "terralith:wintry_lowlands"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:snow_leopard"
+    ],
+    "biome": [
+      "terralith:gravel_desert",
+      "minecraft:grove",
+      "terralith:rocky_mountains",
+      "terralith:rocky_shrubland",
+      "terralith:scarlet_mountains",
+      "terralith:siberian_grove",
+      "terralith:skylands_winter",
+      "terralith:wintry_forest",
+      "terralith:wintry_lowlands"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "hybrid_birds:peacock"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:toucan"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "terralith:skylands_summer"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:tiger"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "minecraft:cherry_grove",
+      "terralith:sakura_grove",
+      "terralith:sakura_valley",
+      "terralith:skylands_spring"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:komodo_dragon"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "terralith:red_oasis",
+      "terralith:sandstone_valley",
+      "terralith:skylands_summer"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:gorilla"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "terralith:skylands_summer"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:capuchin_monkey"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "terralith:skylands_summer"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:anaconda"
+    ],
+    "biome": [
+      "terralith:ice_marsh",
+      "terralith:skylands_summer",
+      "minecraft:swamp"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "naturalist:hippo"
+    ],
+    "biome": [
+      "terralith:amethyst_canyon",
+      "terralith:amethyst_rainforest",
+      "terralith:orchid_swamp"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:rhinoceros"
+    ],
+    "biome": [
+      "terralith:brushland"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:gazelle"
+    ],
+    "biome": [
+      "terralith:brushland"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "mob": [
+      "alexsmobs:elephant"
+    ],
+    "biome": [
+      "terralith:brushland"
+    ],
+    "result": "deny",
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ]
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "koopascritters:aardwolf_kc",
+      "koopascritters:chinese_cave_gecko",
+      "koopascritters:chinese_crocodile_lizard_kc",
+      "koopascritters:desert_rain_frog",
+      "koopascritters:giant_african_land_snail",
+      "koopascritters:rainbow_rock_lizard",
+      "koopascritters:sagalla_caecilian",
+      "koopascritters:sulcata_tortoise_kc",
+      "koopascritters:tree_lobster",
+      "koopascritters:yellow_footed_tortoise"
+    ],
+    "when": "position",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "result": "deny"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alpinewhispers:reindeer",
+      "alpinewhispers:alpine_sheep"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 10,
+      "mob": [
+        "alpinewhispers:reindeer",
+        "alpinewhispers:alpine_sheep"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "koopascritters:clouded_leopard",
+      "koopascritters:serval",
+      "koopascritters:asian_leopard_cat",
+      "koopascritters:bush_dog"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 5,
+      "mob": [
+        "koopascritters:clouded_leopard",
+        "koopascritters:serval",
+        "animalgarden_spottedhyena:spottedhyena",
+        "koopascritters:asian_leopard_cat",
+        "koopascritters:bush_dog"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "koopascritters:bonnet_head_shark",
+      "koopascritters:goblin_shark",
+      "koopascritters:dwarf_sperm_whale",
+      "koopascritters:vaquita"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 5,
+      "mob": [
+        "koopascritters:bonnet_head_shark",
+        "koopascritters:goblin_shark",
+        "koopascritters:dwarf_sperm_whale",
+        "koopascritters:vaquita"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "koopascritters:southern_patas_monkey",
+      "koopascritters:southern_patas_monkey_female",
+      "koopascritters:uakari_monkey"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 8,
+      "mob": [
+        "animalgarden_olivebaboon:olivebaboon",
+        "koopascritters:southern_patas_monkey",
+        "koopascritters:southern_patas_monkey_female",
+        "koopascritters:uakari_monkey"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "koopascritters:chinstrap_penguin",
+      "koopascritters:northern_rock_hopper_penguin",
+      "koopascritters:yellow_eye_penguin",
+      "koopascritters:gentoo_penguin"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 6,
+      "mob": [
+        "koopascritters:chinstrap_penguin",
+        "koopascritters:northern_rock_hopper_penguin",
+        "koopascritters:yellow_eye_penguin",
+        "koopascritters:gentoo_penguin"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:gelada_monkey",
+      "alexsmobs:capuchin_monkey",
+      "livingthings:monkey"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 7,
+      "mob": [
+        "alexsmobs:gelada_monkey",
+        "alexsmobs:capuchin_monkey",
+        "livingthings:monkey"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "assortedseacreatures:narwhal"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 4,
+      "mob": [
+        "assortedseacreatures:narwhal"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "assortedseacreatures:walrus",
+      "assortedseacreatures:seal"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 6,
+      "mob": [
+        "assortedseacreatures:walrus",
+        "assortedseacreatures:seal"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "assortedseacreatures:sea_otter"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 5,
+      "mob": [
+        "assortedseacreatures:sea_otter"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_birds:duck",
+      "hybrid_birds:goose",
+      "hybrid_birds:turkey",
+      "hybrid_birds:seagull"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 6,
+      "mob": [
+        "hybrid_birds:duck",
+        "hybrid_birds:goose",
+        "hybrid_birds:turkey",
+        "hybrid_birds:seagull"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_birds:albatross",
+      "hybrid_birds:pelican",
+      "hybrid_birds:puffin"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 12,
+      "mob": [
+        "hybrid_birds:albatross",
+        "hybrid_birds:pelican",
+        "hybrid_birds:puffin"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_birds:swan",
+      "hybrid_birds:rooster",
+      "hybrid_birds:guinea_fowl",
+      "hybrid_birds:peacock"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 10,
+      "mob": [
+        "hybrid_birds:swan",
+        "hybrid_birds:rooster",
+        "hybrid_birds:guinea_fowl",
+        "hybrid_birds:peacock"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_aquatic:african_butterflyfish",
+      "hybrid_aquatic:betta",
+      "hybrid_aquatic:discus",
+      "hybrid_aquatic:corydora",
+      "hybrid_aquatic:carp",
+      "hybrid_aquatic:goldfish",
+      "hybrid_aquatic:trout",
+      "hybrid_aquatic:sunfish",
+      "hybrid_aquatic:shiner",
+      "hybrid_aquatic:gourami",
+      "hybrid_aquatic:pleco",
+      "hybrid_aquatic:cichlid",
+      "hybrid_aquatic:piranha",
+      "hybrid_aquatic:danio",
+      "hybrid_aquatic:tetra",
+      "hybrid_aquatic:pupfish",
+      "hybrid_aquatic:tiger_barb",
+      "hybrid_aquatic:golden_dorado",
+      "hybrid_aquatic:anglerfish",
+      "hybrid_aquatic:viperfish",
+      "hybrid_aquatic:fangtooth",
+      "hybrid_aquatic:hatchetfish",
+      "hybrid_aquatic:blobfish",
+      "hybrid_aquatic:hagfish",
+      "hybrid_aquatic:tripod_fish",
+      "hybrid_aquatic:snailfish",
+      "hybrid_aquatic:barreleye",
+      "hybrid_aquatic:oarfish",
+      "hybrid_aquatic:coelacanth",
+      "hybrid_aquatic:slickhead",
+      "hybrid_aquatic:dragonfish",
+      "hybrid_aquatic:sea_angel",
+      "hybrid_aquatic:john_dory",
+      "hybrid_aquatic:ratfish",
+      "hybrid_aquatic:barracuda",
+      "hybrid_aquatic:garden_eel",
+      "hybrid_aquatic:pearlfish",
+      "hybrid_aquatic:parrotfish",
+      "hybrid_aquatic:wrasse",
+      "hybrid_aquatic:surgeonfish",
+      "hybrid_aquatic:clownfish",
+      "hybrid_aquatic:boxfish",
+      "hybrid_aquatic:flashlight_fish",
+      "hybrid_aquatic:squirrelfish",
+      "hybrid_aquatic:lionfish",
+      "hybrid_aquatic:mahi",
+      "hybrid_aquatic:moray_eel",
+      "hybrid_aquatic:needlefish",
+      "hybrid_aquatic:mackerel",
+      "hybrid_aquatic:herring",
+      "hybrid_aquatic:opah",
+      "hybrid_aquatic:rockfish",
+      "hybrid_aquatic:damselfish",
+      "hybrid_aquatic:flying_fish",
+      "hybrid_aquatic:sea_bass",
+      "hybrid_aquatic:seahorse",
+      "hybrid_aquatic:seadragon",
+      "hybrid_aquatic:stonefish",
+      "hybrid_aquatic:ocean_sunfish",
+      "hybrid_aquatic:blowfish",
+      "hybrid_aquatic:triggerfish",
+      "hybrid_aquatic:trevally",
+      "hybrid_aquatic:tuna",
+      "hybrid_aquatic:sea_slug",
+      "hybrid_aquatic:scalyfoot_snail",
+      "hybrid_aquatic:sea_cucumber",
+      "hybrid_aquatic:barrel_jellyfish",
+      "hybrid_aquatic:box_jellyfish",
+      "hybrid_aquatic:blue_jellyfish",
+      "hybrid_aquatic:cepheidae_jellyfish",
+      "hybrid_aquatic:comb_jelly",
+      "hybrid_aquatic:lions_mane_jellyfish",
+      "hybrid_aquatic:mauve_stinger",
+      "hybrid_aquatic:moon_jellyfish",
+      "hybrid_aquatic:nomura_jellyfish",
+      "hybrid_aquatic:sea_nettle",
+      "hybrid_aquatic:crown_jellyfish",
+      "hybrid_aquatic:big_red_jellyfish",
+      "hybrid_aquatic:cosmic_jellyfish",
+      "hybrid_aquatic:firework_jellyfish"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 50,
+      "mob": [
+        "hybrid_aquatic:african_butterflyfish",
+        "hybrid_aquatic:betta",
+        "hybrid_aquatic:discus",
+        "hybrid_aquatic:corydora",
+        "hybrid_aquatic:carp",
+        "hybrid_aquatic:goldfish",
+        "hybrid_aquatic:trout",
+        "hybrid_aquatic:sunfish",
+        "hybrid_aquatic:shiner",
+        "hybrid_aquatic:gourami",
+        "hybrid_aquatic:pleco",
+        "hybrid_aquatic:cichlid",
+        "hybrid_aquatic:piranha",
+        "hybrid_aquatic:danio",
+        "hybrid_aquatic:tetra",
+        "hybrid_aquatic:pupfish",
+        "hybrid_aquatic:tiger_barb",
+        "hybrid_aquatic:golden_dorado",
+        "hybrid_aquatic:anglerfish",
+        "hybrid_aquatic:viperfish",
+        "hybrid_aquatic:fangtooth",
+        "hybrid_aquatic:hatchetfish",
+        "hybrid_aquatic:blobfish",
+        "hybrid_aquatic:hagfish",
+        "hybrid_aquatic:tripod_fish",
+        "hybrid_aquatic:snailfish",
+        "hybrid_aquatic:barreleye",
+        "hybrid_aquatic:oarfish",
+        "hybrid_aquatic:coelacanth",
+        "hybrid_aquatic:slickhead",
+        "hybrid_aquatic:dragonfish",
+        "hybrid_aquatic:sea_angel",
+        "hybrid_aquatic:john_dory",
+        "hybrid_aquatic:ratfish",
+        "hybrid_aquatic:barracuda",
+        "hybrid_aquatic:garden_eel",
+        "hybrid_aquatic:pearlfish",
+        "hybrid_aquatic:parrotfish",
+        "hybrid_aquatic:wrasse",
+        "hybrid_aquatic:surgeonfish",
+        "hybrid_aquatic:clownfish",
+        "hybrid_aquatic:boxfish",
+        "hybrid_aquatic:flashlight_fish",
+        "hybrid_aquatic:squirrelfish",
+        "hybrid_aquatic:lionfish",
+        "hybrid_aquatic:mahi",
+        "hybrid_aquatic:moray_eel",
+        "hybrid_aquatic:needlefish",
+        "hybrid_aquatic:mackerel",
+        "hybrid_aquatic:herring",
+        "hybrid_aquatic:opah",
+        "hybrid_aquatic:rockfish",
+        "hybrid_aquatic:damselfish",
+        "hybrid_aquatic:flying_fish",
+        "hybrid_aquatic:sea_bass",
+        "hybrid_aquatic:seahorse",
+        "hybrid_aquatic:seadragon",
+        "hybrid_aquatic:stonefish",
+        "hybrid_aquatic:ocean_sunfish",
+        "hybrid_aquatic:blowfish",
+        "hybrid_aquatic:triggerfish",
+        "hybrid_aquatic:trevally",
+        "hybrid_aquatic:tuna",
+        "hybrid_aquatic:sea_slug",
+        "hybrid_aquatic:scalyfoot_snail",
+        "hybrid_aquatic:sea_cucumber",
+        "hybrid_aquatic:barrel_jellyfish",
+        "hybrid_aquatic:box_jellyfish",
+        "hybrid_aquatic:blue_jellyfish",
+        "hybrid_aquatic:cepheidae_jellyfish",
+        "hybrid_aquatic:comb_jelly",
+        "hybrid_aquatic:lions_mane_jellyfish",
+        "hybrid_aquatic:mauve_stinger",
+        "hybrid_aquatic:moon_jellyfish",
+        "hybrid_aquatic:nomura_jellyfish",
+        "hybrid_aquatic:sea_nettle",
+        "hybrid_aquatic:crown_jellyfish",
+        "hybrid_aquatic:big_red_jellyfish",
+        "hybrid_aquatic:cosmic_jellyfish",
+        "hybrid_aquatic:firework_jellyfish"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_aquatic:stingray",
+      "hybrid_aquatic:manta_ray",
+      "hybrid_aquatic:arrow_squid",
+      "hybrid_aquatic:firefly_squid",
+      "hybrid_aquatic:cuttlefish",
+      "hybrid_aquatic:octopus",
+      "hybrid_aquatic:vampire_squid",
+      "hybrid_aquatic:umbrella_octopus",
+      "hybrid_aquatic:nautilus",
+      "hybrid_aquatic:otter",
+      "hybrid_aquatic:dugong",
+      "hybrid_aquatic:manatee"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 16,
+      "mob": [
+        "hybrid_aquatic:stingray",
+        "hybrid_aquatic:manta_ray",
+        "hybrid_aquatic:arrow_squid",
+        "hybrid_aquatic:firefly_squid",
+        "hybrid_aquatic:cuttlefish",
+        "hybrid_aquatic:octopus",
+        "hybrid_aquatic:vampire_squid",
+        "hybrid_aquatic:umbrella_octopus",
+        "hybrid_aquatic:nautilus",
+        "hybrid_aquatic:otter",
+        "hybrid_aquatic:dugong",
+        "hybrid_aquatic:manatee"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_aquatic:colossal_squid",
+      "hybrid_aquatic:giant_squid",
+      "hybrid_aquatic:basking_shark",
+      "hybrid_aquatic:bull_shark",
+      "hybrid_aquatic:hound_shark",
+      "hybrid_aquatic:lantern_shark",
+      "hybrid_aquatic:great_white_shark",
+      "hybrid_aquatic:hammerhead_shark",
+      "hybrid_aquatic:thresher_shark",
+      "hybrid_aquatic:sand_tiger_shark",
+      "hybrid_aquatic:whale_shark",
+      "hybrid_aquatic:frilled_shark",
+      "hybrid_aquatic:sixgill_shark",
+      "hybrid_aquatic:sleeper_shark",
+      "hybrid_aquatic:goblin_shark",
+      "hybrid_aquatic:orca"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 7,
+      "mob": [
+        "hybrid_aquatic:colossal_squid",
+        "hybrid_aquatic:giant_squid",
+        "hybrid_aquatic:basking_shark",
+        "hybrid_aquatic:bull_shark",
+        "hybrid_aquatic:hound_shark",
+        "hybrid_aquatic:lantern_shark",
+        "hybrid_aquatic:great_white_shark",
+        "hybrid_aquatic:hammerhead_shark",
+        "hybrid_aquatic:thresher_shark",
+        "hybrid_aquatic:sand_tiger_shark",
+        "hybrid_aquatic:whale_shark",
+        "hybrid_aquatic:frilled_shark",
+        "hybrid_aquatic:sixgill_shark",
+        "hybrid_aquatic:sleeper_shark",
+        "hybrid_aquatic:goblin_shark",
+        "hybrid_aquatic:orca"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "hybrid_aquatic:coconut_crab",
+      "hybrid_aquatic:dungeness_crab",
+      "hybrid_aquatic:crayfish",
+      "hybrid_aquatic:fiddler_crab",
+      "hybrid_aquatic:flower_crab",
+      "hybrid_aquatic:ghost_crab",
+      "hybrid_aquatic:hermit_crab",
+      "hybrid_aquatic:horseshoe_crab",
+      "hybrid_aquatic:lightfoot_crab",
+      "hybrid_aquatic:decorator_crab",
+      "hybrid_aquatic:lobster",
+      "hybrid_aquatic:shrimp",
+      "hybrid_aquatic:vampire_crab",
+      "hybrid_aquatic:spider_crab",
+      "hybrid_aquatic:yeti_crab",
+      "hybrid_aquatic:giant_isopod",
+      "hybrid_aquatic:sea_urchin",
+      "hybrid_aquatic:starfish"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 18,
+      "mob": [
+        "hybrid_aquatic:coconut_crab",
+        "hybrid_aquatic:dungeness_crab",
+        "hybrid_aquatic:crayfish",
+        "hybrid_aquatic:fiddler_crab",
+        "hybrid_aquatic:flower_crab",
+        "hybrid_aquatic:ghost_crab",
+        "hybrid_aquatic:hermit_crab",
+        "hybrid_aquatic:horseshoe_crab",
+        "hybrid_aquatic:lightfoot_crab",
+        "hybrid_aquatic:decorator_crab",
+        "hybrid_aquatic:lobster",
+        "hybrid_aquatic:shrimp",
+        "hybrid_aquatic:vampire_crab",
+        "hybrid_aquatic:spider_crab",
+        "hybrid_aquatic:yeti_crab",
+        "hybrid_aquatic:giant_isopod",
+        "hybrid_aquatic:sea_urchin",
+        "hybrid_aquatic:starfish"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "fowlplay:blue_jay",
+      "fowlplay:cardinal",
+      "fowlplay:chickadee",
+      "fowlplay:crow",
+      "fowlplay:duck",
+      "fowlplay:goose",
+      "fowlplay:gull",
+      "fowlplay:hawk",
+      "fowlplay:penguin",
+      "fowlplay:pigeon",
+      "fowlplay:raven",
+      "fowlplay:robin",
+      "fowlplay:sparrow"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 24,
+      "mob": [
+        "fowlplay:blue_jay",
+        "fowlplay:cardinal",
+        "fowlplay:chickadee",
+        "fowlplay:crow",
+        "fowlplay:duck",
+        "fowlplay:goose",
+        "fowlplay:gull",
+        "fowlplay:hawk",
+        "fowlplay:penguin",
+        "fowlplay:pigeon",
+        "fowlplay:raven",
+        "fowlplay:robin",
+        "fowlplay:sparrow"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "wildernature:termite",
+      "wildernature:beaver",
+      "wildernature:hippo",
+      "wildernature:bison",
+      "wildernature:boar",
+      "wildernature:cassowary",
+      "wildernature:deer",
+      "wildernature:dog",
+      "wildernature:hedgehog",
+      "wildernature:minisheep",
+      "wildernature:raccoon",
+      "wildernature:swift_fox",
+      "wildernature:squirrel",
+      "wildernature:turkey",
+      "wildernature:giraffe",
+      "wildernature:elephant",
+      "wildernature:lion",
+      "wildernature:scorpion"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position",
+    "result": "deny",
+    "mincount": {
+      "amount": 22,
+      "mob": [
+        "wildernature:termite",
+        "wildernature:beaver",
+        "wildernature:hippo",
+        "wildernature:bison",
+        "wildernature:boar",
+        "wildernature:cassowary",
+        "wildernature:deer",
+        "wildernature:dog",
+        "wildernature:hedgehog",
+        "wildernature:minisheep",
+        "wildernature:raccoon",
+        "wildernature:swift_fox",
+        "wildernature:squirrel",
+        "wildernature:turkey",
+        "wildernature:giraffe",
+        "wildernature:elephant",
+        "wildernature:lion",
+        "wildernature:scorpion"
+      ],
+      "perplayer": true
+    }
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "maxspawndist": 250.0,
+    "mob": [
+      "illagerinvasion:basher",
+      "illagerinvasion:inquisitor",
+      "illagerinvasion:marauder",
+      "illagerinvasion:provoker",
+      "illagerinvasion:surrendered"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 6,
+      "mob": [
+        "illagerinvasion:basher",
+        "illagerinvasion:inquisitor",
+        "illagerinvasion:marauder",
+        "illagerinvasion:provoker",
+        "illagerinvasion:surrendered"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "illagerinvasion:basher",
+      "illagerinvasion:inquisitor",
+      "illagerinvasion:marauder",
+      "illagerinvasion:provoker",
+      "illagerinvasion:surrendered"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "illagerinvasion:basher",
+      "illagerinvasion:inquisitor",
+      "illagerinvasion:marauder",
+      "illagerinvasion:provoker",
+      "illagerinvasion:surrendered"
+    ],
+    "random": 0.55,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "biometags": [
+      "minecraft:is_forest"
+    ],
+    "dimension": "minecraft:overworld",
+    "maxspawndist": 550.0,
+    "mincount": {
+      "amount": 3,
+      "mob": [
+        "alexsmobs:grizzly_bear",
+        "alexsmobs:snow_leopard",
+        "alexsmobs:tiger",
+        "livingthings:lion",
+        "naturalist:bear",
+        "naturalist:black_bear",
+        "naturalist:lion",
+        "naturalist:tiger"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:grizzly_bear",
+      "alexsmobs:snow_leopard",
+      "alexsmobs:tiger",
+      "livingthings:lion",
+      "naturalist:bear",
+      "naturalist:black_bear",
+      "naturalist:lion",
+      "naturalist:tiger"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 4,
+      "mob": [
+        "alexsmobs:grizzly_bear",
+        "naturalist:bear",
+        "naturalist:black_bear"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:grizzly_bear",
+      "naturalist:bear",
+      "naturalist:black_bear"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:grizzly_bear",
+      "naturalist:bear",
+      "naturalist:black_bear"
+    ],
+    "random": 0.5,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 3,
+      "mob": [
+        "alexsmobs:snow_leopard",
+        "alexsmobs:tiger",
+        "livingthings:lion",
+        "naturalist:lion",
+        "naturalist:tiger"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:snow_leopard",
+      "alexsmobs:tiger",
+      "livingthings:lion",
+      "naturalist:lion",
+      "naturalist:tiger"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:snow_leopard",
+      "alexsmobs:tiger",
+      "livingthings:lion",
+      "naturalist:lion",
+      "naturalist:tiger"
+    ],
+    "random": 0.55,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 4,
+      "mob": [
+        "alexsmobs:elephant",
+        "alexsmobs:rhinoceros",
+        "livingthings:elephant",
+        "naturalist:elephant",
+        "naturalist:hippo",
+        "naturalist:mammoth",
+        "naturalist:rhino"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:elephant",
+      "alexsmobs:rhinoceros",
+      "livingthings:elephant",
+      "naturalist:elephant",
+      "naturalist:hippo",
+      "naturalist:mammoth",
+      "naturalist:rhino"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:elephant",
+      "alexsmobs:rhinoceros",
+      "livingthings:elephant",
+      "naturalist:elephant",
+      "naturalist:hippo",
+      "naturalist:mammoth",
+      "naturalist:rhino"
+    ],
+    "random": 0.48,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 4,
+      "mob": [
+        "alexsmobs:caiman",
+        "alexsmobs:crocodile",
+        "naturalist:alligator"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:caiman",
+      "alexsmobs:crocodile",
+      "naturalist:alligator"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:caiman",
+      "alexsmobs:crocodile",
+      "naturalist:alligator"
+    ],
+    "random": 0.38,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 4,
+      "mob": [
+        "alexsmobs:gorilla"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:gorilla"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:gorilla"
+    ],
+    "random": 0.42,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mincount": {
+      "amount": 6,
+      "mob": [
+        "alexsmobs:bison",
+        "alexsmobs:moose",
+        "meadow:water_buffalo"
+      ],
+      "perplayer": true
+    },
+    "mob": [
+      "alexsmobs:bison",
+      "alexsmobs:moose",
+      "meadow:water_buffalo"
+    ],
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "alexsmobs:bison",
+      "alexsmobs:moose",
+      "meadow:water_buffalo"
+    ],
+    "random": 0.3,
+    "result": "deny",
+    "spawntype": [
+      "natural",
+      "chunk_generation"
+    ],
+    "when": "position"
+  }
+]

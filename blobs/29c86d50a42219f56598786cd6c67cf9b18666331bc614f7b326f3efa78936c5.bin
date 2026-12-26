@@ -1,0 +1,351 @@
+# 《波西米亚纪年》低奇幻生物刷怪规则（Bad Mobs）
+# 禁止高奇幻/破坏历史沉浸的原版怪物在野外常规自然生成，将夜晚与荒野生态位留给人类强盗、佣兵与野生动物。
+
+[minecraft]
+	[minecraft.creeper]
+		allowNormalSpawning = false
+		allowSpawners = false
+
+	[minecraft.phantom]
+		allowNormalSpawning = false
+		allowSpawners = false
+
+	[minecraft.enderman]
+		allowNormalSpawning = false
+
+	[minecraft.witch]
+		allowNormalSpawning = false
+
+# Phase 5: historical wildlife and melee raiders remain enabled.
+
+[alexsmobs]
+	[alexsmobs.bone_serpent]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.bone_serpent_part]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.bunfungus]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.centipede_body]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.centipede_head]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.centipede_tail]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.cockroach]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.cosmaw]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.cosmic_cod]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.crimson_mosquito]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.dropbear]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.endergrade]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.enderiophage]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.farseer]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.flutter]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.fly]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.froststalker]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.guster]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.laviathan]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.mimicube]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.mungus]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.murmur]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.murmur_head]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.rocky_roller]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.sea_bear]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.skelewag]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.skreecher]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.soul_vulture]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.spectre]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.straddler]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.stradpole]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.sunbird]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.tusklin]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.underminer]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.void_worm]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.void_worm_part]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.warped_mosco]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[alexsmobs.warped_toad]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+
+[illagerinvasion]
+	[illagerinvasion.alchemist]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[illagerinvasion.archivist]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[illagerinvasion.firecaller]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[illagerinvasion.invoker]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[illagerinvasion.necromancer]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[illagerinvasion.sorcerer]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+
+[livingthings]
+	[livingthings.ancient_blaze]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[livingthings.baby_ender_dragon]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[livingthings.nether_knight]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[livingthings.shroomie]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+
+# MKD 0.9.0
+
+	[hybrid_aquatic.karkinos]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[hybrid_aquatic.karcinogen]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[hybrid_aquatic.karcinoma]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[hybrid_aquatic.shell_beast]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[hybrid_aquatic.beakling]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false
+
+	[mca.grim_reaper]
+		allowNormalSpawning = false
+		allowSpawners = false
+		allowSpawnEggs = false
+		allowConversions = false

@@ -1,0 +1,5 @@
+#: Show the territory HUD at the top right of the screen: the faction that owns the territory, your reputation tier and the village near you.
+showTerritoryHud = true
+
+#: Show the quest HUD at the top left of the screen: your active quests and the minutes before their deadline.
+showQuestHud = true

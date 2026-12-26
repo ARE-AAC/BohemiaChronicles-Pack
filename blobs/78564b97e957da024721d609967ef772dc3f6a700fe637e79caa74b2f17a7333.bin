@@ -1,0 +1,28 @@
+# Chronicles of Bohemia 1403 Pure-Historical Medieval Backpack Configuration
+[server]
+	# Disable zombies/skeletons spawning with glowing backpacks or jukeboxes in 1403 Bohemia!
+	[server.entityBackpackAdditions]
+		chance = 0.0
+		playJukebox = false
+	# Disable modern/sci-fi/fantasy upgrades while keeping leather->copper->iron->gold->diamond medieval satchels + pickup/filter/deposit/restock/feeding/crafting/sleeping/compactor/stack/tool-swap!
+	[server.enabledItems]
+		"sophisticatedbackpacks:battery_upgrade" = false
+		"sophisticatedbackpacks:pump_upgrade" = false
+		"sophisticatedbackpacks:advanced_pump_upgrade" = false
+		"sophisticatedbackpacks:xp_pump_upgrade" = false
+		"sophisticatedbackpacks:tank_upgrade" = false
+		"sophisticatedbackpacks:jukebox_upgrade" = false
+		"sophisticatedbackpacks:advanced_jukebox_upgrade" = false
+		"sophisticatedbackpacks:magnet_upgrade" = false
+		"sophisticatedbackpacks:advanced_magnet_upgrade" = false
+		"sophisticatedbackpacks:everlasting_upgrade" = false
+		"sophisticatedbackpacks:inception_upgrade" = false
+		"sophisticatedbackpacks:mob_catcher_upgrade" = false
+		"sophisticatedbackpacks:advanced_mob_catcher_upgrade" = false
+		"sophisticatedbackpacks:infinity_upgrade" = false
+		"sophisticatedbackpacks:survival_infinity_upgrade" = false
+		"sophisticatedbackpacks:stack_upgrade_omega_tier" = false
+		"sophisticatedbackpacks:void_upgrade" = false
+		"sophisticatedbackpacks:advanced_void_upgrade" = false
+		"sophisticatedbackpacks:alchemy_upgrade" = false
+		"sophisticatedbackpacks:advanced_alchemy_upgrade" = false

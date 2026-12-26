@@ -1,0 +1,18 @@
+{
+  "name": "道路测绘与路牌连接",
+  "icon": "via_romana:charting_map",
+  "category": "patchouli:roads_and_travel",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "唯有亲自走通的道路才可通行",
+      "text": "本世界没有凭空传送的魔法阵，所有快速旅行都建立在$(bold)真实道路基建$()之上：$(li)铺设土径、砂土、鹅卵石、石砖、木桥等受认可的路面方块。$(li)制作$(bold)道路测绘图$()，从一座村镇的$(bold)告示牌$()出发，沿路步行至另一座聚落的告示牌完成测绘连线。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "via_romana:charting_map",
+      "text": "为保持低奇幻历史氛围，已关闭传送与路牌的魔法粒子特效；连通路网后右键路牌即可沿大路快速行旅（受旅行疲劳冷却约束）。"
+    }
+  ]
+}

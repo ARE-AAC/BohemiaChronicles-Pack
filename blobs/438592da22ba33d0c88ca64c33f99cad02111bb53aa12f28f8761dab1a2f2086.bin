@@ -1,0 +1,10 @@
+{
+  "pickup": {
+    "customPickup": true,
+    "pickupWhenSneaking": true,
+    "pickupNormally": true,
+    "walkOverRange": 1.2,
+    "maximumPickupRange": 4.5,
+    "hitboxIncrease": 0.25
+  }
+}

@@ -1,0 +1,1113 @@
+#Global difficulty of the faction units.
+[difficulty]
+	#Multiplier for the health of all faction units.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	healthMultiplier = 1.0
+	#Multiplier for the attack damage of all faction units.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	damageMultiplier = 1.0
+
+#Behavior of the village defenders.
+[ai]
+	#Radius in blocks of the patrol area around the home position.
+	# Default: 16
+	# Range: 2 ~ 128
+	patrolRadius = 16
+	#By day, each guard with no post keeps a station inside a gate or at the foot of a tower. The
+	#guards share the stations in turn, the gates first. False: the guards stay near their home,
+	#near the heart.
+	guardStations = true
+	#By day, the share of the guards of a town, a city or a capital that walk rounds from station
+	#to station, around the heart (0 to 1). A village with rings sends 1 guard at least. At least
+	#one guard keeps a station. A hamlet and a village have no rings, thus no rounds. 0 turns the
+	#rounds off. The rounds need the guard stations (guardStations).
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	roundGuardShare = 0.2
+	#Radius in blocks of the chase area around the village heart (around the home position for a
+	#unit without a village). A unit chases a target only in this area, and not in the territory of
+	#another faction. When the unit or its target leaves the area, the unit stops the chase and goes
+	#back.
+	# Default: 64
+	# Range: 4 ~ 200
+	chaseRadius = 64
+	#Radius in blocks in which an attack on one unit alerts the other units.
+	# Default: 24
+	# Range: 4 ~ 128
+	alertRadius = 24
+	#Distance in blocks from a villager. A monster that a unit fights starts the alert of the
+	#village (bells, villagers that hide) only when a villager is at this distance or nearer. A
+	#raider (pillager, vindicator, witch...), a player and a unit always start the alert. With 0,
+	#each monster that a unit fights starts the alert.
+	# Default: 16
+	# Range: 0 ~ 128
+	monsterAlertDistance = 16
+	#Hostile monsters attack guards first, as they attack iron golems.
+	#The entity types in the tag folkhold_world:ignores_guards never do.
+	#Applies to monsters that spawn or load after the change.
+	monstersAttackGuards = true
+
+#Faction villages.
+[village]
+	#Minimum radius in blocks of a village around its heart. The area of a village is this
+	#radius and the area of its village structure (the box of its wall). Units in this area join
+	#the village when they spawn. An alert reaches all units of the village in this area. The
+	#territory of a village has a radius of at least 1.5 times this radius.
+	# Default: 48
+	# Range: 8 ~ 256
+	radius = 48
+	#Smallest distance in blocks from a village heart where a player gets the village message
+	#(village name, faction, reputation). A large village also gives the message at
+	#messageMargin blocks from its structure area (the box of its wall).
+	# Default: 50
+	# Range: 8 ~ 256
+	messageRadius = 50
+	#Distance in blocks out of the structure area of a village (the box of its wall) where a
+	#player gets the village message. Thus the message of a large village shows at its limit.
+	# Default: 16
+	# Range: 0 ~ 128
+	messageMargin = 16
+	#Radius in blocks around a village heart where hostile monsters do not spawn naturally.
+	#The protection also covers the area of the village structure of the heart.
+	#0 turns off the protection.
+	# Default: 48
+	# Range: 0 ~ 256
+	spawnProtectionRadius = 48
+	#Time in seconds without a threat before an alerted village becomes calm again.
+	# Default: 60
+	# Range: 5 ~ 3600
+	calmDelaySeconds = 60
+	#Number of builders in each village. The builders are inhabitants with no economic job.
+	# Default: 2
+	# Range: 0 ~ 32
+	builders = 2
+	#Number of handymen in each village. The handymen are inhabitants with no economic job.
+	#They light the braziers of the village in the evening and put them out in the morning.
+	# Default: 1
+	# Range: 0 ~ 16
+	handymen = 1
+	#Largest distance in blocks of the heart of a new village from its structure start. On a
+	#steep start, the plaza moves to flatter ground at this distance or nearer. The range of the
+	#structure can give a smaller limit. 0 turns off the search. Only a world that a version with
+	#the search creates moves its villages. The value applies to the villages that the game did not
+	#generate.
+	# Default: 48
+	# Range: 0 ~ 48
+	heartShift = 48
+	#Blocks of cut and fill on each side of the streets of a new village. The terrain beside
+	#the street goes to the level of the street over this width. 0 changes only the street. The
+	#value applies to the villages that the game did not generate.
+	# Default: 1
+	# Range: 0 ~ 3
+	streetCutFill = 1
+
+#Garrison of each village. The level table sets the number of units and their equipment
+#(data/folkhold_world/folkhold/levels.json and garrison_equipment.json).
+[garrison]
+	#Time in seconds before the village spawns a new unit for a dead one. The village must be calm.
+	# Default: 300
+	# Range: 10 ~ 86400
+	refillDelaySeconds = 300
+	#A heart creates its missing units only when a player is in this radius, in blocks.
+	# Default: 64
+	# Range: 16 ~ 256
+	activationRadius = 64
+	#Number of animals in the pen of a job building (cows for the rancher, sheep for the
+	#shepherd). The heart of the village puts them into a complete pen one time. 0: no animals.
+	# Default: 3
+	# Range: 0 ~ 8
+	penAnimals = 3
+	#When a pen has fewer animals than its number for this time, in seconds, the missing
+	#animals come back.
+	# Default: 1200
+	# Range: 10 ~ 86400
+	penReplaceSeconds = 1200
+	#Maximum number of inhabitants (villagers with no trades) in the world for each village.
+	#0: no maximum. The number comes from the population of the settlement.
+	#The places of the village (the beds of its homes, and a place in the hall for each builder
+	#and handyman) are also a maximum. The server and the other mods can limit the number of
+	#entities.
+	# Default: 0
+	# Range: 0 ~ 10000
+	inhabitantLimit = 18
+	#Mean time in seconds that a calm archer stays on one tower before it moves to another tower.
+	#0 turns off the rotation.
+	# Default: 120
+	# Range: 0 ~ 3600
+	archerRotationSeconds = 120
+
+#Detachments: the guards of a faction in a vanilla village inside its territory.
+[detachment]
+	#Number of guards in a vanilla village inside the territory of a faction. 0 turns off the
+	#detachments.
+	# Default: 2
+	# Range: 0 ~ 4
+	guards = 2
+
+#Captain: morale aura and effect of its death.
+[captain]
+	#Radius in blocks of the morale aura (Strength for the units of the village).
+	# Default: 16
+	# Range: 0 ~ 64
+	auraRadius = 16
+	#Share of the units of the village that run away when the captain dies (0 to 1).
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	routShare = 0.3
+	#Duration in seconds of the rout and of the Weakness effect after the death of the captain.
+	# Default: 20
+	# Range: 1 ~ 600
+	routSeconds = 20
+	#Speed modifier of a unit that runs back home in a rout (1 is the walk speed).
+	# Default: 1.3
+	# Range: 0.1 ~ 4.0
+	routSpeed = 1.3
+	#Level of the Weakness effect on the units of the village after the death of the captain.
+	#0: no Weakness effect.
+	# Default: 1
+	# Range: 0 ~ 5
+	routWeaknessLevel = 1
+	#Time in ticks between two updates of the morale aura. 20 ticks are 1 second.
+	# Default: 40
+	# Range: 1 ~ 1200
+	auraIntervalTicks = 40
+	#Duration in ticks of the Strength effect of each update of the aura. Make it longer than
+	#auraIntervalTicks: else the effect stops between two updates.
+	# Default: 60
+	# Range: 1 ~ 2400
+	auraDurationTicks = 60
+	#Level of the Strength effect of the aura. 0: no aura.
+	# Default: 1
+	# Range: 0 ~ 5
+	auraLevel = 1
+
+#War horn: when a village of these cultures goes into alert, a horn gives Resistance to the
+#units of the village.
+[warHorn]
+	#The ids of the cultures with a war horn.
+	cultures = ["valeholm"]
+	#Duration in seconds of the Resistance effect of one sound of the horn.
+	# Default: 30
+	# Range: 1 ~ 600
+	seconds = 30
+	#While the alert continues, the horn sounds again after this time, in seconds. 0: the horn
+	#sounds only when the village goes into alert.
+	# Default: 30
+	# Range: 0 ~ 3600
+	intervalSeconds = 30
+	#Level of the Resistance effect of the horn. 0: no war horn.
+	# Default: 1
+	# Range: 0 ~ 4
+	level = 1
+
+#Archer: the ranged unit of the garrison.
+[archer]
+	#Time in ticks between two shots of the bow. 20 ticks are 1 second.
+	# Default: 30
+	# Range: 5 ~ 200
+	attackIntervalTicks = 30
+	#Maximum distance in blocks of a shot of the bow or the crossbow.
+	# Default: 16.0
+	# Range: 4.0 ~ 64.0
+	attackRadius = 16.0
+	#Speed of a bolt of the crossbow. An arrow of the bow has the speed 1.6.
+	# Default: 2.0
+	# Range: 0.5 ~ 5.0
+	boltSpeed = 2.0
+
+#Healer: heals with bandages and gives buffs, with cooldowns and a limited supply.
+[healer]
+	#Health that a bandage gives back (half hearts).
+	# Default: 8.0
+	# Range: 0.0 ~ 1024.0
+	healAmount = 8.0
+	#Time in seconds between two bandages.
+	# Default: 25
+	# Range: 1 ~ 3600
+	healCooldownSeconds = 25
+	#A unit below this share of its maximum health is wounded (0 to 1).
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	woundedShare = 0.75
+	#Distance in blocks at which the healer looks for a wounded unit.
+	# Default: 12.0
+	# Range: 1.0 ~ 64.0
+	searchRadius = 12.0
+	#Time in seconds between two buffs. The healer gives a buff only during an alert.
+	# Default: 60
+	# Range: 1 ~ 3600
+	buffCooldownSeconds = 60
+	#Duration in seconds of the buff (Regeneration and Resistance).
+	# Default: 10
+	# Range: 1 ~ 600
+	buffSeconds = 10
+	#Number of bandages of a healer. Each bandage and each buff uses one bandage.
+	# Default: 6
+	# Range: 0 ~ 64
+	supply = 6
+	#Time in seconds to get back one bandage while the village is calm.
+	# Default: 30
+	# Range: 1 ~ 3600
+	supplyRefillSeconds = 30
+	#The buff reaches the units of the village at this distance from the healer, in blocks.
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	buffRadius = 6.0
+	#Level of the Regeneration effect of the buff. 0: no Regeneration effect.
+	# Default: 1
+	# Range: 0 ~ 5
+	regenerationLevel = 1
+	#Level of the Resistance effect of the buff. 0: no Resistance effect. At level 5, the units
+	#get no damage.
+	# Default: 1
+	# Range: 0 ~ 5
+	resistanceLevel = 1
+
+#Faction golem: the heavy unit of the large villages. It guards a gate or the village heart.
+[golem]
+	#Radius in blocks of the chase area around the post of the golem (a gate) or its home. The
+	#golem chases a target only in this area.
+	# Default: 12
+	# Range: 2 ~ 64
+	chaseRadius = 12
+	#Knockback resistance of the golem (0 to 1). At 1, the attacks do not push the golem.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Upward speed of a target that the golem hits. The knockback resistance of the target makes
+	#it smaller.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	throwUpSpeed = 0.4
+
+#Rider: a mounted unit that patrols outside the walls and charges the threats.
+[rider]
+	#Radius in blocks of the patrol ring of the riders around the village heart. The walls of a
+	#village are at about 20 blocks from the heart.
+	# Default: 30
+	# Range: 8 ~ 96
+	patrolRadius = 30
+	#Maximum health of the horse of a rider (half hearts).
+	# Default: 30.0
+	# Range: 1.0 ~ 1024.0
+	horseHealth = 30.0
+	#Movement speed attribute of the horse of a rider (vanilla horses: 0.11 to 0.34).
+	# Default: 0.3
+	# Range: 0.05 ~ 1.0
+	horseSpeed = 0.3
+	#Speed modifier of the horse when the rider charges a target (1 is the patrol speed).
+	# Default: 1.5
+	# Range: 0.5 ~ 4.0
+	chargeSpeed = 1.5
+
+#Vanilla raids against the faction villages. The vanilla raids at the other villages do not
+#change. The garrison of each level is in the level table (data/folkhold_world/folkhold/
+#levels.json).
+[raid]
+	#A raid is at a faction village when a loaded village heart is this distance or less from
+	#the center of the raid, in blocks, or when the center of the raid is in the area of the
+	#village structure of the heart.
+	# Default: 64
+	# Range: 16 ~ 256
+	heartRadius = 64
+	#Minimum distance in blocks from the heart to the spawn position of a wave.
+	# Default: 40
+	# Range: 16 ~ 80
+	spawnMinDistance = 40
+	#Maximum distance in blocks from the heart to the spawn position of a wave. When this value
+	#is less than spawnMinDistance, the waves spawn at spawnMinDistance. The maximum is 80: the
+	#search for a spawn position reads the terrain at this distance, and at a larger distance it
+	#loads more chunks and finds fewer paths to the village.
+	# Default: 56
+	# Range: 16 ~ 80
+	spawnMaxDistance = 56
+	#A raid at a faction village comes from the side of the nearest pillager camp when the center
+	#of the camp is this distance or less from the heart, in blocks. 0 turns it off: the waves come
+	#from a random direction.
+	# Default: 512
+	# Range: 0 ~ 4096
+	campSideDistance = 512
+	#Largest angle in degrees between the direction of the camp and the direction of the spawn
+	#position of a wave, seen from the heart. When no position on this side is good, the wave
+	#spawns in another direction.
+	# Default: 45
+	# Range: 0 ~ 180
+	campSideSpread = 45
+	#Ravagers that each wave of a raid of level 4 gets more than the vanilla wave.
+	# Default: 1
+	# Range: 0 ~ 16
+	extraRavagersLevel4 = 1
+	#Ravagers that each wave of a raid of level 5 gets more than the vanilla wave.
+	# Default: 2
+	# Range: 0 ~ 16
+	extraRavagersLevel5 = 2
+	#Time in seconds that a raider stays in front of a closed gate before the gate opens.
+	# Default: 10
+	# Range: 1 ~ 600
+	gateForceSeconds = 10
+	#A raider that moves away from the gate that it forces keeps its time when it comes back to
+	#the same gate in this time, in seconds. Else it starts again from zero.
+	# Default: 5
+	# Range: 0 ~ 600
+	gateForceMemorySeconds = 5
+	#A raider that forced a gate open and is still in front of the same closed gate this time
+	#after its first hit breaks the gate, in seconds. The time starts again when the raider is
+	#away from the gate for this time. The break follows the game rule mobGriefing: when it is
+	#false, the raider only forces the gate.
+	# Default: 20
+	# Range: 1 ~ 600
+	gateBreakAfterSeconds = 20
+	#Time in seconds that a raider needs to break the middle column of fence gates of a gate.
+	# Default: 10
+	# Range: 1 ~ 600
+	gateBreakSeconds = 10
+
+#Reputation of the players with the factions and the villages (-1000 to +1000).
+[reputation]
+	#Share of the village reputation in the effective reputation. The faction has the rest.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	villageWeight = 0.7
+	#Share of a change that also applies to the allies of the faction.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	allySpread = 0.5
+	#Share of a change that applies, with the opposite sign, to the enemies of the faction.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	enemySpread = 0.3
+	#Change when the player kills a unit of the faction.
+	# Default: -150
+	# Range: -1000 ~ 0
+	killUnit = -150
+	#Change when the player hits a unit of the faction.
+	# Default: -20
+	# Range: -1000 ~ 0
+	hitUnit = -20
+	#Change when the player kills a hostile monster in the radius of a village.
+	# Default: 5
+	# Range: 0 ~ 1000
+	killMonsterNearVillage = 5
+	#Change when a neutral player breaks a block or opens a container in a village.
+	# Default: -10
+	# Range: -1000 ~ 0
+	offense = -10
+	#Time in seconds in which a second offense makes the units attack.
+	#After this time without an offense, the next offense gives a warning again.
+	# Default: 60
+	# Range: 5 ~ 3600
+	offenseWindowSeconds = 60
+	#Change for the player who destroys a village of the faction (the last action: the death of
+	#the captain or the destruction of the village heart).
+	# Default: -400
+	# Range: -2000 ~ 0
+	destroyVillage = -400
+	#Change when the player hits a cat of a village of the faction.
+	# Default: -10
+	# Range: -1000 ~ 0
+	hitCat = -10
+	#Change when the player kills a cat of a village of the faction.
+	# Default: -50
+	# Range: -1000 ~ 0
+	killCat = -50
+	#Reputation change with the faction of a caravan when a player raids it (hurts a member or
+	#opens a mule chest). Once in each offense window.
+	# Default: -150
+	# Range: -1000 ~ 0
+	raidCaravan = -150
+
+#Rewards of the players who help a faction village during a raid. A player helps when the
+#player kills raiders or hurts them in the raid area (96 blocks or less from the center).
+#After a victory of the village, each helper gets the effect Hero of the Village, with the
+#level of the raid. The other players get no reward.
+[raidRewards]
+	#Raiders that a player must kill in the raid area to help the village.
+	# Default: 1
+	# Range: 1 ~ 1000
+	minKills = 1
+	#Damage (half hearts) that a player must give to the raiders in the raid area to help the
+	#village, also with no kill. 0: the damage alone does not make a helper.
+	# Default: 40.0
+	# Range: 0.0 ~ 100000.0
+	minDamage = 40.0
+
+#Effects of the end of a raid at a faction village on its settlement and on the reputation.
+#The village holds when the raid ends in a victory and the garrison did not die. Else the
+#village falls. A fall with a victory and a heart that is not broken (the players saved the
+#village) does not remove experience or stocks. The players who do not help get no change.
+[raidEffects]
+	#Experience that a settlement loses when its village falls, in percent of the experience of
+	#its current level. When the settlement has less experience, it goes down one level.
+	# Default: 50
+	# Range: 0 ~ 100
+	fallExperiencePercent = 50
+	#Part of each item of the stocks that a settlement loses when its village falls, in percent
+	#(rounded down).
+	# Default: 25
+	# Range: 0 ~ 100
+	fallStockPercent = 25
+	#Reputation change of each helper with the faction and the village when the village holds.
+	# Default: 50
+	# Range: 0 ~ 1000
+	holdReputation = 50
+	#Reputation change of each helper with the faction and the village when the village falls.
+	# Default: 15
+	# Range: 0 ~ 1000
+	fallReputation = 15
+	#Time after a fall penalty (the loss of experience and stocks) when the same settlement does
+	#not pay a new fall penalty, in ticks of game time (24000 = one game day, 0: no cooldown).
+	#A sleep or /time set does not end it. The helpers still get the reputation.
+	# Default: 24000
+	# Range: 0 ~ 2400000
+	fallCooldownTicks = 24000
+
+#Abstract simulation of the settlements.
+[simulation]
+	#Radius in blocks around each player and around the world spawn where the mod finds the
+	#villages before the game generates their chunks.
+	# Default: 1024
+	# Range: 128 ~ 8192
+	discoveryRadius = 768
+	#Distance in blocks in each direction around the operator for the discover action of the
+	#admin screen. The action checks all the regions in this distance at once.
+	# Default: 3000
+	# Range: 128 ~ 16384
+	adminDiscoveryRadius = 3000
+	#Maximum number of placement regions that the discovery checks in each server tick.
+	# Default: 2
+	# Range: 1 ~ 64
+	discoveryChecksPerTick = 1
+	#Game ticks between two abstract ticks of the simulation (2400 = 2 minutes).
+	# Default: 2400
+	# Range: 20 ~ 72000
+	intervalTicks = 2400
+	#Abstract ticks in one cycle. The production of the jobs runs once each cycle.
+	#With the default interval, 10 abstract ticks are one game day.
+	# Default: 10
+	# Range: 1 ~ 1000
+	cycleLength = 10
+	#Maximum time in milliseconds of the simulation in one server tick. When the time is spent,
+	#the simulation continues with the remaining settlements at the next server tick.
+	# Default: 5.0
+	# Range: 0.1 ~ 50.0
+	budgetMs = 2.0
+	#Prosperity of a settlement (0 to 1) when no system of the simulation gives a prosperity.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	baseProsperity = 0.5
+	#Experience that a settlement gets in one cycle with a full prosperity.
+	#The levels and the experience for each level are in the data file folkhold/levels.json.
+	# Default: 10
+	# Range: 0 ~ 1000
+	maxExperiencePerCycle = 10
+	#Experience that a settlement loses when its captain dies.
+	# Default: 30
+	# Range: 0 ~ 10000
+	captainDeathLoss = 30
+
+#Economy of the settlements. The jobs are in the data files folkhold/jobs/*.json and the item
+#values in folkhold/items.json.
+[economy]
+	#Inhabitants for one active job in the economy: each cycle runs at most population / workersPerJob job slots. In a village with job posts, the household of a post shows the job, and this value does not change the households.
+	# Default: 2
+	# Range: 1 ~ 20
+	workersPerJob = 2
+	#Share of each stock that rots or wears in one cycle.
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	decayRate = 0.02
+	#Elasticity of the prices. 0: the price does not change with the stock.
+	# Default: 0.5
+	# Range: 0.0 ~ 3.0
+	elasticity = 0.5
+	#Emeralds in the treasury of a faction at the start.
+	# Default: 1000
+	# Range: 0 ~ 1000000
+	startTreasury = 1000
+	#A faction with fewer emeralds in its treasury gives less prosperity to its settlements.
+	# Default: 100
+	# Range: 0 ~ 1000000
+	treasuryMinimum = 100
+	#Experience that each active job post gets in its job at each cycle. 0: a post gets experience
+	#only from the trades.
+	#The skill levels: Novice 0, Apprentice 10, Journeyman 70, Expert 150, Master 250.
+	# Default: 0
+	# Range: 0 ~ 1000
+	skillCycleExperience = 0
+	#Experience that a job post gets for each trade of a player with a worker of the post.
+	# Default: 1
+	# Range: 0 ~ 1000
+	skillNeedTradeExperience = 1
+	#Experience that a job post gets for each use of a job trade of the trade list of its job.
+	# Default: 2
+	# Range: 0 ~ 1000
+	skillJobTradeExperience = 2
+	#For a post Novice or Apprentice: the factor of the experience of a trade of a Friend is
+	#1 + this value x (wealth tier - 1). The wealth tier is 1 for a hamlet to 5 for a capital.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	skillFriendStep = 0.25
+	#For a post Novice or Apprentice: the factor of the experience of a trade of an Ally is
+	#1 + this value x (wealth tier - 1). The wealth tier is 1 for a hamlet to 5 for a capital.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	skillAllyStep = 0.5
+	#Turns on the job trades: each worker also shows the trades of the trade list of its job.
+	#With false, the workers show only the trades of the stock and of the needs of the village.
+	jobTradesEnabled = true
+	#Chances (0 to 1) of an enchanted item in a job trade with "enchant" for a player Neutral,
+	#for a worker Novice, Apprentice, Journeyman, Expert and Master. Use 5 decimal values.
+	jobTradeEnchantNeutral = [0.0, 0.0, 0.0, 0.05, 0.1]
+	#Chances (0 to 1) of an enchanted item in a job trade with "enchant" for a player Friend,
+	#for a worker Novice, Apprentice, Journeyman, Expert and Master. Use 5 decimal values.
+	jobTradeEnchantFriend = [0.0, 0.0, 0.1, 0.2, 0.3]
+	#Chances (0 to 1) of an enchanted item in a job trade with "enchant" for a player Ally,
+	#for a worker Novice, Apprentice, Journeyman, Expert and Master. Use 5 decimal values.
+	jobTradeEnchantAlly = [0.0, 0.0, 0.2, 0.35, 0.5]
+	#Factor of the local price when a worker sells with a job trade of the trade list of its job.
+	# Default: 1.3
+	# Range: 0.1 ~ 10.0
+	jobTradeSellMarkup = 1.3
+	#Factor of the local price when a worker buys with a job trade of the trade list of its job.
+	# Default: 0.7
+	# Range: 0.01 ~ 10.0
+	jobTradeBuyMarkdown = 0.7
+	#Factor of the sum of the local prices of the materials of a job trade that a worker makes to order.
+	# Default: 1.25
+	# Range: 0.1 ~ 10.0
+	jobTradeWorkFactor = 1.25
+
+#Mobile groups: caravans and traveling merchants.
+[groups]
+	#Distance in blocks that a mobile group with no entities moves on each abstract tick.
+	# Default: 200
+	# Range: 1 ~ 10000
+	blocksPerTick = 200
+	#Maximum number of mobile groups in the world. When the world has this number of groups,
+	#the simulation makes no new group.
+	# Default: 32
+	# Range: 0 ~ 1024
+	maxGroups = 16
+	#Horizontal distance in blocks from a player where a mobile group gets its entities.
+	# Default: 112
+	# Range: 32 ~ 512
+	materializeDistance = 112
+	#A mobile group loses its entities when no player is nearer than the materialization
+	#distance plus this margin, in blocks.
+	# Default: 32
+	# Range: 8 ~ 256
+	dematerializeMargin = 32
+	#Size in blocks of a grid cell for the calculation of the routes between the villages.
+	# Default: 32
+	# Range: 4 ~ 64
+	routeStep = 32
+	#Maximum length of a route in blocks. Two villages with no shorter route do not trade.
+	# Default: 3000
+	# Range: 100 ~ 20000
+	routeMaxLength = 3000
+	#Maximum number of grid cells that the calculation of one route examines. Each cell reads a
+	#column of the terrain noise on the route worker thread.
+	# Default: 1500
+	# Range: 100 ~ 100000
+	routeMaxNodes = 1500
+	#True if the caravans cross deep water in boats. Else a route does not go into deep water.
+	routeBoats = true
+	#Size in blocks of a grid cell for the detailed route of a group. The group calculates its
+	#detailed route near the coarse route while it waits at its village.
+	# Default: 4
+	# Range: 2 ~ 16
+	routeDetailStep = 4
+	#Maximum height change between two cells of a detailed route, in blocks. A higher step is a
+	#cliff, and the route goes around it.
+	# Default: 3
+	# Range: 1 ~ 32
+	routeMaxRise = 3
+	#Maximum distance in blocks from a detailed route to the coarse route. If no detailed route
+	#is in this corridor, the calculation tries again with a corridor two times wider.
+	# Default: 48
+	# Range: 8 ~ 512
+	routeCorridor = 48
+	#Maximum number of grid cells that the calculation of one detailed route examines, for each
+	#corridor.
+	# Default: 60000
+	# Range: 1000 ~ 2000000
+	routeDetailMaxNodes = 60000
+	#Maximum number of new caravans of the trade between villages on each abstract tick.
+	# Default: 2
+	# Range: 0 ~ 64
+	tradeCaravansPerTick = 2
+	#Maximum number of items in one caravan.
+	# Default: 256
+	# Range: 1 ~ 2880
+	tradeCaravanCapacity = 256
+	#Maximum number of routes that the trade has on the way to the route worker thread.
+	# Default: 2
+	# Range: 0 ~ 64
+	tradeRoutesPerTick = 2
+	#Relation gain between two factions when a caravan of one arrives at a village of the other.
+	# Default: 1
+	# Range: 0 ~ 100
+	tradeRelationGain = 1
+	#Number of traveling merchants of the neutral faction in the world.
+	# Default: 2
+	# Range: 0 ~ 16
+	travelingMerchants = 2
+	#Abstract ticks that a traveling merchant stays near a village (5 = 10 minutes).
+	# Default: 5
+	# Range: 1 ~ 1000
+	travelingStayTicks = 5
+
+#Quests of the faction villages.
+[quests]
+	#Minutes from the offer of a quest to the end of the offer (20 minutes = 1 game day).
+	# Default: 40
+	# Range: 1 ~ 10000
+	offerMinutes = 40
+	#Minutes from the acceptance of a delivery quest to its deadline.
+	# Default: 60
+	# Range: 1 ~ 10000
+	deliveryMinutes = 60
+	#Factor of the local price of the items for the emerald reward of a delivery quest.
+	# Default: 1.5
+	# Range: 0.1 ~ 10.0
+	deliveryBonus = 1.5
+	#Reputation reward of a delivery quest.
+	# Default: 20
+	# Range: 0 ~ 1000
+	deliveryReputation = 20
+	#Maximum quantity of items of a delivery quest.
+	# Default: 32
+	# Range: 1 ~ 640
+	deliveryMaxCount = 32
+	#A quest with this reward in emeralds or more is only for the tiers friend and ally.
+	# Default: 20
+	# Range: 1 ~ 100000
+	friendReward = 20
+	#Maximum number of active quests of a player.
+	# Default: 3
+	# Range: 1 ~ 20
+	maxActive = 3
+	#Reputation that a player loses with the faction of the village when an accepted quest fails:
+	#abandoned, expired, or failed. A quest definition can give an other value.
+	# Default: 10
+	# Range: 0 ~ 1000
+	failureReputation = 10
+	#Extra reputation that a player loses at the failure of a quest with start items, for each
+	#emerald of the base value of the start items. A quest definition can give an other value.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	startItemsPenalty = 2.0
+	#Maximum number of active quests with start items of a player.
+	# Default: 1
+	# Range: 0 ~ 20
+	maxStartItemQuests = 1
+	#Maximum share of the offers of a village for one type of quest (rounded, 1 offer at least).
+	#Thus a village with several offers has several types of quests.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	maxNeedShare = 0.6
+	#Distance in blocks from the middle of the village where the monsters of a hunt count.
+	# Default: 96
+	# Range: 16 ~ 512
+	huntRadius = 96
+	#Each new trade caravan offers an escort quest and waits at its village.
+	escortOffers = true
+	#Abstract ticks that a caravan waits for an escort before it leaves (3 = 6 minutes).
+	# Default: 3
+	# Range: 1 ~ 100
+	escortWaitTicks = 3
+	#Horizontal distance in blocks from the player to the escorted caravan. Farther, the
+	#caravan stops.
+	# Default: 48
+	# Range: 8 ~ 256
+	escortDistance = 48
+	#Seconds that the player can stay farther than the escort distance. After that, the quest
+	#fails and the caravan continues with no escort.
+	# Default: 120
+	# Range: 10 ~ 3600
+	escortAwaySeconds = 120
+	#The merchant of an escort waits while the raiders of an ambush or of a patrol live. It
+	#continues when no raider is at this distance in blocks or less for escortAmbushSeconds.
+	# Default: 48
+	# Range: 8 ~ 256
+	escortAmbushDistance = 48
+	#Seconds with no raider near the merchant (see escortAmbushDistance) before the merchant
+	#continues its travel.
+	# Default: 30
+	# Range: 1 ~ 600
+	escortAmbushSeconds = 30
+	#Minimum minutes from the acceptance of an escort quest to its deadline.
+	# Default: 40
+	# Range: 1 ~ 10000
+	escortMinutes = 40
+	#Speed of a caravan for the time of an escort, in blocks per minute. The time of an escort is
+	#the length of the route at this speed, plus 10 minutes, and at least escortMinutes. A
+	#caravan with entities walks faster: the difference is the margin of the player.
+	# Default: 60
+	# Range: 5 ~ 10000
+	escortBlocksPerMinute = 60
+	#Share of the value of the cargo that the player gets for an escort, in emeralds.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	escortRewardShare = 0.5
+	#Reputation reward of an escort quest.
+	# Default: 30
+	# Range: 0 ~ 1000
+	escortReputation = 30
+
+#Trades of the workers of the faction villages.
+[merchant]
+	#Factor of the sell prices for a player in the tier friend.
+	# Default: 0.9
+	# Range: 0.1 ~ 1.0
+	friendFactor = 0.9
+	#Factor of the sell prices for a player in the tier ally.
+	# Default: 0.8
+	# Range: 0.1 ~ 1.0
+	allyFactor = 0.8
+
+#Daily schedule of the workers of the faction villages, and the market day. The times are
+#times of the day in ticks: 0 is the sunrise, 6000 is noon, 18000 is midnight. The bounds
+#must be in this order: workStart <= marketStart < marketEnd <= homeStart <= sleepStart. If
+#they are not, the villages use the default values.
+[schedule]
+	#The workers go to the building of their job at this time.
+	# Default: 2000
+	# Range: 0 ~ 23999
+	workStart = 2000
+	#The workers go to the market at this time. The players can trade with them until
+	#marketEnd.
+	# Default: 5000
+	# Range: 0 ~ 23999
+	marketStart = 5000
+	#The market closes at this time, and the workers go back to the building of their job.
+	# Default: 8000
+	# Range: 0 ~ 23999
+	marketEnd = 8000
+	#The workers stop the work and go home at this time.
+	# Default: 11000
+	# Range: 0 ~ 23999
+	homeStart = 11000
+	#The workers go to bed at this time. They sleep until the sunrise.
+	# Default: 12000
+	# Range: 0 ~ 23999
+	sleepStart = 12000
+	#Number of days from one market day to the next. 1: each day is a market day.
+	# Default: 7
+	# Range: 1 ~ 365
+	marketDayPeriod = 7
+	#Number of offers that each worker adds on a market day.
+	# Default: 2
+	# Range: 0 ~ 64
+	marketDayOffers = 2
+	#True: each village has its market day on a different day of the period, from the position
+	#of the village. False: all the villages have the market day on the same day.
+	marketDayForEachVillage = true
+	#Each worker changes its phase from 0 to this number of ticks after the time of the phase,
+	#so that the workers of a village do not all start to walk in the same tick.
+	# Default: 400
+	# Range: 0 ~ 2000
+	workerSpreadTicks = 400
+	#An idle villager of a faction village stays near its home. An inhabitant with no job has no
+	#meeting at the bell: it stays near its home by day and sleeps at night. The workers keep
+	#their market. False: the vanilla meeting at the bell and the vanilla walks.
+	villagersNearHome = true
+
+#Bank of the faction villages.
+[bank]
+	#After a pillage of a bank, the village value and the faction value of the player go to this
+	#value. A lower value does not change. -800 is the tier sworn enemy.
+	# Default: -800
+	# Range: -1000 ~ 1000
+	pillageValue = -800
+	#Experience that a settlement loses at the first pillage of its bank by a player.
+	# Default: 50
+	# Range: 0 ~ 10000
+	pillageLoss = 50
+	#Share of the faction treasury in the banks. Each active village of the faction has an
+	#equal part of this share.
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	treasuryShare = 0.4
+
+#Construction plans of the buildings.
+[construction]
+	#Distance in blocks from the feet of a builder to a block that it places or removes, on the
+	#X axis and on the Z axis.
+	# Default: 2
+	# Range: 1 ~ 4
+	reachHorizontal = 2
+	#Number of layers below the feet of a builder where it places or removes blocks. 1 is the
+	#layer of its floor.
+	# Default: 1
+	# Range: 0 ~ 2
+	reachBelow = 1
+	#Number of layers above the feet of a builder where it places or removes blocks. 1 is the
+	#layer of its head, 2 is one block above its head. With no position to stand near a block, the
+	#plan adds scaffolding.
+	# Default: 2
+	# Range: 1 ~ 3
+	reachAbove = 2
+	#Time in ticks that a builder of a village works on one step of a construction site: one
+	#block. 20 ticks are 1 second. The steps of the scaffolding take half this time.
+	# Default: 20
+	# Range: 1 ~ 1200
+	builderTicksPerStep = 20
+	#True: the builders of the villages use no materials. False: the builders take the
+	#materials of each block from the stock of the village.
+	freeMaterials = false
+	#A block with a material price at this value or more, in emeralds, is valuable. The
+	#builders do not make it from the stock: the village asks the players for it with a quest.
+	# Default: 1.0
+	# Range: 0.01 ~ 10000.0
+	valuableBlockPrice = 1.0
+	#Price in emeralds of a rare block, for the reward of its quest. No recipe makes a rare
+	#block from the items of the economy, for example calcite.
+	# Default: 0.1
+	# Range: 0.0 ~ 1000.0
+	rareBlockPrice = 0.1
+	#A site of the builders that waits for a common material for this time, in minutes, asks
+	#the players for it with a quest. 0: no quest for the common materials.
+	# Default: 5
+	# Range: 0 ~ 1440
+	materialQuestMinutes = 5
+	#True: the builders of a village repair the damaged blocks of the village: the walls, the
+	#gates, the buildings and the paths of its structure pieces.
+	repairs = true
+	#True: the repairs of the builders use no materials. False: the repairs take the materials
+	#from the stock of the village, as the construction sites.
+	freeRepairs = false
+	#True: a repair that replants a crop takes the seeds from the stock of the village, and with
+	#no seeds in the stock, it replants the crop for free. False: the repair waits for the seeds.
+	freeReplant = true
+	#A loaded village with builders looks for its damaged blocks every this number of seconds.
+	# Default: 60
+	# Range: 5 ~ 3600
+	repairCheckSeconds = 60
+	#When the chunks of a site load, the site applies the work of the builders while its chunks
+	#were not loaded: this number of steps at most for each tick.
+	# Default: 32
+	# Range: 1 ~ 4096
+	catchUpStepsPerTick = 32
+	#True: the builders of a village build a new home on a free plot of its streets when the
+	#village needs a home: a job slot of its level has no job post, or a resource of the village
+	#has a surplus. The population of the level is a maximum, not a target.
+	#They also build the buildings of the level and the first market on the free plots.
+	#The village looks for a free plot after the check of the repairs.
+	#False (default): the villages take no new plot for a new home, a building of the level or a
+	#first market. The first post of a village with no post that trades, and a broken market on
+	#its plot, still come back.
+	growth = true
+	#A village with a surplus of a resource for this number of days needs a new home.
+	# Default: 3
+	# Range: 1 ~ 365
+	growthSurplusDays = 3
+	#After the start of a new home, a village waits this number of days before a new home for
+	#a surplus. A job slot with no job post does not wait.
+	# Default: 2
+	# Range: 0 ~ 365
+	growthHomeDelayDays = 2
+	#True: the builders of a village build the fields and the mills of its level outside its
+	#palisade, in the territory of the village. The village looks for a site after the check of
+	#the repairs and the growth on the plots.
+	land = true
+
+#Base values of each unit type.
+[unit]
+
+	[unit.guard]
+		#Base maximum health (half hearts).
+		# Default: 30.0
+		# Range: 1.0 ~ 1024.0
+		health = 30.0
+		#Base attack damage without the weapon.
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 3.0
+		#Base armor points without the armor items.
+		# Default: 4.0
+		# Range: 0.0 ~ 30.0
+		armor = 4.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.3
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.3
+		#Distance in blocks at which the unit can see a target.
+		# Default: 24.0
+		# Range: 4.0 ~ 128.0
+		followRange = 24.0
+
+	[unit.archer]
+		#Base maximum health (half hearts).
+		# Default: 20.0
+		# Range: 1.0 ~ 1024.0
+		health = 20.0
+		#Base attack damage without the weapon.
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 2.0
+		#Base armor points without the armor items.
+		# Default: 2.0
+		# Range: 0.0 ~ 30.0
+		armor = 2.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.3
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.3
+		#Distance in blocks at which the unit can see a target.
+		# Default: 32.0
+		# Range: 4.0 ~ 128.0
+		followRange = 32.0
+
+	[unit.captain]
+		#Base maximum health (half hearts).
+		# Default: 40.0
+		# Range: 1.0 ~ 1024.0
+		health = 40.0
+		#Base attack damage without the weapon.
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 4.0
+		#Base armor points without the armor items.
+		# Default: 6.0
+		# Range: 0.0 ~ 30.0
+		armor = 6.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.3
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.3
+		#Distance in blocks at which the unit can see a target.
+		# Default: 28.0
+		# Range: 4.0 ~ 128.0
+		followRange = 28.0
+
+	[unit.healer]
+		#Base maximum health (half hearts).
+		# Default: 20.0
+		# Range: 1.0 ~ 1024.0
+		health = 20.0
+		#Base attack damage without the weapon.
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 1.0
+		#Base armor points without the armor items.
+		# Default: 0.0
+		# Range: 0.0 ~ 30.0
+		armor = 0.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.32
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.32
+		#Distance in blocks at which the unit can see a target.
+		# Default: 24.0
+		# Range: 4.0 ~ 128.0
+		followRange = 24.0
+
+	[unit.golem]
+		#Base maximum health (half hearts).
+		# Default: 120.0
+		# Range: 1.0 ~ 1024.0
+		health = 120.0
+		#Base attack damage without the weapon.
+		# Default: 14.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 14.0
+		#Base armor points without the armor items.
+		# Default: 6.0
+		# Range: 0.0 ~ 30.0
+		armor = 6.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.22
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.22
+		#Distance in blocks at which the unit can see a target.
+		# Default: 24.0
+		# Range: 4.0 ~ 128.0
+		followRange = 24.0
+
+	[unit.rider]
+		#Base maximum health (half hearts).
+		# Default: 30.0
+		# Range: 1.0 ~ 1024.0
+		health = 30.0
+		#Base attack damage without the weapon.
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		attackDamage = 3.0
+		#Base armor points without the armor items.
+		# Default: 2.0
+		# Range: 0.0 ~ 30.0
+		armor = 2.0
+		#Movement speed attribute (zombie: 0.23, vindicator: 0.35).
+		# Default: 0.3
+		# Range: 0.05 ~ 1.0
+		movementSpeed = 0.3
+		#Distance in blocks at which the unit can see a target.
+		# Default: 32.0
+		# Range: 4.0 ~ 128.0
+		followRange = 32.0
+
+#The pillager faction: the territories around the pillager camps (the structures of the tag
+##folkhold_world:pillager_sites), the patrols and the reputation.
+[pillagers]
+	#Radius of the territory of a pillager camp, in chunks. The claims of the settlements
+	#always win. A new value applies to the camps that the mod finds after the change.
+	# Default: 6
+	# Range: 1 ~ 32
+	territoryRadius = 6
+	#Time in seconds that a player stays in a pillager territory before a patrol leaves the
+	#camp for this player.
+	# Default: 30
+	# Range: 1 ~ 3600
+	patrolDelaySeconds = 30
+	#Time in seconds between two patrols for the same player.
+	# Default: 300
+	# Range: 0 ~ 86400
+	patrolCooldownSeconds = 300
+	#Pillagers in a patrol for a hostile player. 0 turns off the patrols.
+	# Default: 3
+	# Range: 0 ~ 16
+	patrolSize = 3
+	#Abstract patrols of each pillager camp. A patrol walks a loop around its camp, in the
+	#territory, also with no player near. 0 removes the patrols of the camps.
+	# Default: 2
+	# Range: 0 ~ 4
+	patrolsPerCamp = 2
+	#Minutes of game time before a camp sends again a patrol with no living member, with new
+	#members.
+	# Default: 20
+	# Range: 0 ~ 1440
+	patrolRespawnMinutes = 20
+	#Pillagers that a patrol gets more for a sworn enemy of the pillagers.
+	# Default: 2
+	# Range: 0 ~ 16
+	swornEnemyExtra = 2
+	#Distance in blocks from the player to the spawn position of a patrol, in the direction of
+	#the camp. A player nearer to the camp gets the patrol at the camp.
+	# Default: 32
+	# Range: 8 ~ 64
+	spawnDistance = 32
+	#Change of the reputation with the pillagers when a player kills an illager in a pillager
+	#territory. The reputation with the pillagers never goes up.
+	# Default: -10
+	# Range: -1000 ~ 0
+	killReputation = -10
+	#The patrols of a camp attack the caravans that cross its territory. A caravan with no
+	#entities has an abstract fight. A caravan with entities gets a real attack.
+	caravanEncounters = true
+	#Attack damage of one pillager in an abstract fight with a caravan. The strength of a
+	#fighter is its health multiplied by its damage. The guards use unit.guard.attackDamage.
+	# Default: 2.5
+	# Range: 0.0 ~ 100.0
+	encounterDamage = 2.5
+	#Share of the cargo and of the payment that a caravan loses when a patrol beats its guards
+	#in an abstract fight.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	encounterCargoLoss = 0.5
+	#Minutes of game time before a caravan can meet a patrol of the same camp again.
+	# Default: 10
+	# Range: 0 ~ 1440
+	encounterCooldownMinutes = 10

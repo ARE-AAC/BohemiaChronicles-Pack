@@ -1,0 +1,308 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "12_chronicle_life"
+	group: "1000000000000100"
+	icon: {
+		id: "via_romana:charting_map"
+	}
+	id: "2000000000000012"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "livestock:chicken_house"
+			}
+			id: "3000000000001201"
+			rewards: [
+				{
+					id: "5000000000001201"
+					item: {
+						count: 1
+						id: "livestock:farm_guide_book"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5000000000001221"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001201"
+				item: { count: 1, id: "livestock:feeding_trough" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000001201"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "3000000000001202"
+			rewards: [{
+				count: 8
+				id: "5000000000001202"
+				item: {
+					count: 1
+					id: "salt:salt"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001202"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000001202"]
+			icon: {
+				id: "lilis_pottery:pottery_table"
+			}
+			id: "3000000000001203"
+			rewards: [{
+				count: 16
+				id: "5000000000001203"
+				item: {
+					count: 1
+					id: "minecraft:clay_ball"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001203"
+				item: { count: 1, id: "lilis_pottery:pottery_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000001201"]
+			icon: {
+				id: "redomesticate:pet_bed_red"
+			}
+			id: "3000000000001204"
+			rewards: [{
+				count: 8
+				id: "5000000000001204"
+				item: {
+					count: 1
+					id: "minecraft:bone"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001204"
+				item: { count: 1, id: "redomesticate:pet_bed_red" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "camping:grill"
+			}
+			id: "3000000000001205"
+			rewards: [
+				{
+					id: "5000000000001205"
+					item: {
+						count: 1
+						id: "chalk:chalk_box"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000001225"
+					item: {
+						count: 1
+						id: "camping:grill"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4000000000001205"
+					item: { count: 1, id: "chalk:chalk" }
+					type: "item"
+				}
+				{
+					id: "4000000000001225"
+					item: { count: 1, id: "minecraft:campfire" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3000000000001205"]
+			icon: {
+				id: "via_romana:charting_map"
+			}
+			id: "3000000000001206"
+			rewards: [
+				{
+					count: 4
+					id: "5000000000001206"
+					item: {
+						count: 1
+						id: "minecraft:oak_sign"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5000000000001226"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001206"
+				item: { count: 1, id: "via_romana:charting_map" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3000000000001207"
+			rewards: [{
+				count: 4
+				id: "5000000000001207"
+				item: {
+					count: 1
+					id: "minecraft:emerald"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001207"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000001205"]
+			icon: {
+				id: "betterarcheology:archeology_table"
+			}
+			id: "3000000000001208"
+			rewards: [
+				{
+					id: "5000000000001208"
+					item: {
+						count: 1
+						id: "betterarcheology:iron_brush"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000001228"
+					item: {
+						count: 1
+						id: "minecraft:armor_stand"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001208"
+				item: { count: 1, id: "betterarcheology:archeology_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3000000000001207"]
+			icon: {
+				id: "bountiful:bountyboard"
+			}
+			id: "3000000000001209"
+			rewards: [{
+				count: 6
+				id: "5000000000001209"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001209"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000001209"]
+			icon: {
+				id: "siegemachines:siege_workbench"
+			}
+			id: "3000000000001210"
+			rewards: [
+				{
+					count: 8
+					id: "5000000000001210"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5000000000001230"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001210"
+				item: { count: 1, id: "siegemachines:siege_workbench" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+	]
+}

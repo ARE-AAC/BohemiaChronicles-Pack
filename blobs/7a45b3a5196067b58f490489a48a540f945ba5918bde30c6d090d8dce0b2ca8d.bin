@@ -1,0 +1,48 @@
+[core]
+	"Temperature Enabled" = true
+	"Thirst Enabled" = true
+	"Health Overhaul Enabled" = true
+	"Localized Body Damage Enabled" = true
+	"Temperature Difficulty Mode" = "NORMAL"
+
+[food]
+	"Base Food Exhaustion" = 0.0
+	"Sprinting Food Exhaustion" = 0.0
+	"On Attack Food Exhaustion" = 0.0
+
+[temperature]
+	"Dangerous Heat Temperature Effects" = true
+	"Dangerous Cold Temperature Effects" = true
+
+	[temperature.temperature-immunity]
+		"Temperature Immunity On First Spawn Enabled" = true
+		"Temperature Immunity On First Spawn Time" = 21600
+
+	[temperature.secondary_effects]
+		"Heat Thirst Effect Modifier" = 0.02
+
+	[temperature.integration]
+		[temperature.integration.serene-seasons]
+			"Serene Seasons Enabled" = true
+
+[thirst]
+	# Gentle medieval tavern/canteen thirst: non-lethal, ~1-2 in-game weeks per drink
+	"Dangerous Dehydration" = false
+	"Dehydration Damage Scaling" = 0.5
+	"Thirst Effect Modifier" = 0.05
+
+	[thirst.exhaustion]
+		"Base Hydration Exhaustion" = 0.001
+		"Sprinting Hydration Exhaustion" = 0.003
+		"On Jump Hydration Exhaustion" = 0.002
+		"On Block Break Hydration Exhaustion" = 0.001
+		"On Attack Hydration Exhaustion" = 0.002
+
+[health-overhaul]
+	[health-overhaul.heart-loss]
+		"Hearts Lost On Death" = 0
+
+[body-damage]
+	"Body Damage Multiplier" = 0.75
+	"Body Part Health Ratio Recovered" = 0.85
+	"Health Ratio Recovered" = 1.0

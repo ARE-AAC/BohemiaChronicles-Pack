@@ -1,0 +1,17 @@
+{
+  "allowLocksToBeBroken": {
+    "value": true
+  },
+  "lockBreakingMultiplier": {
+    "value": 4.0
+  },
+  "enableLockpicking": {
+    "value": true
+  },
+  "useKeyringMenu": {
+    "value": true
+  },
+  "allowNpcsToOpenDoors": {
+    "value": false
+  }
+}

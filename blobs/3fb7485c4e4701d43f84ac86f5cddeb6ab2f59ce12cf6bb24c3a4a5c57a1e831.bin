@@ -1,0 +1,247 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "08_pastoral_and_kingdoms"
+	group: "1000000000000100"
+	icon: {
+		id: "farm_and_charm:stove"
+	}
+	id: "2000000000000008"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farm_and_charm:stove"
+			}
+			id: "3000000000000801"
+			rewards: [
+				{
+					count: 24
+					id: "5000000000000801"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_copper"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000000802"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmers_bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4000000000000801"
+					item: { count: 1, id: "farm_and_charm:stove" }
+					type: "item"
+				}
+				{
+					id: "4000000000000802"
+					item: { count: 1, id: "farm_and_charm:silo_wood" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000801"]
+			icon: {
+				id: "vinery:fermentation_barrel"
+			}
+			id: "3000000000000802"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000803"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000000804"
+					item: {
+						count: 1
+						id: "vinery:apple_wine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000803"
+					item: { count: 1, id: "vinery:grapevine_pot" }
+					type: "item"
+				}
+				{
+					id: "4000000000000804"
+					item: { count: 1, id: "vinery:fermentation_barrel" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000801"]
+			icon: {
+				id: "bakery:baker_station"
+			}
+			id: "3000000000000803"
+			rewards: [
+				{
+					count: 2
+					id: "5000000000000805"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5000000000000806"
+					item: {
+						count: 1
+						id: "bakery:croissant"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000807"
+					item: {
+						count: 1
+						id: "meadow:cheese_wheel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000805"
+					item: { count: 1, id: "meadow:cheese_form" }
+					type: "item"
+				}
+				{
+					id: "4000000000000806"
+					item: { count: 1, id: "bakery:baker_station" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3000000000000802"
+				"3000000000000803"
+			]
+			icon: {
+				id: "butchery:iron_cleaver"
+			}
+			id: "3000000000000804"
+			rewards: [
+				{
+					count: 3
+					id: "5000000000000808"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000809"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4000000000000807"
+					item: { count: 1, id: "butchery:iron_cleaver" }
+					type: "item"
+				}
+				{
+					id: "4000000000000808"
+					item: { count: 1, id: "butchery:iron_skinning_knife" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000804"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "3000000000000805"
+			rewards: [
+				{
+					count: 4
+					id: "5000000000000810"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000811"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				id: "4000000000000809"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000805"]
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "3000000000000806"
+			rewards: [
+				{
+					count: 3
+					id: "5000000000000812"
+					item: {
+						count: 1
+						id: "lightmanscurrency:coin_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "5000000000000813"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [{
+				id: "4000000000000810"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

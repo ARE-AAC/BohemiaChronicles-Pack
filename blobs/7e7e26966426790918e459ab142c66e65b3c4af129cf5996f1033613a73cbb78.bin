@@ -1,0 +1,87 @@
+{
+  "isCrouchMiningAllowed": true,
+  "multiplyToolDamage": true,
+  "multiplyFoodExhaustion": true,
+  "leafParticleLifeTimeLength": 1.0,
+  "leafParticleCount": 2,
+  "treeLifetimeLength": 3.4,
+  "cactusLifetimeLength": 2.5,
+  "bambooLifetimeLength": 2.0,
+  "chorusLifetimeLength": 4.0,
+  "filter": {
+    "log": {
+      "whitelistedBlockTags": [
+        "minecraft:logs"
+      ],
+      "whitelistedBlocks": [],
+      "blacklistedBlocks": []
+    },
+    "leaves": {
+      "whitelistedBlockTags": [
+        "minecraft:leaves"
+      ],
+      "whitelistedBlocks": [],
+      "blacklistedBlocks": []
+    },
+    "tool": {
+      "whitelistedItemTags": [
+        "minecraft:axes",
+        "c:tools/paxels"
+      ],
+      "whitelistedItems": [],
+      "blacklistedItems": []
+    }
+  },
+  "limitations": {
+    "maxLeavesDistance": 8,
+    "maxTreeDistance": 9,
+    "treeFallRequirements": {
+      "maxAmountType": "BASE_BLOCK_AMOUNT",
+      "maxAmount": 256,
+      "minTreeHeight": 3,
+      "onlyRequiredTool": true
+    },
+    "bambooFallRequirements": {
+      "maxAmountType": "BASE_BLOCK_AMOUNT",
+      "maxAmount": 200,
+      "minTreeHeight": 2,
+      "onlyRequiredTool": false
+    },
+    "chorusFallRequirements": {
+      "maxAmountType": "BASE_BLOCK_AMOUNT",
+      "maxAmount": 200,
+      "minTreeHeight": 2,
+      "onlyRequiredTool": false
+    },
+    "cactusFallRequirements": {
+      "maxAmountType": "BASE_BLOCK_AMOUNT",
+      "maxAmount": 200,
+      "minTreeHeight": 2,
+      "onlyRequiredTool": false
+    }
+  },
+  "features": {
+    "disableCactusTrees": true,
+    "disableBambooTrees": true,
+    "disableChorusTrees": true,
+    "allowMixedTrees": false,
+    "treeChopCompat": true
+  },
+  "physics": {
+    "treeDamage": false,
+    "damagePerBlock": 1.5,
+    "maxDamage": 20.0,
+    "knockback": 1.0,
+    "leavesPush": false,
+    "solidTrunk": false
+  },
+  "treeBreaking": {
+    "enableBreakingSpeedModification": true,
+    "axeSpeedMultiplier": 80,
+    "noAxeSpeedMultiplier": 30,
+    "isLootDropOnSingleBlock": true
+  },
+  "maxAmount": 384,
+  "maxTreeDistance": 12,
+  "maxLeavesDistance": 10
+}

@@ -1,0 +1,89 @@
+[settings]
+	#Max height of entities that can be picked up in survival mode
+	# Default: 2.5
+	# Range: 0.0 ~ 10.0
+	maxEntityHeight = 2.05
+	#Max width of entities that can be picked up in survival mode
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	maxEntityWidth = 1.6
+	#Allow babies to be carried even when adult mob is blacklisted (or not whitelisted)
+	allowBabies = true
+	#Whether Players can be picked up. Creative players can't be picked up in Survival Mode
+	pickupPlayers = false
+	#Whether hostile mobs should be able to picked up in survival mode
+	pickupHostileMobs = false
+	#Use Whitelist instead of Blacklist for Blocks
+	useWhitelistBlocks = false
+	#Use Whitelist instead of Blacklist for Entities
+	useWhitelistEntities = false
+	#Allow all blocks to be picked up, not just Tile Entites. White/Blacklist will still be respected.
+	pickupAllBlocks = false
+	#General Settings
+	#Maximum distance from where Blocks and Entities can be picked up
+	# Default: 2.5
+	# Range: 0.0 ~ 1.7976931348623157E308
+	maxDistance = 2.5
+	#Pickup distance scales with player reach
+	scaleDistance = true
+	#Size of entities is considered relative to player scale
+	relativePlayerScale = true
+	#Slowness multiplier for blocks
+	# Default: 1.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	blockSlownessMultiplier = 1.0
+	#Slowness multiplier for entities
+	# Default: 1.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	entitySlownessMultiplier = 1.0
+	#Maximum stack limit for entities
+	# Default: 10
+	# Range: > 1
+	maxEntityStackLimit = 10
+	#More complex Tile Entities slow down the player more
+	heavyTiles = true
+	#Whether Blocks and Entities slow the creative player down when carried
+	slownessInCreative = true
+	#Larger Entities slow down the player more
+	heavyEntities = true
+	#Use Whitelist instead of Blacklist for Stacking
+	useWhitelistStacking = false
+	#Whether the player can hit blocks and entities while carrying or not
+	hitWhileCarrying = false
+	#Whether the player drops the carried object when hit or not
+	dropCarriedWhenHit = false
+	#Use custom Pickup Scripts. Having this set to false, will not allow you to run scripts, but will increase your performance
+	useScripts = false
+	#Allows entities to be stacked on top of each other
+	stackableEntities = true
+	#Whether entities' size matters when stacking or not. This means that larger entities cannot be stacked on smaller ones
+	entitySizeMattersStacking = true
+	#Usually all the block state information is retained when placing a block that was picked up. But some information is changed to a modified property, like rotation or orientation. In this list, add additional properties that should NOT be saved and instead be updated when placed. Format: modid:block[propertyname]. Note: You don't need to add an entry for every subtype of a same block. For example, we only add an entry for one type of slab, but the change is applied to all slabs.
+	placementStateExceptions = ["minecraft:chest[type]", "minecraft:stone_button[face]", "minecraft:vine[north,east,south,west,up]", "minecraft:creeper_head[rotation]", "minecraft:glow_lichen[north,east,south,west,up,down]", "minecraft:oak_sign[rotation]", "minecraft:oak_trapdoor[half]"]
+	#Whether players in Survival Mode can pick up unbreakable blocks. Creative players always can.
+	pickupUnbreakableBlocks = false
+
+[blacklist]
+	#Blacklist. Read about the format here: https://github.com/Tschipp/CarryOn/wiki/Black---and-Whitelist-Config
+	#Blocks that cannot be picked up
+	forbiddenTiles = ["folkhold_world:bank_chest", "folkhold_world:village_heart", "currents_of_trade:anchor_point", "#forge:immovable", "#forge:relocation_not_supported", "#neoforge:immovable", "#neoforge:relocation_not_supported", "minecraft:end_portal", "minecraft:piston_head", "#c:relocation_not_supported", "minecraft:end_gateway", "minecraft:tall_grass", "minecraft:large_fern", "minecraft:peony", "minecraft:rose_bush", "minecraft:lilac", "minecraft:sunflower", "minecraft:*_bed", "minecraft:*_door", "minecraft:big_dripleaf_stem", "minecraft:waterlily", "minecraft:cake", "minecraft:nether_portal", "minecraft:tall_seagrass", "animania:block_trough", "animania:block_invisiblock", "colossalchests:*", "ic2:*", "bigreactors:*", "forestry:*", "tconstruct:*", "rustic:*", "botania:*", "astralsorcery:*", "quark:colored_bed_*", "immersiveengineering:*", "embers:block_furnace", "embers:ember_bore", "embers:ember_activator", "embers:mixer", "embers:heat_coil", "embers:large_tank", "embers:crystal_cell", "embers:alchemy_pedestal", "embers:boiler", "embers:combustor", "embers:catalzyer", "embers:field_chart", "embers:inferno_forge", "storagedrawers:framingtable", "skyresources:*", "lootbags:*", "exsartagine:*", "aquamunda:tank", "opencomputers:*", "malisisdoors:*", "industrialforegoing:*", "minecolonies:*", "thaumcraft:pillar*", "thaumcraft:infernal_furnace", "thaumcraft:placeholder*", "thaumcraft:infusion_matrix", "thaumcraft:golem_builder", "thaumcraft:thaumatorium*", "magneticraft:oil_heater", "magneticraft:solar_panel", "magneticraft:steam_engine", "magneticraft:shelving_unit", "magneticraft:grinder", "magneticraft:sieve", "magneticraft:solar_tower", "magneticraft:solar_mirror", "magneticraft:container", "magneticraft:pumpjack", "magneticraft:refinery", "magneticraft:hydraulic_press", "magneticraft:multiblock_gap", "refinedstorage:*", "mcmultipart:*", "enderstorage:*", "betterstorage:*", "practicallogistics2:*", "wearablebackpacks:*", "rftools:screen", "rftools:creative_screen", "create:*", "magic_doorknob:*", "iceandfire:*", "ftbquests:*", "waystones:*", "contact:*", "framedblocks:*", "securitycraft:*", "forgemultipartcbe:*", "integrateddynamics:cable", "mekanismgenerators:wind_generator", "cookingforblockheads:cabinet", "cookingforblockheads:corner", "cookingforblockheads:counter", "cookingforblockheads:oven", "cookingforblockheads:toaster", "cookingforblockheads:milk_jar", "cookingforblockheads:cow_jar", "cookingforblockheads:fruit_basket", "cookingforblockheads:cooking_table", "cookingforblockheads:fridge", "cookingforblockheads:sink", "chipped:*", "irons_spellbooks:*", "create*:*", "simple_pipes:*", "libmultipart:*", "quark:tiny_potato", "ait:*", "vampirism:*", "extrastorage:*", "relics:researching_table", "sophisticatedstorage:*chest", "powah:*", "advancementtrophies:trophy", "mekanismgenerators:heat_generator", "mna:filler_block", "create_enchantment_industry:*", "graveyard:*", "immersivepetroleum:*", "tardis:interior_door", "cuffed:*", "littletiles:*", "butchersdelight:*", "extended_drawers:*", "functionalstorage:*", "sophisticatedstorage:*", "modern_industrialization:*_cable", "modern_industrialization:item_pipe", "modern_industrialization:*_item_pipe", "modern_industrialization:fluid_pipe", "modern_industrialization:*_fluid_pipe", "yigd:*", "domum_ornamentum:*", "connectiblechains:*", "cobblemon:*", "snowrealmagic:*", "forbidden_arcanus:black_hole", "sgjourney:*", "copycats:*", "expandedstorage:*", "replication:*", "coloreditemframes:*", "minecraft:lectern", "minecraft:bell", "farmersdelight:rope", "farmersdelight:canvas_sign", "farmersdelight:canvas_wall_sign"]
+	#Entities that cannot be picked up
+	forbiddenEntities = ["folkhold_world:guard", "folkhold_world:archer", "folkhold_world:captain", "folkhold_world:healer", "folkhold_world:rider", "folkhold_world:caravan_merchant", "currents_of_trade:wandering_sailor", "currents_of_trade:trade_boat", "currents_of_trade:sloop", "currents_of_trade:cargo_boat", "#c:capturing_not_supported", "#c:teleporting_not_supported", "minecraft:end_crystal", "minecraft:ender_dragon", "minecraft:ghast", "minecraft:fireball", "minecraft:small_fireball", "minecraft:whither_skull", "minecraft:shulker", "minecraft:leash_knot", "minecraft:armor_stand", "minecraft:whither_skull_dangerous", "minecraft:dragon_fireball", "minecraft:item_frame", "minecraft:painting", "minecraft:shulker_bullet", "minecraft:evoker_fangs", "minecraft:glow_item_frame", "minecraft:tnt", "minecraft:trident", "minecraft:arrow", "minecraft:spectral_arrow", "minecraft:interaction", "minecraft:marker", "minecraft:block_display", "minecraft:item_display", "minecraft:text_display", "animania:hamster", "animania:ferret*", "animania:hedgehog*", "animania:cart", "animania:wagon", "mynko:*", "pixelmon:*", "mocreatures:*", "quark:totem", "vehicle:*", "securitycraft:*", "taterzens:npc", "easy_npc:*", "bodiesbodies:dead_body", "littletiles:*", "connectiblechains:*", "cobblemon:*", "create:*", "swem:*", "toms_mobs:*", "simulated:*", "aeronautics:*", "offroad:*", "coloreditemframes:*", "wan_ancient_beasts:*", "minecraft:villager", "minecraft:wandering_trader", "minecraft:zombie_villager", "minecraft:pillager", "minecraft:vindicator", "minecraft:evoker", "minecraft:illusioner", "minecraft:witch", "minecraft:zombie", "minecraft:skeleton", "minecraft:husk", "minecraft:stray", "minecraft:drowned", "minecraft:bogged", "minecraft:piglin", "minecraft:piglin_brute", "minecraft:zombified_piglin", "mca:male_villager", "mca:female_villager", "mca:villager", "mca:male_zombie_villager", "mca:female_zombie_villager", "mca:grim_reaper", "recruits:*", "illagerinvasion:*", "guardvillagers:*", "assortedseacreatures:narwhal", "assortedseacreatures:sea_otter", "assortedseacreatures:seal", "assortedseacreatures:walrus", "hybrid_birds:albatross", "hybrid_birds:peacock", "hybrid_birds:pelican", "hybrid_birds:swan", "animalgarden_olivebaboon:olivebaboon", "koopascritters:southern_patas_monkey", "koopascritters:southern_patas_monkey_female", "koopascritters:uakari_monkey", "koopascritters:binturong", "koopascritters:bush_dog", "animalgarden_spottedhyena:spottedhyena", "koopascritters:aardwolf_kc", "koopascritters:tibetan_fox", "koopascritters:pallas_cat", "koopascritters:serval", "koopascritters:asian_leopard_cat", "koopascritters:clouded_leopard", "koopascritters:sumatran_rhino", "koopascritters:cape_buffalo", "koopascritters:giant_muntjac", "koopascritters:impalla", "koopascritters:klipspringer", "animalgarden_bongo:bongo", "animalgarden_vicuna:vicuna", "alpinewhispers:reindeer", "alpinewhispers:alpine_sheep", "koopascritters:chacoan_peccary", "koopascritters:yellow_eye_penguin", "koopascritters:northern_rock_hopper_penguin", "koopascritters:gentoo_penguin", "koopascritters:chinstrap_penguin", "koopascritters:burrowing_owl", "koopascritters:emerald_toucanet", "koopascritters:california_quail", "koopascritters:rock_ptarmigan", "koopascritters:marabou_stork", "koopascritters:roseate_spoonbill", "koopascritters:mexican_rosy_boa", "koopascritters:tricolor_hognose_snake", "koopascritters:fly_river_turtle", "koopascritters:yangtze_giant_softshell_turtle", "koopascritters:chinese_crocodile_lizard_kc", "koopascritters:pink_land_iguana", "koopascritters:chuckwalla", "koopascritters:psychedelic_jelly", "koopascritters:upside_down_jellyfish", "koopascritters:oceanic_manta_ray", "koopascritters:ocellate_river_ray", "koopascritters:bowmouth_guitarfish", "koopascritters:goblin_shark", "koopascritters:bonnet_head_shark", "koopascritters:agazzis_cichlid", "koopascritters:clown_loach", "koopascritters:peacock_bass", "koopascritters:totoaba", "animalgarden_alligatorgar:alligatorgar", "koopascritters:dwarf_sperm_whale", "koopascritters:vaquita", "alexsmobs:capuchin_monkey", "alexsmobs:gelada_monkey", "livingthings:monkey", "alexsmobs:gorilla"]
+	#Entities that cannot have other entities stacked on top of them
+	forbiddenStacking = ["minecraft:horse", "minecraft:ender_dragon"]
+
+[whitelist]
+	#Whitelist. Read about the format here: https://github.com/Tschipp/CarryOn/wiki/Black---and-Whitelist-Config
+	#Entities that CAN be picked up (useWhitelistEntities must be true)
+	allowedEntities = []
+	#Blocks that CAN be picked up (useWhitelistBlocks must be true)
+	allowedBlocks = []
+	#Entities that CAN have other entities stacked on top of them (useWhitelistStacking must be true)
+	allowedStacking = []
+
+[customPickupConditions]
+	#Custom Pickup Conditions. Read about the format here: https://github.com/Tschipp/CarryOn/wiki/Custom-Pickup-Condition-Config
+	#Custom Pickup Conditions for Blocks
+	customPickupConditionsBlocks = []
+	#Custom Pickup Conditions for Entities
+	customPickupConditionsEntities = []

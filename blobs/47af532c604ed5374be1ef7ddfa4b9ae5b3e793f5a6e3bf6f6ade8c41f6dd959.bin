@@ -1,0 +1,17 @@
+#Recruits Config:
+[Recruits]
+	UpdateCheckerServerside = false
+	RecruitCurrency = "minecraft:emerald"
+	RecruitsMaxXpForLevelUp = 250
+	RecruitsMaxXpLevel = 20
+	MaxRecruitsForPlayer = 100
+	TargetBlackList = ["minecraft:creeper", "minecraft:ghast", "minecraft:enderman", "minecraft:zombified_piglin", "corpse:corpse", "minecraft:armorstand"]
+	FoodBlackList = ["minecraft:poisonous_potato", "minecraft:spider_eye", "minecraft:pufferfish"]
+	MountWhitelist = ["minecraft:camel", "minecraft:mule", "minecraft:donkey", "minecraft:horse", "minecraft:llama", "minecraft:pig", "minecraft:boat", "minecraft:minecart", "smallships:cog", "smallships:brigg", "smallships:galley", "smallships:drakkar", "siegeweapons:catapult", "siegeweapons:ballista"]
+	ShouldRecruitPatrolsSpawn = true
+	RecruitPatrolsSpawnChance = 20.0
+	RecruitPatrolSpawnInterval = 25
+	RecruitPatrolDespawnTime = 45
+	ShouldPillagerPatrolsSpawn = true
+	PillagerPatrolsSpawnChance = 15.0
+	PillagerPatrolSpawnInterval = 45

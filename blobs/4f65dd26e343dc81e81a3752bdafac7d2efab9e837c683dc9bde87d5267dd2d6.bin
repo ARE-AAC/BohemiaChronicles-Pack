@@ -1,0 +1,223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "11_wharf"
+	group: "1000000000000100"
+	icon: {
+		id: "minecraft:barrel"
+	}
+	id: "2000000000000011"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "meadow:woodcutter"
+			}
+			id: "3000000000001101"
+			rewards: [{
+				count: 2
+				id: "5000000000001101"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001101"
+				item: { count: 1, id: "meadow:woodcutter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "valhelsia_furniture:oak_stool"
+			}
+			id: "3000000000001102"
+			rewards: [{
+				count: 2
+				id: "5000000000001102"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001102"
+				item: { count: 1, id: "valhelsia_furniture:oak_stool" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "furniture:oak_shutter"
+			}
+			id: "3000000000001103"
+			rewards: [{
+				id: "5000000000001103"
+				item: {
+					count: 1
+					id: "minecraft:flower_pot"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001103"
+				item: { count: 1, id: "furniture:oak_shutter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "3000000000001104"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001104"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:baked_potato"
+			}
+			id: "3000000000001105"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001105"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_nugget"
+			}
+			id: "3000000000001106"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001106"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "3000000000001107"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001107"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "3000000000001108"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001108"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "3000000000001109"
+			rewards: [{
+				count: 2
+				id: "5000000000001109"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001109"
+				item: { count: 1, id: "minecraft:barrel" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3000000000001110"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001110"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:ladder"
+			}
+			id: "3000000000001111"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001111"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:red_banner"
+			}
+			id: "3000000000001112"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001112"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "3000000000001113"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001113"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+}

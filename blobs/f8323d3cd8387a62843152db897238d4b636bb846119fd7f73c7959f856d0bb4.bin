@@ -1,0 +1,45 @@
+{
+ group: "1000000000000100"
+ id: "2000000000000013"
+ filename: "13_restoration"
+ order_index: 12
+ icon: { id: "minecraft:golden_helmet" }
+ quests: [
+ {
+ id: "3000000000001301"
+ icon: { id: "minecraft:iron_sword" }
+ x: -4.5d
+ y: 0.0d
+ tasks: [{ id: "4000000000001301", type: "advancement", advancement: "medieval_knight_dream:crown/arms" }]
+ }
+ {
+ id: "3000000000001302"
+ icon: { id: "minecraft:chest" }
+ x: -1.5d
+ y: 0.0d
+ tasks: [{ id: "4000000000001302", type: "advancement", advancement: "medieval_knight_dream:crown/trade" }]
+ }
+ {
+ id: "3000000000001303"
+ icon: { id: "farmersdelight:beef_stew" }
+ x: 1.5d
+ y: 0.0d
+ tasks: [{ id: "4000000000001303", type: "advancement", advancement: "medieval_knight_dream:crown/harvest" }]
+ }
+ {
+ id: "3000000000001304"
+ icon: { id: "minecraft:bell" }
+ x: 4.5d
+ y: 0.0d
+ tasks: [{ id: "4000000000001304", type: "advancement", advancement: "medieval_knight_dream:crown/town" }]
+ }
+ {
+ id: "3000000000001305"
+ icon: { id: "minecraft:golden_helmet" }
+ x: 0.0d
+ y: 2.0d
+ dependencies: ["3000000000001301","3000000000001302","3000000000001303","3000000000001304"]
+ tasks: [{ id: "4000000000001305", type: "advancement", advancement: "medieval_knight_dream:crown/coronation" }]
+ }
+ ]
+}

@@ -1,0 +1,14 @@
+#Recruits Config Client Side:
+[RecruitsClientSide]
+	PlayVillagerAmbientSound = true
+	RecruitsLookLikeVillagers = true
+	CommandScreenToggle = false
+	RecruitsToasts = true
+	UpdateCheckerClientside = false
+	DisableClaimGUIOverlay = false
+	UpdateMapTiles = true
+	WorldMapUpdateAroundPlayer = true
+	WorldMapNightShading = true
+	WorldMapShowCoordinates = true
+	WorldMapClaimFill = true
+	WorldMapPlayerIconStyle = "OVERHAULED"

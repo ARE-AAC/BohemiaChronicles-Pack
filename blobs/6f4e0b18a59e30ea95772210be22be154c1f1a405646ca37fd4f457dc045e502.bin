@@ -1,0 +1,238 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "10_trail"
+	group: "1000000000000100"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "2000000000000010"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "3000000000001001"
+			rewards: [{
+				count: 2
+				id: "5000000000001001"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001001"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "3000000000001002"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001002"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "3000000000001003"
+			rewards: [{
+				count: 3
+				id: "5000000000001003"
+				item: {
+					count: 1
+					id: "minecraft:wheat_seeds"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001003"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "legendarysurvivaloverhaul:canteen"
+			}
+			id: "3000000000001004"
+			rewards: [{
+				id: "5000000000001004"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:bandage"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001004"
+				item: { count: 1, id: "legendarysurvivaloverhaul:canteen" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "3000000000001005"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001005"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "kingdom_come_combat:bandage"
+			}
+			id: "3000000000001006"
+			rewards: [{
+				id: "5000000000001006"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001006"
+				item: { count: 1, id: "kingdom_come_combat:bandage" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "3000000000001007"
+			rewards: [{
+				count: 4
+				id: "5000000000001007"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001007"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "3000000000001008"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001008"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "3000000000001009"
+			rewards: [{
+				id: "5000000000001009"
+				item: {
+					count: 1
+					id: "kingdom_come_combat:bandage"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001009"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "3000000000001010"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001010"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "3000000000001011"
+			rewards: [{
+				count: 4
+				id: "5000000000001011"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4000000000001011"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "3000000000001012"
+			shape: "rsquare"
+			tasks: [{
+				id: "4000000000001012"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+	]
+}

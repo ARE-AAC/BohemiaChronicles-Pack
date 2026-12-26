@@ -1,0 +1,18 @@
+{
+  "name": "兵器选型与骑乘战斗",
+  "icon": "kingdom_come_combat:iron_poleaxe",
+  "category": "patchouli:kcc_combat",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "中世纪冷兵器定位",
+      "text": "$(li)$(bold)长剑$()：攻守均衡、连招丰富，决斗与单挑之王。$(li)$(bold)钉头锤$()：破甲钝击利器，专克重甲强敌。$(li)$(bold)长柄斧$()：攻击距离长、威慑强，适合压制与马上作战。$(li)$(bold)盾牌$()：初出茅庐保命与格挡箭矢的首选。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "骑乘冲锋作战",
+      "text": "策马奔袭时同样支持方向格斗与骑枪冲锋。$(br2)在开阔官道或原野上宜用长剑、骑枪或长柄斧，先拉满马速再切入敌阵，一击脱离后绕弧折返，切忌陷入步兵合围。"
+    }
+  ]
+}
