@@ -2,12 +2,12 @@
     "schemaVersion":  1,
     "packId":  "bohemia-chronicles",
     "name":  "波西米亚纪年",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "mcVersion":  "1.21.1",
     "loaderType":  "NeoForge",
     "loaderVersion":  "21.1.268",
-    "publishedAt":  "2026-12-26T14:54:47.9642315+00:00",
-    "changelog":  "《波西米亚纪年》首版增量发布：231 模组、全量中文汉化、定制低魔中世纪数据包与光影预设。",
+    "publishedAt":  "2026-12-27T07:59:45.9677932+00:00",
+    "changelog":  "v1.0.1 架构与体验大治理：修复 KCC 98% 格挡默认表静默覆盖问题（防憋屈 AI 正式生效）；修复 5 项 P0 内存泄漏/NPE 隐患与 Recruits 清箭防堆积；修复 Geophilic 3 处世界生成标签及沉浸快捷栏汉化占位符；主模组 361 个文件全面模块化重构并通过 169 项自动测试与全套 231 模组实机冒烟；清理 8 份历史配置备份残留。",
     "minLauncherVersion":  "0.5.0",
     "dlcCatalogUrl":  null,
     "files":  [
@@ -864,30 +864,6 @@
                       "sha256":  "311625af2a2b7fd3a519951d5c2911ecadced5c169bc9b7f9361afa4274e4965",
                       "sizeBytes":  4152,
                       "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/311625af2a2b7fd3a519951d5c2911ecadced5c169bc9b7f9361afa4274e4965.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/badmobs-common-1.toml.bak",
-                      "sha256":  "3b147a771e898c3c38fe45ff611b599e28e5d84845098c0adc5b5be4bbba965e",
-                      "sizeBytes":  327363,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/3b147a771e898c3c38fe45ff611b599e28e5d84845098c0adc5b5be4bbba965e.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/badmobs-common-2.toml.bak",
-                      "sha256":  "f1285d0aa8a6e82d24b51dd62d652ef98d2df4537813cd3f1be50ac543569bf0",
-                      "sizeBytes":  295170,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f1285d0aa8a6e82d24b51dd62d652ef98d2df4537813cd3f1be50ac543569bf0.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/badmobs-common-3.toml.bak",
-                      "sha256":  "29c86d50a42219f56598786cd6c67cf9b18666331bc614f7b326f3efa78936c5",
-                      "sizeBytes":  7749,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/29c86d50a42219f56598786cd6c67cf9b18666331bc614f7b326f3efa78936c5.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -2820,22 +2796,6 @@
                       "mirrorUrls":  null
                   },
                   {
-                      "path":  "config/legendarysurvivaloverhaul-common-1.toml.bak",
-                      "sha256":  "7a45b3a5196067b58f490489a48a540f945ba5918bde30c6d090d8dce0b2ca8d",
-                      "sizeBytes":  1394,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/7a45b3a5196067b58f490489a48a540f945ba5918bde30c6d090d8dce0b2ca8d.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/legendarysurvivaloverhaul-common-2.toml.bak",
-                      "sha256":  "82e47df66feb404bfaded4d3ef8621080b9f2978be594667994ca3c17461fa08",
-                      "sizeBytes":  1345,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/82e47df66feb404bfaded4d3ef8621080b9f2978be594667994ca3c17461fa08.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
                       "path":  "config/legendarysurvivaloverhaul-common.toml",
                       "sha256":  "7a45b3a5196067b58f490489a48a540f945ba5918bde30c6d090d8dce0b2ca8d",
                       "sizeBytes":  1394,
@@ -3420,26 +3380,10 @@
                       "mirrorUrls":  null
                   },
                   {
-                      "path":  "config/recruits-client-1.toml.bak",
-                      "sha256":  "4dcf19765eaf8dd2bef4dd6c7e207ac8501b61298ad8595fa4f0947549bcccf7",
-                      "sizeBytes":  420,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4dcf19765eaf8dd2bef4dd6c7e207ac8501b61298ad8595fa4f0947549bcccf7.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
                       "path":  "config/recruits-client.toml",
                       "sha256":  "20741b43fb74c71e6a772e6116d140f4864202b58c7fe23df0860a38aee7565d",
                       "sizeBytes":  2123,
                       "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/20741b43fb74c71e6a772e6116d140f4864202b58c7fe23df0860a38aee7565d.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/recruits-server-1.toml.bak",
-                      "sha256":  "47af532c604ed5374be1ef7ddfa4b9ae5b3e793f5a6e3bf6f6ade8c41f6dd959",
-                      "sizeBytes":  972,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/47af532c604ed5374be1ef7ddfa4b9ae5b3e793f5a6e3bf6f6ade8c41f6dd959.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -4288,14 +4232,6 @@
                       "sha256":  "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3",
                       "sizeBytes":  459,
                       "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3.bin",
-                      "mode":  "managed",
-                      "mirrorUrls":  null
-                  },
-                  {
-                      "path":  "config/visualworkbench-server-1.toml.bak",
-                      "sha256":  "c7c9839d92d9714dd059d0a29113612d3c7d86742055d806ec79addc082b3900",
-                      "sizeBytes":  51,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/c7c9839d92d9714dd059d0a29113612d3c7d86742055d806ec79addc082b3900.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -5501,9 +5437,9 @@
                   },
                   {
                       "path":  "mods/medieval_knight_dream-1.1.5.jar",
-                      "sha256":  "3b43d50c3b015418fee10beeb82f60c90561271ca2615ad5190fd8b4fc2bc67f",
-                      "sizeBytes":  3377235,
-                      "url":  "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.0/3b43d50c3b015418fee10beeb82f60c90561271ca2615ad5190fd8b4fc2bc67f.bin",
+                      "sha256":  "b394ef4d80122135ff66fbb75504068879a9c25b10d9ff5071d060c1570bbf5d",
+                      "sizeBytes":  3823127,
+                      "url":  "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.1/b394ef4d80122135ff66fbb75504068879a9c25b10d9ff5071d060c1570bbf5d.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -6261,17 +6197,17 @@
                   },
                   {
                       "path":  "moonlight-global-datapacks/geophilic_v3_7.zip",
-                      "sha256":  "0e5a783e35f3d4eeffdb81301c1d4aee568ec04892cc255342e4ee09f414b05c",
-                      "sizeBytes":  1039297,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/0e5a783e35f3d4eeffdb81301c1d4aee568ec04892cc255342e4ee09f414b05c.bin",
+                      "sha256":  "4ee37d93c7520f639e31e8d5fe0dc48f6302574c5b491a6b52ccde097df8a05e",
+                      "sizeBytes":  1039301,
+                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4ee37d93c7520f639e31e8d5fe0dc48f6302574c5b491a6b52ccde097df8a05e.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
                   {
                       "path":  "moonlight-global-datapacks/mkd_grand.zip",
-                      "sha256":  "0edf31aaf48af2ca55561da06102b4d9e69e49a0c7ab0be1006dc6d57bb73227",
-                      "sizeBytes":  193366,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/0edf31aaf48af2ca55561da06102b4d9e69e49a0c7ab0be1006dc6d57bb73227.bin",
+                      "sha256":  "2f23a4a53dc82b9efb4aa1682af0fcc3efe205aff020a541acb03703da4418b0",
+                      "sizeBytes":  190573,
+                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/2f23a4a53dc82b9efb4aa1682af0fcc3efe205aff020a541acb03703da4418b0.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -6285,9 +6221,9 @@
                   },
                   {
                       "path":  "moonlight-global-datapacks/mkd_kcc_universal_combat.zip",
-                      "sha256":  "1b329e473d9f650432c878dabece915c694423c9da6cf84c6835188fbd7bd38f",
-                      "sizeBytes":  34835,
-                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/1b329e473d9f650432c878dabece915c694423c9da6cf84c6835188fbd7bd38f.bin",
+                      "sha256":  "1422966b1026f736297d0fdf4b44b641a65ddb64811de15299eef9c794f9fab5",
+                      "sizeBytes":  34866,
+                      "url":  "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/1422966b1026f736297d0fdf4b44b641a65ddb64811de15299eef9c794f9fab5.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
@@ -6781,9 +6717,9 @@
                   },
                   {
                       "path":  "resourcepacks/MKD_ZH_CN_Complete.zip",
-                      "sha256":  "f9f315c7589647c2e4130a0db73721318591ee63f8cc51c703ac5ff0ca16737d",
-                      "sizeBytes":  15613600,
-                      "url":  "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.0/f9f315c7589647c2e4130a0db73721318591ee63f8cc51c703ac5ff0ca16737d.bin",
+                      "sha256":  "2f10b9936abf2f5c089ef261caaf84952bfd6b30ae5c97f4d225a1d382ba86b9",
+                      "sizeBytes":  15613635,
+                      "url":  "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.1/2f10b9936abf2f5c089ef261caaf84952bfd6b30ae5c97f4d225a1d382ba86b9.bin",
                       "mode":  "managed",
                       "mirrorUrls":  null
                   },
