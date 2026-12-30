@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packId": "bohemia-chronicles",
   "name": "波西米亚纪年",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "mcVersion": "1.21.1",
   "loaderType": "NeoForge",
   "loaderVersion": "21.1.268",
-  "publishedAt": "2026-12-30T03:06:01Z",
-  "changelog": "紧急热修：关闭第三方模组 LivedIn 1.1.0 中存在空 Optional 崩溃缺陷的 unmadeBeds 子模块（com.jastkub.unmadebeds.client.BedTracker.look:162），保留其余 5 项 LivedIn 生态效果（积灰宝箱、歪斜画框、余温食物、磨损划痕、忙碌工坊）。",
+  "publishedAt": "2026-12-30T08:02:07Z",
+  "changelog": "新增联机离线皮肤互通伴侣模组 StarEra Skin Sync 1.0.0（仅 30 KB，可选协议）：配合浮星启动器 v0.8.18+，在陶瓦联机 / 局域网 / 专用服务器中离线自定义皮肤自动互相可见，兼容 SkinLayers3D 立体外层与 64x32 老皮肤，并自动消除离线队友撞脸问题；未装该模组的客户端仍可正常进房。",
   "minLauncherVersion": "0.5.0",
   "dlcCatalogUrl": null,
   "files": [
@@ -5304,6 +5304,14 @@
       "sha256": "4795a2dc46c6275d8b75cc34895458fcc311f8092295abfe073870269ccfa8fc",
       "sizeBytes": 2190328,
       "url": "https://cdn.modrinth.com/data/txMuoRai/versions/ZLkRGFj6/epic-knights-addon-2.5-1.21.1-neoforge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/era-skin-sync-1.21.1-neoforge-1.0.0.jar",
+      "sha256": "8b70f8612f2cde3045ec3b38c7757881522d3905b0dfd1f0d22155c2ee7ee872",
+      "sizeBytes": 31638,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/8b70f8612f2cde3045ec3b38c7757881522d3905b0dfd1f0d22155c2ee7ee872.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
