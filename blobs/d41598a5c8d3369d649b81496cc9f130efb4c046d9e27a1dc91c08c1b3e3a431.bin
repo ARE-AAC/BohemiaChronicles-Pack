@@ -1,0 +1,5 @@
+#Diorama Extras server options
+#Tue Dec 29 15:49:55 CST 2026
+share-slime-seed=false
+shared-region-sync=true
+shared-waypoint-scope=team

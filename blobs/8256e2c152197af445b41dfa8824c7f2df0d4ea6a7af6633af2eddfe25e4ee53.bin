@@ -1,0 +1,42 @@
+# Nicks and Dents
+
+# Wear on armour and elytra that somebody is wearing.
+armor=true
+
+# Wear on items in hands, on the ground and in item frames.
+heldItems=true
+
+# Softer wear on icons in the hotbar and in inventories.
+inventoryIcons=true
+
+# Which wearers show it.
+players=true
+mobs=true
+armorStands=true
+
+# How strong the marks are drawn. (0.1 to 1.5)
+strength=1.0
+
+# The same for inventory icons. (0.1 to 1.5)
+iconStrength=0.7
+
+# Badly worn things lose a few pixels at their edges. Off: those pixels only turn dark.
+missingPixels=true
+
+# Light scratches start below this share of the durability. (0.0 to 1.0)
+stage1=0.75
+
+# Scratches and dents. (0.0 to 1.0)
+stage2=0.5
+
+# Cracks and darkened edges. (0.0 to 1.0)
+stage3=0.25
+
+# Nearly broken. (0.0 to 1.0)
+stage4=0.1
+
+# Items that never show wear, separated by commas: minecraft:elytra, somemod:*
+blacklist=
+
+# Worn textures kept in memory at once; those not seen for the longest time go first. (32 to 4096)
+maxTextures=512

@@ -1,0 +1,25 @@
+# Unmade Beds
+
+# The blanket is pushed back and creased.
+blanket=true
+
+# The pillow is dented and lies askew.
+pillow=true
+
+# Beds players slept in.
+players=true
+
+# Beds villagers slept in.
+villagers=true
+
+# The blanket slides when it is pushed back and when the bed is made again. Off: it changes at once.
+movement=true
+
+# A quiet rustle of wool with it.
+sound=true
+
+# In-game days (20 minutes each) until the bed is neat again. At 0.5 a bed left in the morning is neat before the evening. (0.01 to 1000.0)
+rumpledDays=0.5
+
+# Beds remembered per world; those slept in longest ago are forgotten first. (10 to 100000)
+maxRemembered=2000

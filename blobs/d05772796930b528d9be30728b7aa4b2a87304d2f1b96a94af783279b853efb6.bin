@@ -1,0 +1,38 @@
+# Crooked Frames
+
+# What can be knocked askew.
+paintings=true
+itemFrames=true
+
+# What knocks them.
+explosions=true
+
+# A door falling shut in the same wall.
+doors=true
+
+# An anvil landing close by.
+anvils=true
+
+# Lightning striking close by.
+thunder=true
+
+# Right click puts a picture straight again: paintings with an empty hand, item frames with every turn of the item.
+straightenByClick=true
+
+# A quiet click of wood when you straighten a painting.
+sound=true
+
+# How often a slammed door leaves a picture crooked. Otherwise it only trembles. (0.0 to 1.0)
+doorChance=0.15
+
+# The same for lightning. (0.0 to 1.0)
+thunderChance=0.25
+
+# Most degrees a small picture can hang askew. Large ones always turn less. (2.5 to 20.0)
+maxAngle=9.0
+
+# In-game days until a crooked picture is straight again by itself. 0 = never. (0.0 to 10000.0)
+straightensItselfAfterDays=3.0
+
+# Crooked pictures remembered per world; the oldest are forgotten first. (50 to 100000)
+maxRemembered=5000

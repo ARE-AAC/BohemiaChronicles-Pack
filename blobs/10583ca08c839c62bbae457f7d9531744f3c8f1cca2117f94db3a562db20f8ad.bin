@@ -1,0 +1,49 @@
+# Dusty Chests
+
+# Dust on the containers.
+dust=true
+
+# Cobwebs on the containers.
+cobwebs=true
+
+# Dust and torn threads flying off when a dusty container is opened. Also follows the vanilla Particles setting.
+particles=true
+
+# One quiet extra sound when a dusty container is opened.
+sound=true
+
+# Which containers gather dust.
+chests=true
+trappedChests=true
+enderChests=true
+barrels=true
+
+# Chests from other mods, if they are drawn by the vanilla chest renderer.
+moddedChests=true
+
+# More block ids, separated by commas. Blocks with a chest lid are dusted like a chest, others like a barrel.
+extraContainers=
+
+# Block ids that never gather dust, separated by commas.
+ignoredContainers=
+
+# In-game days without opening until light dust shows. (0.0 to 10000.0)
+lightDustDays=3.0
+
+# Days until thick dust and the first cobweb. (0.0 to 10000.0)
+thickDustDays=8.0
+
+# Days until grey lids and cobwebs over the lock. (0.0 to 10000.0)
+oldDustDays=20.0
+
+# Containers met for the first time in dungeons, temples and dark caves start old and dusty.
+dustyStructures=true
+
+# Wind, rain and water keep containers under the open sky or under water clean.
+outdoorsClean=true
+
+# Dust is not drawn farther away than this many blocks. (8 to 128)
+maxDistance=40
+
+# Containers remembered per world; the longest unopened ones are forgotten first. (100 to 500000)
+maxRemembered=20000

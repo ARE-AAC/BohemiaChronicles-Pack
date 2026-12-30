@@ -1,0 +1,20 @@
+# Lived In: switch single features on and off here. Restart the game after a change.
+# More settings for each feature are in the folder lived_in next to this file.
+
+# Dusty Chests: Chests you have not opened for a long time gather dust and cobwebs.
+dustyChests=true
+
+# Unmade Beds: Beds stay rumpled for a while after someone slept in them.
+unmadeBeds=true
+
+# Crooked Frames: Paintings and item frames get knocked askew by blasts and slamming doors. Click to straighten.
+crookedFrames=true
+
+# Still Warm: Food fresh from the furnace steams and new ingots glow for a moment.
+stillWarm=true
+
+# Nicks and Dents: Tools, weapons, shields and armour show scratches and dents as they wear out.
+nicksAndDents=true
+
+# Busy Workshops: Furnaces, anvils, looms, stonecutters and other workstations show the work that goes on at them.
+busyWorkshops=true

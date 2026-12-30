@@ -1,0 +1,49 @@
+# Still Warm
+
+# Food you have just cooked steams.
+foodSteam=true
+
+# Ingots, nuggets and netherite scrap glow when they come out of the furnace.
+metalGlow=true
+
+# The same for glass.
+glassGlow=true
+
+# The same for smelted stone, bricks and terracotta.
+stoneGlow=true
+
+# How long food keeps steaming. (5 to 600)
+foodSeconds=60
+
+# How long metal, glass and stone take to cool down. (3 to 600)
+glowSeconds=20
+
+# Show it on the item you hold, in first and third person.
+inHand=true
+
+# Steam from the food in your own hand while in first person.
+firstPersonSteam=true
+
+# Show it on items lying on the ground, food from a campfire included.
+droppedItems=true
+
+# Show it on a warm item you put into an item frame.
+itemFrames=true
+
+# A weaker glow on the icon in the hotbar and in slots.
+inventoryGlow=true
+
+# Strength of the glow. (0.1 to 1.0)
+glowStrength=1.0
+
+# Multiplies how often a puff of steam appears. Also follows the vanilla Particles setting. (0.0 to 2.0)
+steamAmount=1.0
+
+# Rain, water and powder snow cool things this many times faster. (1.0 to 50.0)
+wetCooling=8.0
+
+# One quiet hiss when something hot gets wet.
+hiss=true
+
+# Things farther away than this many blocks do not steam. (4 to 96)
+maxDistance=24

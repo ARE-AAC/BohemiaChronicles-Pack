@@ -1,0 +1,9 @@
+#Roll on the baking mat of Ube's Delight by hand.
+#Off: the block works as it does without this mod.
+mat = false
+#Serve feasts by hand.
+#Off: the block works as it does without this mod.
+feast = true
+#Cut pies and cakes by hand.
+#Off: the block works as it does without this mod.
+slice = true

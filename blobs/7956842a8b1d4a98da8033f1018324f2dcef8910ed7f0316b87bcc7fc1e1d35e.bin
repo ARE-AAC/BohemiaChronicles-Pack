@@ -1,0 +1,40 @@
+# Busy Workshops
+
+# Workstations farther away than this many blocks stay quiet. (4 to 96)
+maxDistance=24
+
+# Only this many of the nearest visible working stations make smoke, embers and bubbles at once. (1 to 256)
+maxActiveStations=16
+
+# Hard cap on new particles the mod adds per game tick, all stations together. (1 to 1000)
+maxParticlesPerTick=40
+
+# Multiplies how often particles appear. Also follows the vanilla Particles setting. (0.0 to 3.0)
+density=1.0
+
+# Flickering firelight on furnace mouths and the floor in front of them.
+glow=true
+
+# Quiet extra sounds: crackling embers, bubbling potions.
+sounds=true
+furnace=true
+smoker=true
+blastFurnace=true
+brewingStand=false
+anvil=true
+grindstone=true
+stonecutter=true
+enchantingTable=false
+
+# Only for your own crafting: the server does not tell anyone else.
+craftingTable=true
+cartographyTable=true
+fletchingTable=true
+smithingTable=true
+loom=true
+
+# Only when a fisherman villager works at it.
+barrel=true
+
+# Villagers working at their job site make the same effects, a little smaller.
+villagerWork=true

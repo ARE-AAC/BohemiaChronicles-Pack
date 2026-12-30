@@ -2,15 +2,55 @@
   "schemaVersion": 1,
   "packId": "bohemia-chronicles",
   "name": "波西米亚纪年",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mcVersion": "1.21.1",
   "loaderType": "NeoForge",
   "loaderVersion": "21.1.268",
-  "publishedAt": "2026-12-28T07:27:27.8554086+00:00",
-  "changelog": "商队限流与自动回收，修复行商外貌初始化；镇民日程、对话让路与街头碰面；修正野兽攻击动画、手柄配置和中文译名。移除自动生成的 Web 验证配置。",
+  "publishedAt": "2026-12-30T02:35:12Z",
+  "changelog": "Phase 7–9B 核心升级：① 村庄建筑完整三维空间规划与四阶段拟真施工（清障/地基/砌筑/拆架），彻底杜绝野蛮叠建与工人卡墙；② 村庄性能大幅优化（共享空间快照与分帧调度，60+ 活体村民实测稳定 20 TPS / ~19ms）与 120° 拟真视锥；③ 公用熔炉组件级防替换与物品守恒、NPC 临时门区块卸载安全关闭、玩家同型脚手架防误拆、清障中断/死亡裂纹与租约即时回收、私箱与手柄交互加固；④ 地图升级为 Diorama 3D 地图（默认 M 键）并移除旧版 Antique Atlas，新增 Second Course 拟物分餐、LivedIn 生态细节及完整简中汉化。",
   "minLauncherVersion": "0.5.0",
   "dlcCatalogUrl": null,
   "files": [
+    {
+      "path": "config/Butchery.toml",
+      "sha256": "9d3e87e36b49f264e6b65e6f11032696ea4ef1781abe626e37589d6955a6aef4",
+      "sizeBytes": 5068,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/9d3e87e36b49f264e6b65e6f11032696ea4ef1781abe626e37589d6955a6aef4.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "sha256": "235c919fbbb5ee88f44c4fc74532b592b0a83a3dab76929131bcd1e24c36c23c",
+      "sizeBytes": 40572,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/235c919fbbb5ee88f44c4fc74532b592b0a83a3dab76929131bcd1e24c36c23c.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/Koopa's Critters Configurations.toml",
+      "sha256": "125daf4d00ab5c7be4fc6d035c02d2c30f5791e08a0698a51e372b1b0eb2f909",
+      "sizeBytes": 3843,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/125daf4d00ab5c7be4fc6d035c02d2c30f5791e08a0698a51e372b1b0eb2f909.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "sha256": "b354a1500174d8b56aec7c833801c94c1b3211c776a8d0ed631dc4ab399040a2",
+      "sizeBytes": 107,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b354a1500174d8b56aec7c833801c94c1b3211c776a8d0ed631dc4ab399040a2.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/TheLostCastle-NeoForge/tlc.json",
+      "sha256": "96e1d9adc6ccad8fbb653a4f7ddf1c7e091b2d8d4a7988c2639920c5d30bb347",
+      "sizeBytes": 41,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/96e1d9adc6ccad8fbb653a4f7ddf1c7e091b2d8d4a7988c2639920c5d30bb347.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
     {
       "path": "config/advancementplaques.toml",
       "sha256": "fccc5bab6156c4c38bcdebf4b21c22488536da5631ba8d8d94e41fd5baaa7cad",
@@ -276,18 +316,18 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/alexsmobs/flying_fish_spawns.json",
-      "sha256": "5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771",
-      "sizeBytes": 708,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/alexsmobs/fly_spawns.json",
       "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402",
       "sizeBytes": 145,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/alexsmobs/flying_fish_spawns.json",
+      "sha256": "5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771",
+      "sizeBytes": 708,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -436,18 +476,18 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/alexsmobs/mimicube_spawns.json",
-      "sha256": "f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1",
-      "sizeBytes": 361,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/alexsmobs/mimic_octopus_spawns.json",
       "sha256": "b1d2212502e10784f9570d8532760ac633ba92b1ca5582cb82262cca1b309aa5",
       "sizeBytes": 369,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b1d2212502e10784f9570d8532760ac633ba92b1ca5582cb82262cca1b309aa5.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/alexsmobs/mimicube_spawns.json",
+      "sha256": "f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1",
+      "sizeBytes": 361,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -948,6 +988,22 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/betterstrongholds/README.txt",
+      "sha256": "cd97289ac49b09b032d9c69a2f893b8fa9f73849b4adb9f63f8486a83bf2fd5a",
+      "sizeBytes": 719,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/cd97289ac49b09b032d9c69a2f893b8fa9f73849b4adb9f63f8486a83bf2fd5a.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/README.txt",
+      "sha256": "5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19",
+      "sizeBytes": 2830,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/betterstrongholds/neoforge-1_21/armorstands.json",
       "sha256": "35a1978e7efd38d31056582040e56b6130748f95644b65946f448a4cb087dbc1",
       "sizeBytes": 1391,
@@ -980,22 +1036,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/betterstrongholds/neoforge-1_21/README.txt",
-      "sha256": "5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19",
-      "sizeBytes": 2830,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/betterstrongholds/README.txt",
-      "sha256": "cd97289ac49b09b032d9c69a2f893b8fa9f73849b4adb9f63f8486a83bf2fd5a",
-      "sizeBytes": 719,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/cd97289ac49b09b032d9c69a2f893b8fa9f73849b4adb9f63f8486a83bf2fd5a.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/bountiful/bountiful.json",
       "sha256": "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0",
       "sizeBytes": 869,
@@ -1016,14 +1056,6 @@
       "sha256": "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a",
       "sizeBytes": 1346,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/Butchery.toml",
-      "sha256": "9d3e87e36b49f264e6b65e6f11032696ea4ef1781abe626e37589d6955a6aef4",
-      "sizeBytes": 5068,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/9d3e87e36b49f264e6b65e6f11032696ea4ef1781abe626e37589d6955a6aef4.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -1100,18 +1132,18 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/chatanimation.json",
-      "sha256": "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58",
-      "sizeBytes": 185,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/chat_heads.json5",
       "sha256": "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503",
       "sizeBytes": 229,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/chatanimation.json",
+      "sha256": "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58",
+      "sizeBytes": 185,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -1676,18 +1708,26 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/displaydelight-common.toml",
-      "sha256": "58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c",
-      "sizeBytes": 1439,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c.bin",
+      "path": "config/diorama/config.json",
+      "sha256": "599bd3d62781f252c0c7cd391721fc6adf350a85bcab43b3cb6a344100bc89a0",
+      "sizeBytes": 364,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/599bd3d62781f252c0c7cd391721fc6adf350a85bcab43b3cb6a344100bc89a0.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
     {
-      "path": "config/DistantHorizons.toml",
-      "sha256": "235c919fbbb5ee88f44c4fc74532b592b0a83a3dab76929131bcd1e24c36c23c",
-      "sizeBytes": 40572,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/235c919fbbb5ee88f44c4fc74532b592b0a83a3dab76929131bcd1e24c36c23c.bin",
+      "path": "config/diorama_extras_server.properties",
+      "sha256": "d41598a5c8d3369d649b81496cc9f130efb4c046d9e27a1dc91c08c1b3e3a431",
+      "sizeBytes": 140,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d41598a5c8d3369d649b81496cc9f130efb4c046d9e27a1dc91c08c1b3e3a431.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/displaydelight-common.toml",
+      "sha256": "58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c",
+      "sizeBytes": 1439,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -1828,6 +1868,14 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880",
+      "sizeBytes": 51,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/fancymenu/customizablemenus.txt",
       "sha256": "535db450a125a856472e38d6c9cd7ed94961e83a9c19fcaab25c6b6ccb515c60",
       "sizeBytes": 26,
@@ -1840,14 +1888,6 @@
       "sha256": "3a824e0ca0c4ccc90dddd807fc8a366ef8d1aa48007c5b75b25fa40a949abc69",
       "sizeBytes": 2064,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/3a824e0ca0c4ccc90dddd807fc8a366ef8d1aa48007c5b75b25fa40a949abc69.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/fancymenu/custom_gui_screens.txt",
-      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880",
-      "sizeBytes": 51,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -1948,22 +1988,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/farmersdelight-client.toml",
-      "sha256": "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e",
-      "sizeBytes": 476,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/farmersdelight-common.toml",
-      "sha256": "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06",
-      "sizeBytes": 3817,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/farm_and_charm-common.toml",
       "sha256": "6ce61fe11024f6f617f3d40aba884428278532c889d581337c8e84ee8fab195d",
       "sizeBytes": 6965,
@@ -1976,6 +2000,22 @@
       "sha256": "f4caa86174715c5d0cd8d08f376b7d6ec476a43db0d4383ab0a9e881456565aa",
       "sizeBytes": 7749,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f4caa86174715c5d0cd8d08f376b7d6ec476a43db0d4383ab0a9e881456565aa.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "sha256": "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e",
+      "sizeBytes": 476,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "sha256": "0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06",
+      "sizeBytes": 3817,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/0cc639f1ce8ab5e63f754ab41be3ab09398fd149de6d0b5edc476034e3ed8b06.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -2060,10 +2100,18 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha256": "69473616c12b58939070e8d72f5bce25558e6719cd0aed0f2e8b07a2a358e23b",
+      "sizeBytes": 53,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/69473616c12b58939070e8d72f5bce25558e6719cd0aed0f2e8b07a2a358e23b.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/ftbquests/quests/chapters/01_prologue.snbt",
-      "sha256": "c9aadc3df134e65df8bfe67107806a6869470a6877c51d07688907ee837bfafc",
-      "sizeBytes": 3757,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/c9aadc3df134e65df8bfe67107806a6869470a6877c51d07688907ee837bfafc.bin",
+      "sha256": "4da31e01a153935f970fb218613cbe47c718a9ebb4ccb9a5455abd333ef78cb0",
+      "sizeBytes": 3719,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4da31e01a153935f970fb218613cbe47c718a9ebb4ccb9a5455abd333ef78cb0.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -2085,9 +2133,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/04_hunter.snbt",
-      "sha256": "4e53a07278735ee2858f84b11577019802807ae1e536c53d655bc06635583278",
-      "sizeBytes": 4462,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4e53a07278735ee2858f84b11577019802807ae1e536c53d655bc06635583278.bin",
+      "sha256": "edf6a7c03c49d79f59314a14156fff804c7e92fd3c33753b0eef42a66af040e9",
+      "sizeBytes": 4418,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/edf6a7c03c49d79f59314a14156fff804c7e92fd3c33753b0eef42a66af040e9.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -2157,17 +2205,9 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/13_restoration.snbt",
-      "sha256": "f8323d3cd8387a62843152db897238d4b636bb846119fd7f73c7959f856d0bb4",
-      "sizeBytes": 1221,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f8323d3cd8387a62843152db897238d4b636bb846119fd7f73c7959f856d0bb4.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/ftbquests/quests/chapter_groups.snbt",
-      "sha256": "69473616c12b58939070e8d72f5bce25558e6719cd0aed0f2e8b07a2a358e23b",
-      "sizeBytes": 53,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/69473616c12b58939070e8d72f5bce25558e6719cd0aed0f2e8b07a2a358e23b.bin",
+      "sha256": "9e3b433f5b3cd41eb43dd8f2c1badfaf11ebbf93f7061a67307c20820558a592",
+      "sizeBytes": 1682,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/9e3b433f5b3cd41eb43dd8f2c1badfaf11ebbf93f7061a67307c20820558a592.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -2380,18 +2420,18 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/immersiveui.yaml",
-      "sha256": "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6",
-      "sizeBytes": 1451,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/immersive_melodies.json",
       "sha256": "440366a0f59b9fca7bc4b61a5106911a4ab33e306d7801420c53c343dc93439b",
       "sizeBytes": 1209,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/440366a0f59b9fca7bc4b61a5106911a4ab33e306d7801420c53c343dc93439b.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/immersiveui.yaml",
+      "sha256": "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6",
+      "sizeBytes": 1451,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -2780,14 +2820,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/Koopa's Critters Configurations.toml",
-      "sha256": "125daf4d00ab5c7be4fc6d035c02d2c30f5791e08a0698a51e372b1b0eb2f909",
-      "sizeBytes": 3843,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/125daf4d00ab5c7be4fc6d035c02d2c30f5791e08a0698a51e372b1b0eb2f909.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/legendarysurvivaloverhaul-client.toml",
       "sha256": "f6af2f8b14088523860aee6c569b0a625ae0ba727aecc9d9454c2e1033909857",
       "sizeBytes": 5407,
@@ -2872,6 +2904,62 @@
       "sha256": "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0",
       "sizeBytes": 273,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in.properties",
+      "sha256": "4dff57235cef4449141d8feda8cc71a9f9100a01c7cc3f1d3d10cd11d02a56fb",
+      "sizeBytes": 841,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4dff57235cef4449141d8feda8cc71a9f9100a01c7cc3f1d3d10cd11d02a56fb.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/busy_workshops.properties",
+      "sha256": "7956842a8b1d4a98da8033f1018324f2dcef8910ed7f0316b87bcc7fc1e1d35e",
+      "sizeBytes": 1060,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/7956842a8b1d4a98da8033f1018324f2dcef8910ed7f0316b87bcc7fc1e1d35e.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/crooked_frames.properties",
+      "sha256": "d05772796930b528d9be30728b7aa4b2a87304d2f1b96a94af783279b853efb6",
+      "sizeBytes": 972,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d05772796930b528d9be30728b7aa4b2a87304d2f1b96a94af783279b853efb6.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/dusty_chests.properties",
+      "sha256": "10583ca08c839c62bbae457f7d9531744f3c8f1cca2117f94db3a562db20f8ad",
+      "sizeBytes": 1362,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/10583ca08c839c62bbae457f7d9531744f3c8f1cca2117f94db3a562db20f8ad.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/nicks_and_dents.properties",
+      "sha256": "8256e2c152197af445b41dfa8824c7f2df0d4ea6a7af6633af2eddfe25e4ee53",
+      "sizeBytes": 974,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/8256e2c152197af445b41dfa8824c7f2df0d4ea6a7af6633af2eddfe25e4ee53.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/still_warm.properties",
+      "sha256": "1c55a92ba08f47b24f796c1112631cf7abb10653719c13338a943612f0ad388a",
+      "sizeBytes": 1212,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/1c55a92ba08f47b24f796c1112631cf7abb10653719c13338a943612f0ad388a.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/lived_in/unmade_beds.properties",
+      "sha256": "2e67074d3cc1dec638f64f44d5a473717f93a0c70fedaa5a522bf97b5f2b6c51",
+      "sizeBytes": 635,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/2e67074d3cc1dec638f64f44d5a473717f93a0c70fedaa5a522bf97b5f2b6c51.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -3212,14 +3300,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/MouseTweaks.cfg",
-      "sha256": "b354a1500174d8b56aec7c833801c94c1b3211c776a8d0ed631dc4ab399040a2",
-      "sizeBytes": 107,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b354a1500174d8b56aec7c833801c94c1b3211c776a8d0ed631dc4ab399040a2.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "config/mowziesmobs-client.toml",
       "sha256": "06947297f3c51ce24601dca44f19e89bc2aac5c0aadc2cb40eb30ade4f2194c5",
       "sizeBytes": 980,
@@ -3452,6 +3532,14 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/second_course-server.toml",
+      "sha256": "8c7f999fedb39fee8da1ffa49c4c22116bb5b8ff55cf18a1404722ea06edaf4f",
+      "sizeBytes": 302,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/8c7f999fedb39fee8da1ffa49c4c22116bb5b8ff55cf18a1404722ea06edaf4f.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/sereneseasons/fertility.toml",
       "sha256": "f63f94b985285add146c73a8747d278cec3d386807855b25de0e1db9962c153f",
       "sizeBytes": 481,
@@ -3628,6 +3716,38 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "sha256": "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb",
+      "sizeBytes": 4831,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "sha256": "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a",
+      "sizeBytes": 4713,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "sha256": "ac697c9d968689b70820bffa28a57db5dc8236045f8788dca3c9d19cde46ae09",
+      "sizeBytes": 125553,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ac697c9d968689b70820bffa28a57db5dc8236045f8788dca3c9d19cde46ae09.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "sha256": "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d",
+      "sizeBytes": 5104,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/sounds/chat.json",
       "sha256": "6ce89d5ba61057380a0ecfa75c83be07eea26d1b87e85bfd191f6f2d21bc5a8c",
       "sizeBytes": 587,
@@ -3664,38 +3784,6 @@
       "sha256": "f8f1818ba5c8887bd01973839f9a413c1232cc1a1c4be7e5c72250ff2af042e7",
       "sizeBytes": 1778,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/f8f1818ba5c8887bd01973839f9a413c1232cc1a1c4be7e5c72250ff2af042e7.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/sound_physics_remastered/occlusion.properties",
-      "sha256": "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb",
-      "sizeBytes": 4831,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/sound_physics_remastered/reflectivity.properties",
-      "sha256": "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a",
-      "sizeBytes": 4713,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/sound_physics_remastered/soundphysics.properties",
-      "sha256": "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d",
-      "sizeBytes": 5104,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/sound_physics_remastered/sound_rates.properties",
-      "sha256": "ac697c9d968689b70820bffa28a57db5dc8236045f8788dca3c9d19cde46ae09",
-      "sizeBytes": 125553,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/ac697c9d968689b70820bffa28a57db5dc8236045f8788dca3c9d19cde46ae09.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -3820,6 +3908,22 @@
       "mirrorUrls": null
     },
     {
+      "path": "config/streamsreflowing/bank_features/GUIDE.md",
+      "sha256": "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007",
+      "sizeBytes": 26422,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "config/streamsreflowing/bank_features/README.md",
+      "sha256": "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8",
+      "sizeBytes": 3629,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "config/streamsreflowing/bank_features/examples/definition_example.json",
       "sha256": "913d0599539b99ddc90601fb2cfe3c3583f36176d2543ca45d318f04f11acd16",
       "sizeBytes": 85,
@@ -3868,7 +3972,7 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/streamsreflowing/bank_features/GUIDE.md",
+      "path": "config/streamsreflowing/bank_styles/GUIDE.md",
       "sha256": "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007",
       "sizeBytes": 26422,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007.bin",
@@ -3876,10 +3980,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "config/streamsreflowing/bank_features/README.md",
-      "sha256": "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8",
-      "sizeBytes": 3629,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8.bin",
+      "path": "config/streamsreflowing/bank_styles/README.md",
+      "sha256": "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884",
+      "sizeBytes": 4044,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -3952,22 +4056,6 @@
       "sha256": "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48",
       "sizeBytes": 947,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/streamsreflowing/bank_styles/GUIDE.md",
-      "sha256": "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007",
-      "sizeBytes": 26422,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/streamsreflowing/bank_styles/README.md",
-      "sha256": "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884",
-      "sizeBytes": 4044,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4056,14 +4144,6 @@
       "sha256": "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d",
       "sizeBytes": 212,
       "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "config/TheLostCastle-NeoForge/tlc.json",
-      "sha256": "96e1d9adc6ccad8fbb653a4f7ddf1c7e091b2d8d4a7988c2639920c5d30bb347",
-      "sizeBytes": 41,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/96e1d9adc6ccad8fbb653a4f7ddf1c7e091b2d8d4a7988c2639920c5d30bb347.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4340,6 +4420,486 @@
       "mirrorUrls": null
     },
     {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+      "sha256": "b15a36e5849e33516c422102903625667dea6f7f13713a674b6cee3bbb69c725",
+      "sizeBytes": 84815916,
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/pqik1GuX/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Aquaculture-1.21.1-2.7.22.jar",
+      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
+      "sizeBytes": 608905,
+      "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/ArmorPoser-neoforge-1.21.1-6.2.4.jar",
+      "sha256": "f276156fe480079f6ba56ec2315ab7f6b41a2c77215b83e34e686b0a06028456",
+      "sizeBytes": 126563,
+      "url": "https://cdn.modrinth.com/data/PFwYNrHb/versions/KlLmtvb1/ArmorPoser-neoforge-1.21.1-6.2.4.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+      "sizeBytes": 122050,
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
+      "sizeBytes": 1575450,
+      "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
+      "sha256": "54d6d6659e93bd5c1faeb83443da54befbf298c666cc997f410e3b7e5f5c33f4",
+      "sizeBytes": 56642,
+      "url": "https://cdn.modrinth.com/data/DzZWws4q/versions/qHngFoBS/ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "sizeBytes": 18382,
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "sha256": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+      "sizeBytes": 77540,
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "sha256": "86735c7895658d6cdfb39495551fcea2255e620618af4a1fe04d8f2383d55d2e",
+      "sizeBytes": 1245564,
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
+      "sha256": "53828cb3371672e7306795f9c5b640fd37ff79067ce715f2922b5a01530bc5cb",
+      "sizeBytes": 119264,
+      "url": "https://cdn.modrinth.com/data/z2XEADmE/versions/WwTx4TaQ/Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "sha256": "527a083f9b5e4a1c80409321ac05274fff4c47a0cd30e33ffb9172d9481e0a81",
+      "sizeBytes": 30336220,
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+      "sha256": "b25b8544cdedeff991ffa42f8d983e32462beefc69e984d4bec54a0975d9b21c",
+      "sizeBytes": 35691,
+      "url": "https://cdn.modrinth.com/data/CYSUVOdj/versions/efoMHHTh/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Explorify v1.6.6.mod.jar",
+      "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
+      "sizeBytes": 775401,
+      "url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "sizeBytes": 3160490,
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "sha256": "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9",
+      "sizeBytes": 90717,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Highlighter-1.21-neoforge-1.1.11.jar",
+      "sha256": "cc9480a383a8f9bcf2c6c3bfc913aa7e3b1b9ad1062c5180c4d0d281000c9f8b",
+      "sizeBytes": 30417,
+      "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "sha256": "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97",
+      "sizeBytes": 212936,
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "sha256": "5adfdd0df0c5dbe81e4458da50442b58863f9db9f22abc182f81e487eef0e6db",
+      "sizeBytes": 2361701,
+      "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/9bEpNrvK/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "sizeBytes": 368896,
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/ImmersiveUI-NEOFORGE-0.3.3+1.21.1.jar",
+      "sha256": "6b914e305f27962a91d49a659b77eb65f47acee9d79930801b4fc1d3e474c8a4",
+      "sizeBytes": 217081,
+      "url": "https://cdn.modrinth.com/data/9wv7LuMc/versions/wtmSnIFo/ImmersiveUI-NEOFORGE-0.3.3%2B1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "sha256": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
+      "sizeBytes": 1295466,
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
+      "sha256": "71e6085c5a31fa4c5dce3908ce41a7f896c6a67f122fa062a5913971d02d0ac9",
+      "sizeBytes": 54627,
+      "url": "https://cdn.modrinth.com/data/aT8BzaOj/versions/rYw9JKpB/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "sizeBytes": 726853,
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Koopa'sCritters_1.21.1Neoforge_V1.5.1.jar",
+      "sha256": "d19f5bc397c9ef2e9637026713331eaaab64cebfba64a7c960ed83adace9c373",
+      "sizeBytes": 4733068,
+      "url": "https://cdn.modrinth.com/data/U5BtEYXm/versions/zFyLo3a7/Koopa%27sCritters_1.21.1Neoforge_V1.5.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "sha256": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
+      "sizeBytes": 81808,
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/BabRJO04/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/LivedIn-neoforge-1.21.1-1.1.0.jar",
+      "sha256": "98078e277f1e5fcd7d0f526e3ddcf6db03795e5e1c2021d9633962e37032a4cc",
+      "sizeBytes": 365746,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/98078e277f1e5fcd7d0f526e3ddcf6db03795e5e1c2021d9633962e37032a4cc.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/MKD-HighSeas-1.0.0.jar",
+      "sha256": "42ee38e679cf04bc2b23e5efef7cfbafbbbe85460cf49198f23fcb90a0e3cc85",
+      "sizeBytes": 31639,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/42ee38e679cf04bc2b23e5efef7cfbafbbbe85460cf49198f23fcb90a0e3cc85.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/MKD-Integrations-1.1.0.jar",
+      "sha256": "e49140e330ed0f3bd61455e48874b59ce4244a75ef4ed58e9ff06d2a13863a72",
+      "sizeBytes": 241720,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e49140e330ed0f3bd61455e48874b59ce4244a75ef4ed58e9ff06d2a13863a72.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "sizeBytes": 73938,
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+      "sha256": "4fce90ffca127c9a591d487e82abbb0752cc0030caf60d7150100e8ba69325f9",
+      "sizeBytes": 546125,
+      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+      "sha256": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5",
+      "sizeBytes": 1156673,
+      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "sha256": "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a",
+      "sizeBytes": 7096988,
+      "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
+      "sha256": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
+      "sizeBytes": 62031,
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "sizeBytes": 77326,
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "sha256": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d",
+      "sizeBytes": 159205,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "sha256": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+      "sizeBytes": 391053,
+      "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Spice of Life Onion_NEOFORGE_v1.5.7_mc1.21.1.jar",
+      "sha256": "97e18ea9fb125bc88acfbe12d3096fcf50f8d538f9e9cd266b008f83d36f440f",
+      "sizeBytes": 292155,
+      "url": "https://cdn.modrinth.com/data/eHGYGKJz/versions/PtXSNLlv/Spice%20of%20Life%20Onion_NEOFORGE_v1.5.7_mc1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+      "sha256": "bac3ca024434359d70ce920cddb6b374616a49ff1134da0717110ad0152422c4",
+      "sizeBytes": 3540813,
+      "url": "https://cdn.modrinth.com/data/oLS8HdJ1/versions/9Phpmmh2/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Structory_26.1_v1.3.16.jar",
+      "sha256": "2591265c9899bbb7305b4d6992e2a5fa1aff1bc691c724d3da34761b806251b7",
+      "sizeBytes": 1261336,
+      "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/Nvh2sSPX/Structory_26.1_v1.3.16.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Structory_Towers_26.1_v1.0.16.jar",
+      "sha256": "a9c1715219642c87d105bd944a0316c9a22cd3caf83836e21bcaaee3fd4f04e2",
+      "sizeBytes": 491545,
+      "url": "https://cdn.modrinth.com/data/j3FONRYr/versions/ioKwCTuD/Structory_Towers_26.1_v1.0.16.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
+      "sizeBytes": 3477966,
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
+      "sizeBytes": 120365,
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "sha256": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
+      "sizeBytes": 2814865,
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Truly-Modular-armory-armory-forge-2.2-1.21.jar",
+      "sha256": "5f2158f5e25a68584399ca02289c15158766c7841243ee3813e7bf2f5df9e51d",
+      "sizeBytes": 405385,
+      "url": "https://cdn.modrinth.com/data/6mUV27DN/versions/hZbHexQd/Truly-Modular-armory-armory-forge-2.2-1.21.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Truly-Modular-arsenal-arsenal-forge-2.4-1.21.jar",
+      "sha256": "8c76cfc9cd83c6e0f5a0ceb88b3da8571f4171904caf14c1eb103c6b048ba8ca",
+      "sizeBytes": 676297,
+      "url": "https://cdn.modrinth.com/data/V4LaId7f/versions/dHLBaeMU/Truly-Modular-arsenal-arsenal-forge-2.4-1.21.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/Truly-Modular-miapi-neoforge-2.4.2-1.21.1.jar",
+      "sha256": "ae84703b88de06a903e795815c6806c52424dfaf247a73a557fbf00a70e53f74",
+      "sizeBytes": 4164184,
+      "url": "https://cdn.modrinth.com/data/c4Uf1TKc/versions/fnEr0I9Z/Truly-Modular-miapi-neoforge-2.4.2-1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/UnionLib-1.21.1-12.0.18-NeoForge-all.jar",
+      "sha256": "c17d45e053844b1a5f6fa847f2658c0476a0770d476d3ffd3808ed877f8b6a96",
+      "sizeBytes": 732829,
+      "url": "https://cdn.modrinth.com/data/EkkPwdCY/versions/apj1lnco/UnionLib-1.21.1-12.0.18-NeoForge-all.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "sha256": "f9bea7865d57c0f32075fc1e8b760d048cf77513c8d93fa41c181ad190eb4449",
+      "sizeBytes": 76670,
+      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+      "sizeBytes": 413763,
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "sha256": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
+      "sizeBytes": 782160,
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "sha256": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
+      "sizeBytes": 493967,
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "sha256": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58",
+      "sizeBytes": 461244,
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+      "sha256": "bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec",
+      "sizeBytes": 136820,
+      "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/urkCzBf6/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+      "sha256": "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
+      "sizeBytes": 198183,
+      "url": "https://cdn.modrinth.com/data/ZYgyPyfq/versions/N2EpMhR7/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[1.21.1-neoforge]-Epic-Knights-Slavic-Armory-2.4.jar",
+      "sha256": "c86463b311eb809d4294c66d398276158dd7188d97f661247a6885ca88506d0e",
+      "sizeBytes": 997399,
+      "url": "https://cdn.modrinth.com/data/tdA8M9rp/versions/MH4PuhNU/%5B1.21.1-neoforge%5D-Epic-Knights-Slavic-Armory-2.4.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[1.21.1-neoforge]-Siege-Machines-1.33.jar",
+      "sha256": "1ddb59e159834249dc5e94566fc0c7bb74baf369a97c95c3cc9535939544b614",
+      "sizeBytes": 1864081,
+      "url": "https://cdn.modrinth.com/data/ctnEXZ5V/versions/OVtxchAg/%5B1.21.1-neoforge%5D-Siege-Machines-1.33.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[天国的战斗] kingdom_come_combat-1.7.5+neoforge-mc1.21.1.jar",
+      "sha256": "0108e55432e32121b369fb47126ae5831ca710be0a95af3e839e3d595265c2b1",
+      "sizeBytes": 35484669,
+      "url": "https://cdn.modrinth.com/data/tHYFBB22/versions/c1P4EGvK/kingdom_come_combat-1.7.5%2Bneoforge-mc1.21.1.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[帕秋莉手册] Patchouli-1.21.1-93-NEOFORGE.jar",
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+      "sizeBytes": 646777,
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[精校汉化]villager_retaliation-neoforge-1.21.1-1.0.0-beta.13-hotfix.1-zh_cn.jar",
+      "sha256": "5ec73b3b2f9b6e1ab4786dc99728839add270e3b31ab9c62b24c9df7aadcea75",
+      "sizeBytes": 12239710,
+      "url": "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.0/5ec73b3b2f9b6e1ab4786dc99728839add270e3b31ab9c62b24c9df7aadcea75.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/[输入法冲突修复] IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
+      "sha256": "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
+      "sizeBytes": 230092,
+      "url": "https://cdn.modrinth.com/data/WMDesFsZ/versions/8WsuiiAC/IMBlocker-5.6.3-neoforge%2B1.20.6-1.21.8.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "mods/alexsmobs-1.22.17.jar",
       "sha256": "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6",
       "sizeBytes": 26620546,
@@ -4364,14 +4924,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
-      "sha256": "b15a36e5849e33516c422102903625667dea6f7f13713a674b6cee3bbb69c725",
-      "sizeBytes": 84815916,
-      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/pqik1GuX/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/amendments-1.21-2.3.6-neoforge.jar",
       "sha256": "5ca740abf437740cbf62e13016590f4a7507dc9cbf75498c1cb77f6e430cfeba",
       "sizeBytes": 1252869,
@@ -4388,26 +4940,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Antique Atlas-1.21.1-8.0.1-NeoForge.jar",
-      "sha256": "b5b406b7b48fbdd68e66160a24145fc399f21e39f9f391120bb172e8180e45fc",
-      "sizeBytes": 1477919,
-      "url": "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.0/b5b406b7b48fbdd68e66160a24145fc399f21e39f9f391120bb172e8180e45fc.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
       "sizeBytes": 75804,
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Aquaculture-1.21.1-2.7.22.jar",
-      "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
-      "sizeBytes": 608905,
-      "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4424,14 +4960,6 @@
       "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
       "sizeBytes": 584731,
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/ArmorPoser-neoforge-1.21.1-6.2.4.jar",
-      "sha256": "f276156fe480079f6ba56ec2315ab7f6b41a2c77215b83e34e686b0a06028456",
-      "sizeBytes": 126563,
-      "url": "https://cdn.modrinth.com/data/PFwYNrHb/versions/KlLmtvb1/ArmorPoser-neoforge-1.21.1-6.2.4.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4476,14 +5004,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
-      "sizeBytes": 122050,
-      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/beautify-neoforge-1.21.1-2.0.2.jar",
       "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
       "sizeBytes": 932199,
@@ -4504,14 +5024,6 @@
       "sha256": "dca5e0af724e3076b3d950b7ec88cf63c509435cf41371a6e1c7c306cb6a7e51",
       "sizeBytes": 721006,
       "url": "https://cdn.modrinth.com/data/BpwWFOVM/versions/swTb6NU9/bountiful-neoforge-8.0.0-beta.2.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
-      "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
-      "sizeBytes": 1575450,
-      "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4556,18 +5068,18 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/chatanimation-neoforge-1.3.6+mc1.21.jar",
-      "sha256": "37fcbec5dc8de45334e8d6d743413d088e422edc86fbebfd8529a128388fe42d",
-      "sizeBytes": 1060695,
-      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/Cd7yymPi/chatanimation-neoforge-1.3.6%2Bmc1.21.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
       "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
       "sizeBytes": 91948,
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/chatanimation-neoforge-1.3.6+mc1.21.jar",
+      "sha256": "37fcbec5dc8de45334e8d6d743413d088e422edc86fbebfd8529a128388fe42d",
+      "sizeBytes": 1060695,
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/Cd7yymPi/chatanimation-neoforge-1.3.6%2Bmc1.21.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4588,26 +5100,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
-      "sha256": "54d6d6659e93bd5c1faeb83443da54befbf298c666cc997f410e3b7e5f5c33f4",
-      "sizeBytes": 56642,
-      "url": "https://cdn.modrinth.com/data/DzZWws4q/versions/qHngFoBS/ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
       "sizeBytes": 1163890,
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
-      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
-      "sizeBytes": 18382,
-      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4652,14 +5148,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
-      "sha256": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
-      "sizeBytes": 77540,
-      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
       "sha256": "770752f39e4e67d8c116b389e60db5b1a496107f9be8386e5eb83d05a817e207",
       "sizeBytes": 99299,
@@ -4680,14 +5168,6 @@
       "sha256": "a1c9757de071485af01768fbb45bd5e94d5f89d6d48d26a432706d952d555ed8",
       "sizeBytes": 1013696,
       "url": "https://cdn.modrinth.com/data/gBGdVBJy/versions/j5Nzh8kh/crabbersdelight-1.21.1-1.3.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
-      "sha256": "86735c7895658d6cdfb39495551fcea2255e620618af4a1fe04d8f2383d55d2e",
-      "sizeBytes": 1245564,
-      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4732,14 +5212,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
-      "sha256": "53828cb3371672e7306795f9c5b640fd37ff79067ce715f2922b5a01530bc5cb",
-      "sizeBytes": 119264,
-      "url": "https://cdn.modrinth.com/data/z2XEADmE/versions/WwTx4TaQ/Data_Anchor-neoforge-1.21.1-2.0.0.18.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.28.jar",
       "sha256": "d310e6fc0b1cf752d1207ab2c051996ce535ba6a4f9fab1795fb2c4ba10a61d8",
       "sizeBytes": 2092212,
@@ -4748,18 +5220,26 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/displaydelight-1.7.0.jar",
-      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
-      "sizeBytes": 1144367,
-      "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/xiS3GrrW/displaydelight-1.7.0.jar",
+      "path": "mods/diorama-0.16.0-neoforge-1.21.1.jar",
+      "sha256": "abca28f6a01593cc796200dc3db5cf1f6963db422b491c5a5e2addb7c22d0b95",
+      "sizeBytes": 2136272,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/abca28f6a01593cc796200dc3db5cf1f6963db422b491c5a5e2addb7c22d0b95.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
     {
-      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
-      "sha256": "527a083f9b5e4a1c80409321ac05274fff4c47a0cd30e33ffb9172d9481e0a81",
-      "sizeBytes": 30336220,
-      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "path": "mods/diorama-extras-0.4.0-neoforge-1.21.1.jar",
+      "sha256": "6f79dd5b782f11ef5938d649ca758c3314c99e6920191a519678ba7eed90d329",
+      "sizeBytes": 784581,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/6f79dd5b782f11ef5938d649ca758c3314c99e6920191a519678ba7eed90d329.bin",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
+      "path": "mods/displaydelight-1.7.0.jar",
+      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c",
+      "sizeBytes": 1144367,
+      "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/xiS3GrrW/displaydelight-1.7.0.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4828,34 +5308,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
-      "sha256": "b25b8544cdedeff991ffa42f8d983e32462beefc69e984d4bec54a0975d9b21c",
-      "sizeBytes": 35691,
-      "url": "https://cdn.modrinth.com/data/CYSUVOdj/versions/efoMHHTh/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Explorify v1.6.6.mod.jar",
-      "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
-      "sizeBytes": 775401,
-      "url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
       "sha256": "c5091091dc24c3c4625466bbd2e577531f4b1e3747355c684d55222d9eb5168d",
       "sizeBytes": 37826919,
       "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/HzuQBENi/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
-      "sizeBytes": 3160490,
-      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -4956,14 +5412,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-      "sha256": "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9",
-      "sizeBytes": 90717,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/gml-6.0.2.jar",
       "sha256": "c508464433fc7739c1aa6a7208c5dbf2c02038fe9813f98187b3fb10e457d2bd",
       "sizeBytes": 10981280,
@@ -5036,14 +5484,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Highlighter-1.21-neoforge-1.1.11.jar",
-      "sha256": "cc9480a383a8f9bcf2c6c3bfc913aa7e3b1b9ad1062c5180c4d0d281000c9f8b",
-      "sizeBytes": 30417,
-      "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/horseman-neoforge-1.21.1-1.5.15.jar",
       "sha256": "96dd1dcfb099a6389a53ac1cb6552b71fd5c85d6c4d69a7c2dfe681f38111fc9",
       "sizeBytes": 455534,
@@ -5068,26 +5508,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
-      "sha256": "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97",
-      "sizeBytes": 212936,
-      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
-      "sha256": "5adfdd0df0c5dbe81e4458da50442b58863f9db9f22abc182f81e487eef0e6db",
-      "sizeBytes": 2361701,
-      "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/9bEpNrvK/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
-      "sizeBytes": 368896,
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "path": "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+      "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
+      "sizeBytes": 5573555,
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5096,22 +5520,6 @@
       "sha256": "dcae589954c1d0924c33c630716a0655b83e0ae213c8e7971a4e66b080f3134e",
       "sizeBytes": 190601,
       "url": "https://cdn.modrinth.com/data/hsPB5xMD/versions/aUGL2knt/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/ImmersiveUI-NEOFORGE-0.3.3+1.21.1.jar",
-      "sha256": "6b914e305f27962a91d49a659b77eb65f47acee9d79930801b4fc1d3e474c8a4",
-      "sizeBytes": 217081,
-      "url": "https://cdn.modrinth.com/data/9wv7LuMc/versions/wtmSnIFo/ImmersiveUI-NEOFORGE-0.3.3%2B1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar",
-      "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
-      "sizeBytes": 5573555,
-      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5128,14 +5536,6 @@
       "sha256": "a8352f9679e9161d85fb2892c86c6f7ed4a13f8651c2f108c8eecdcf5108aaae",
       "sizeBytes": 107308,
       "url": "https://cdn.modrinth.com/data/olojnJoD/versions/vtm7iBZC/insight-chests-neoforge-1.21.1-1.0.5.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
-      "sha256": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
-      "sizeBytes": 1295466,
-      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5160,22 +5560,6 @@
       "sha256": "72fb827ccca66cfb7e81298483e6aeb640bd63f79a44ac8a791bced9be5a1085",
       "sizeBytes": 515870,
       "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
-      "sha256": "71e6085c5a31fa4c5dce3908ce41a7f896c6a67f122fa062a5913971d02d0ac9",
-      "sizeBytes": 54627,
-      "url": "https://cdn.modrinth.com/data/aT8BzaOj/versions/rYw9JKpB/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
-      "sizeBytes": 726853,
-      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5220,14 +5604,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Koopa'sCritters_1.21.1Neoforge_V1.5.1.jar",
-      "sha256": "d19f5bc397c9ef2e9637026713331eaaab64cebfba64a7c960ed83adace9c373",
-      "sizeBytes": 4733068,
-      "url": "https://cdn.modrinth.com/data/U5BtEYXm/versions/zFyLo3a7/Koopa%27sCritters_1.21.1Neoforge_V1.5.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/kotlinforforge-5.13.0-all.jar",
       "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
       "sizeBytes": 7364729,
@@ -5240,14 +5616,6 @@
       "sha256": "6fca055e218e7d3a482007afe62fae1138463b898357c5d552fc373c77ad9260",
       "sizeBytes": 3916894,
       "url": "https://cdn.modrinth.com/data/TQr3t8Sb/versions/AZzEduN3/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
-      "sha256": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
-      "sizeBytes": 81808,
-      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/BabRJO04/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5429,9 +5797,9 @@
     },
     {
       "path": "mods/medieval_knight_dream-1.1.5.jar",
-      "sha256": "78ddd3a0553a6eae791bacccc35be086b64a8e2af09bab575d566c611f29e284",
-      "sizeBytes": 3851773,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/78ddd3a0553a6eae791bacccc35be086b64a8e2af09bab575d566c611f29e284.bin",
+      "sha256": "b39cc0e43a138422b21d548920dd76e1a8de5d1b6b2a811f97b14888ee015e66",
+      "sizeBytes": 3998824,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/b39cc0e43a138422b21d548920dd76e1a8de5d1b6b2a811f97b14888ee015e66.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5468,18 +5836,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/MKD-HighSeas-1.0.0.jar",
-      "sha256": "42ee38e679cf04bc2b23e5efef7cfbafbbbe85460cf49198f23fcb90a0e3cc85",
-      "sizeBytes": 31639,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/42ee38e679cf04bc2b23e5efef7cfbafbbbe85460cf49198f23fcb90a0e3cc85.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/MKD-Integrations-1.1.0.jar",
-      "sha256": "e2cf1f62931d8d7b8c2fe1d85cf2f3574d5ae7a470898a81f5d6c08411d3ea9c",
-      "sizeBytes": 240519,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/e2cf1f62931d8d7b8c2fe1d85cf2f3574d5ae7a470898a81f5d6c08411d3ea9c.bin",
+      "path": "mods/minimapshapes_core-0.1.0+neoforge-1.21.1.jar",
+      "sha256": "485d7c511296fb87f45f110d5302a6d2ebaa484cf73c0d1a891aecf0b074fa9f",
+      "sizeBytes": 65396,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/485d7c511296fb87f45f110d5302a6d2ebaa484cf73c0d1a891aecf0b074fa9f.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5496,14 +5856,6 @@
       "sha256": "43f3c381bc5f2bcebc7a486cd3d1284b67dbd2a86b89b3a4e766a0abf976d951",
       "sizeBytes": 2394277,
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/8J2Epu7B/moonlight-1.21.1-3.9.4-neoforge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
-      "sizeBytes": 73938,
-      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5556,14 +5908,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
-      "sha256": "4fce90ffca127c9a591d487e82abbb0752cc0030caf60d7150100e8ba69325f9",
-      "sizeBytes": 546125,
-      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/overgeared-neoforge-1.21.1-1.7.2.2.jar",
       "sha256": "9d03cc7d3c08ab6cba8ef1677629578475875c17fac716cd0601f9140135f790",
       "sizeBytes": 1640889,
@@ -5604,34 +5948,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-      "sha256": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5",
-      "sizeBytes": 1156673,
-      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/plonk-1.21.1-10.0.6-neo.jar",
       "sha256": "d9ec32bebdaf5786ed2ec7acd971e0c394cb71ebe3dc83a7b2938df830ec3f97",
       "sizeBytes": 154059,
       "url": "https://cdn.modrinth.com/data/EUmBPkQn/versions/Y8aicJfZ/plonk-1.21.1-10.0.6-neo.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
-      "sha256": "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a",
-      "sizeBytes": 7096988,
-      "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
-      "sha256": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
-      "sizeBytes": 62031,
-      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5716,18 +6036,10 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
-      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
-      "sizeBytes": 77326,
-      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
-      "sha256": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d",
-      "sizeBytes": 159205,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d.bin",
+      "path": "mods/second-course-neoforge-1.21.1-1.0.1.jar",
+      "sha256": "66539210b3f79b8a49db245c4d1c0fa2d843a0a8569163295b9a8515a7d816d4",
+      "sizeBytes": 111915,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/66539210b3f79b8a49db245c4d1c0fa2d843a0a8569163295b9a8515a7d816d4.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5752,14 +6064,6 @@
       "sha256": "aed11c65cd44a62309f52528727f83d05f74cced5cd93951692972273c340796",
       "sizeBytes": 2815793,
       "url": "https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
-      "sha256": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
-      "sizeBytes": 391053,
-      "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5804,14 +6108,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/Spice of Life Onion_NEOFORGE_v1.5.7_mc1.21.1.jar",
-      "sha256": "97e18ea9fb125bc88acfbe12d3096fcf50f8d538f9e9cd266b008f83d36f440f",
-      "sizeBytes": 292155,
-      "url": "https://cdn.modrinth.com/data/eHGYGKJz/versions/PtXSNLlv/Spice%20of%20Life%20Onion_NEOFORGE_v1.5.7_mc1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/stealfromvillagers-1.0.0.jar",
       "sha256": "786571c89a4786f47bd6ab46060f9df5b80874005e6182bc8450401d61343cce",
       "sizeBytes": 67179,
@@ -5836,38 +6132,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
-      "sha256": "bac3ca024434359d70ce920cddb6b374616a49ff1134da0717110ad0152422c4",
-      "sizeBytes": 3540813,
-      "url": "https://cdn.modrinth.com/data/oLS8HdJ1/versions/9Phpmmh2/StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Structory_26.1_v1.3.16.jar",
-      "sha256": "2591265c9899bbb7305b4d6992e2a5fa1aff1bc691c724d3da34761b806251b7",
-      "sizeBytes": 1261336,
-      "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/Nvh2sSPX/Structory_26.1_v1.3.16.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Structory_Towers_26.1_v1.0.16.jar",
-      "sha256": "a9c1715219642c87d105bd944a0316c9a22cd3caf83836e21bcaaee3fd4f04e2",
-      "sizeBytes": 491545,
-      "url": "https://cdn.modrinth.com/data/j3FONRYr/versions/ioKwCTuD/Structory_Towers_26.1_v1.0.16.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
-      "sizeBytes": 3477966,
-      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
       "sha256": "8b6072a4861e17107d05cf222798a29b14d3651b8ec123471005b490d01f6d7b",
       "sizeBytes": 13947761,
@@ -5884,26 +6148,18 @@
       "mirrorUrls": null
     },
     {
+      "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+      "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
+      "sizeBytes": 3553006,
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+      "mode": "managed",
+      "mirrorUrls": null
+    },
+    {
       "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
       "sha256": "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1",
       "sizeBytes": 451757,
       "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
-      "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
-      "sizeBytes": 120365,
-      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
-      "sha256": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546",
-      "sizeBytes": 2814865,
-      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -5936,46 +6192,6 @@
       "sha256": "2fb75d4cbfd7d5a8c3fc5fa4518b3bb3713bdd0399b8e13152d1fb47478a145f",
       "sizeBytes": 353643,
       "url": "https://cdn.modrinth.com/data/dXwOQg6L/versions/E3VNeyP9/toucanlib-neoforge-1.21.1-1.0.0.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Truly-Modular-armory-armory-forge-2.2-1.21.jar",
-      "sha256": "5f2158f5e25a68584399ca02289c15158766c7841243ee3813e7bf2f5df9e51d",
-      "sizeBytes": 405385,
-      "url": "https://cdn.modrinth.com/data/6mUV27DN/versions/hZbHexQd/Truly-Modular-armory-armory-forge-2.2-1.21.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Truly-Modular-arsenal-arsenal-forge-2.4-1.21.jar",
-      "sha256": "8c76cfc9cd83c6e0f5a0ceb88b3da8571f4171904caf14c1eb103c6b048ba8ca",
-      "sizeBytes": 676297,
-      "url": "https://cdn.modrinth.com/data/V4LaId7f/versions/dHLBaeMU/Truly-Modular-arsenal-arsenal-forge-2.4-1.21.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/Truly-Modular-miapi-neoforge-2.4.2-1.21.1.jar",
-      "sha256": "ae84703b88de06a903e795815c6806c52424dfaf247a73a557fbf00a70e53f74",
-      "sizeBytes": 4164184,
-      "url": "https://cdn.modrinth.com/data/c4Uf1TKc/versions/fnEr0I9Z/Truly-Modular-miapi-neoforge-2.4.2-1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
-      "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
-      "sizeBytes": 3553006,
-      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/UnionLib-1.21.1-12.0.18-NeoForge-all.jar",
-      "sha256": "c17d45e053844b1a5f6fa847f2658c0476a0770d476d3ffd3808ed877f8b6a96",
-      "sizeBytes": 732829,
-      "url": "https://cdn.modrinth.com/data/EkkPwdCY/versions/apj1lnco/UnionLib-1.21.1-12.0.18-NeoForge-all.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -6028,14 +6244,6 @@
       "mirrorUrls": null
     },
     {
-      "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
-      "sha256": "f9bea7865d57c0f32075fc1e8b760d048cf77513c8d93fa41c181ad190eb4449",
-      "sizeBytes": 76670,
-      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
       "path": "mods/voicechat-neoforge-1.21.1-2.6.28.jar",
       "sha256": "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba",
       "sizeBytes": 4936883,
@@ -6080,102 +6288,6 @@
       "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
       "sizeBytes": 1118651,
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
-      "sizeBytes": 413763,
-      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
-      "sha256": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
-      "sizeBytes": 782160,
-      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
-      "sha256": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
-      "sizeBytes": 493967,
-      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
-      "sha256": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58",
-      "sizeBytes": 461244,
-      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
-      "sha256": "bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec",
-      "sizeBytes": 136820,
-      "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/urkCzBf6/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
-      "sha256": "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
-      "sizeBytes": 198183,
-      "url": "https://cdn.modrinth.com/data/ZYgyPyfq/versions/N2EpMhR7/YungsExtras-1.21.1-NeoForge-5.1.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[1.21.1-neoforge]-Epic-Knights-Slavic-Armory-2.4.jar",
-      "sha256": "c86463b311eb809d4294c66d398276158dd7188d97f661247a6885ca88506d0e",
-      "sizeBytes": 997399,
-      "url": "https://cdn.modrinth.com/data/tdA8M9rp/versions/MH4PuhNU/%5B1.21.1-neoforge%5D-Epic-Knights-Slavic-Armory-2.4.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[1.21.1-neoforge]-Siege-Machines-1.33.jar",
-      "sha256": "1ddb59e159834249dc5e94566fc0c7bb74baf369a97c95c3cc9535939544b614",
-      "sizeBytes": 1864081,
-      "url": "https://cdn.modrinth.com/data/ctnEXZ5V/versions/OVtxchAg/%5B1.21.1-neoforge%5D-Siege-Machines-1.33.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[天国的战斗] kingdom_come_combat-1.7.5+neoforge-mc1.21.1.jar",
-      "sha256": "0108e55432e32121b369fb47126ae5831ca710be0a95af3e839e3d595265c2b1",
-      "sizeBytes": 35484669,
-      "url": "https://cdn.modrinth.com/data/tHYFBB22/versions/c1P4EGvK/kingdom_come_combat-1.7.5%2Bneoforge-mc1.21.1.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[帕秋莉手册] Patchouli-1.21.1-93-NEOFORGE.jar",
-      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
-      "sizeBytes": 646777,
-      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[精校汉化]villager_retaliation-neoforge-1.21.1-1.0.0-beta.13-hotfix.1-zh_cn.jar",
-      "sha256": "5ec73b3b2f9b6e1ab4786dc99728839add270e3b31ab9c62b24c9df7aadcea75",
-      "sizeBytes": 12239710,
-      "url": "https://github.com/ARE-AAC/BohemiaChronicles-Pack/releases/download/v1.0.0/5ec73b3b2f9b6e1ab4786dc99728839add270e3b31ab9c62b24c9df7aadcea75.bin",
-      "mode": "managed",
-      "mirrorUrls": null
-    },
-    {
-      "path": "mods/[输入法冲突修复] IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
-      "sha256": "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
-      "sizeBytes": 230092,
-      "url": "https://cdn.modrinth.com/data/WMDesFsZ/versions/8WsuiiAC/IMBlocker-5.6.3-neoforge%2B1.20.6-1.21.8.jar",
       "mode": "managed",
       "mirrorUrls": null
     },
@@ -6261,9 +6373,9 @@
     },
     {
       "path": "options.txt",
-      "sha256": "3c7b4089cdede13db5b8803f78dedcd2d3c242549f84df82a3a4f9fe03bfde62",
-      "sizeBytes": 14454,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/3c7b4089cdede13db5b8803f78dedcd2d3c242549f84df82a3a4f9fe03bfde62.bin",
+      "sha256": "73689b20692143516ecd18764691a1892cee0e9a62e8530c9f5d3a46f9efbf50",
+      "sizeBytes": 14157,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/73689b20692143516ecd18764691a1892cee0e9a62e8530c9f5d3a46f9efbf50.bin",
       "mode": "seed-only",
       "mirrorUrls": null
     },
@@ -6709,9 +6821,9 @@
     },
     {
       "path": "resourcepacks/MKD_ZH_CN_Complete.zip",
-      "sha256": "8b6917cd866870c6d4949ddf88783069234eb79c7137e37b7b9d76b62213277d",
-      "sizeBytes": 15611462,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/8b6917cd866870c6d4949ddf88783069234eb79c7137e37b7b9d76b62213277d.bin",
+      "sha256": "9d87cc679debff86ad104dac63c309c32afc95046e97e1241dcf205aee52991b",
+      "sizeBytes": 15617133,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/9d87cc679debff86ad104dac63c309c32afc95046e97e1241dcf205aee52991b.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
