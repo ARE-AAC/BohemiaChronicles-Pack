@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packId": "bohemia-chronicles",
   "name": "波西米亚纪年",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "mcVersion": "1.21.1",
   "loaderType": "NeoForge",
   "loaderVersion": "21.1.268",
-  "publishedAt": "2026-12-30T02:35:12Z",
-  "changelog": "Phase 7–9B 核心升级：① 村庄建筑完整三维空间规划与四阶段拟真施工（清障/地基/砌筑/拆架），彻底杜绝野蛮叠建与工人卡墙；② 村庄性能大幅优化（共享空间快照与分帧调度，60+ 活体村民实测稳定 20 TPS / ~19ms）与 120° 拟真视锥；③ 公用熔炉组件级防替换与物品守恒、NPC 临时门区块卸载安全关闭、玩家同型脚手架防误拆、清障中断/死亡裂纹与租约即时回收、私箱与手柄交互加固；④ 地图升级为 Diorama 3D 地图（默认 M 键）并移除旧版 Antique Atlas，新增 Second Course 拟物分餐、LivedIn 生态细节及完整简中汉化。",
+  "publishedAt": "2026-12-30T03:06:01Z",
+  "changelog": "紧急热修：关闭第三方模组 LivedIn 1.1.0 中存在空 Optional 崩溃缺陷的 unmadeBeds 子模块（com.jastkub.unmadebeds.client.BedTracker.look:162），保留其余 5 项 LivedIn 生态效果（积灰宝箱、歪斜画框、余温食物、磨损划痕、忙碌工坊）。",
   "minLauncherVersion": "0.5.0",
   "dlcCatalogUrl": null,
   "files": [
@@ -2909,9 +2909,9 @@
     },
     {
       "path": "config/lived_in.properties",
-      "sha256": "4dff57235cef4449141d8feda8cc71a9f9100a01c7cc3f1d3d10cd11d02a56fb",
-      "sizeBytes": 841,
-      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/4dff57235cef4449141d8feda8cc71a9f9100a01c7cc3f1d3d10cd11d02a56fb.bin",
+      "sha256": "04abd0063b029367042924940abf786597f3e5c0ef87629d8411305ebab0f6c7",
+      "sizeBytes": 842,
+      "url": "https://raw.githubusercontent.com/ARE-AAC/BohemiaChronicles-Pack/main/blobs/04abd0063b029367042924940abf786597f3e5c0ef87629d8411305ebab0f6c7.bin",
       "mode": "managed",
       "mirrorUrls": null
     },
